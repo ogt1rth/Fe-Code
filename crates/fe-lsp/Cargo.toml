@@ -1,0 +1,21 @@
+[package]
+name = "fe-lsp"
+version = "0.1.0"
+edition = "2021"
+publish = false
+description = "Bounded language protocol and diagnostics foundation for Fe Code"
+
+[dependencies]
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+fe-buffer = { path = "../fe-buffer" }
+
+tempfile = "3"
+
+[features]
+fixture-server = []
+
+[[bin]]
+name = "fe-lsp-fixture"
+path = "src/bin/fixture.rs"
+required-features = ["fixture-server"]

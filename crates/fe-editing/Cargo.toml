@@ -1,0 +1,10 @@
+[package]
+name = "fe-editing"
+version = "0.1.0"
+edition = "2021"
+publish = false
+description = "Grouped Rust editor commands with Code-OSS behavioral fixtures"
+
+[dependencies]
+fe-buffer = { path = "../fe-buffer" }
+fe-syntax = { path = "../fe-syntax" }

@@ -1,0 +1,12 @@
+[package]
+name = "fe-scm"
+version = "0.1.0"
+edition = "2021"
+publish = false
+description = "Fe Code's read-only Git working tree inspection"
+
+[dependencies]
+git2 = { version = "=0.22.0", default-features = false }
+
+[dev-dependencies]
+tempfile = "3"

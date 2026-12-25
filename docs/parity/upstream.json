@@ -1,0 +1,2436 @@
+{
+  "schema": 1,
+  "revision": "37fc5ba5256bac94e4b5be1c9a0d8c2d7d1e9d6d",
+  "version": "1.152.0",
+  "workbench_directories": [
+    "accessibility",
+    "accessibilitySignals",
+    "agentsVoice",
+    "aiToolUsage",
+    "authentication",
+    "bracketPairColorizer2Telemetry",
+    "browserView",
+    "bulkEdit",
+    "callHierarchy",
+    "canvases",
+    "chat",
+    "chatWindow",
+    "codeActions",
+    "codeEditor",
+    "commands",
+    "comments",
+    "customEditor",
+    "debug",
+    "dropOrPasteInto",
+    "editSessions",
+    "editTelemetry",
+    "emergencyAlert",
+    "emmet",
+    "encryption",
+    "extensions",
+    "externalTerminal",
+    "externalUriOpener",
+    "files",
+    "folding",
+    "format",
+    "git",
+    "github",
+    "imageCarousel",
+    "inlayHints",
+    "inlineChat",
+    "inlineCompletions",
+    "interactive",
+    "issue",
+    "keybindings",
+    "keybindingsExport",
+    "languageDetection",
+    "languageStatus",
+    "limitIndicator",
+    "list",
+    "localHistory",
+    "localization",
+    "logs",
+    "markdown",
+    "markers",
+    "mcp",
+    "mediaPreview",
+    "mergeEditor",
+    "meteredConnection",
+    "modernUI",
+    "multiDiffEditor",
+    "namedLayouts",
+    "notebook",
+    "onboarding",
+    "opener",
+    "outline",
+    "output",
+    "performance",
+    "policyExport",
+    "preferences",
+    "processExplorer",
+    "quickaccess",
+    "relauncher",
+    "remote",
+    "remoteCodingAgents",
+    "remoteTunnel",
+    "replNotebook",
+    "sash",
+    "scm",
+    "screenshotTool",
+    "scrollLocking",
+    "search",
+    "searchEditor",
+    "sessionChanges",
+    "sessions",
+    "share",
+    "snippets",
+    "speech",
+    "splash",
+    "surveys",
+    "tags",
+    "tasks",
+    "telemetry",
+    "terminal",
+    "terminalContrib",
+    "testing",
+    "themes",
+    "timeline",
+    "typeHierarchy",
+    "update",
+    "url",
+    "userDataProfile",
+    "userDataSync",
+    "webview",
+    "webviewPanel",
+    "webviewView",
+    "welcomeBanner",
+    "welcomeGettingStarted",
+    "welcomeOnboarding",
+    "welcomeViews",
+    "welcomeWalkthrough",
+    "workspace",
+    "workspaces"
+  ],
+  "built_in_manifests": [
+    {
+      "folder": "bat",
+      "manifest_name": "bat",
+      "main": false,
+      "browser": false,
+      "points": [
+        "grammars",
+        "languages",
+        "snippets"
+      ],
+      "commands": [],
+      "keybindings": []
+    },
+    {
+      "folder": "clojure",
+      "manifest_name": "clojure",
+      "main": false,
+      "browser": false,
+      "points": [
+        "configurationDefaults",
+        "grammars",
+        "languages"
+      ],
+      "commands": [],
+      "keybindings": []
+    },
+    {
+      "folder": "coffeescript",
+      "manifest_name": "coffeescript",
+      "main": false,
+      "browser": false,
+      "points": [
+        "breakpoints",
+        "configurationDefaults",
+        "grammars",
+        "languages",
+        "snippets"
+      ],
+      "commands": [],
+      "keybindings": []
+    },
+    {
+      "folder": "configuration-editing",
+      "manifest_name": "configuration-editing",
+      "main": true,
+      "browser": true,
+      "points": [
+        "jsonValidation",
+        "languages"
+      ],
+      "commands": [],
+      "keybindings": []
+    },
+    {
+      "folder": "copilot",
+      "manifest_name": "copilot-chat",
+      "main": true,
+      "browser": false,
+      "points": [
+        "chatAgents",
+        "chatParticipants",
+        "chatPromptFiles",
+        "chatSessions",
+        "chatSkills",
+        "chatViewsWelcome",
+        "commands",
+        "configuration",
+        "configurationDefaults",
+        "iconFonts",
+        "icons",
+        "interactiveSession",
+        "jsonValidation",
+        "keybindings",
+        "languageModelChatProviders",
+        "languageModelToolSets",
+        "languageModelTools",
+        "languages",
+        "mcpServerDefinitionProviders",
+        "menus",
+        "submenus",
+        "terminal",
+        "terminalQuickFixes",
+        "typescriptServerPlugins",
+        "views",
+        "viewsContainers",
+        "viewsWelcome",
+        "walkthroughs"
+      ],
+      "commands": [
+        "github.copilot.buildRemoteWorkspaceIndex",
+        "github.copilot.chat.attachFile",
+        "github.copilot.chat.attachSelection",
+        "github.copilot.chat.checkoutPullRequestReroute",
+        "github.copilot.chat.clearTemporalContext",
+        "github.copilot.chat.cloudSessions.clearCaches",
+        "github.copilot.chat.cloudSessions.createPullRequestForTask",
+        "github.copilot.chat.cloudSessions.openPullRequestForTask",
+        "github.copilot.chat.cloudSessions.openRepository",
+        "github.copilot.chat.codeReview.run",
+        "github.copilot.chat.compact",
+        "github.copilot.chat.completions.disable",
+        "github.copilot.chat.completions.enable",
+        "github.copilot.chat.completions.toggle",
+        "github.copilot.chat.copilotCLI.acceptDiff",
+        "github.copilot.chat.copilotCLI.addFileReference",
+        "github.copilot.chat.copilotCLI.addSelection",
+        "github.copilot.chat.copilotCLI.rejectDiff",
+        "github.copilot.chat.debug.exportAllPromptLogsAsJson",
+        "github.copilot.chat.debug.exportLogItem",
+        "github.copilot.chat.debug.exportPromptArchive",
+        "github.copilot.chat.debug.exportPromptLogsAsJson",
+        "github.copilot.chat.debug.hideElements",
+        "github.copilot.chat.debug.hideGhostRequests",
+        "github.copilot.chat.debug.hideNesRequests",
+        "github.copilot.chat.debug.hideTools",
+        "github.copilot.chat.debug.showElements",
+        "github.copilot.chat.debug.showGhostRequests",
+        "github.copilot.chat.debug.showNesRequests",
+        "github.copilot.chat.debug.showRawRequestBody",
+        "github.copilot.chat.debug.showTools",
+        "github.copilot.chat.explain",
+        "github.copilot.chat.explain.palette",
+        "github.copilot.chat.fix",
+        "github.copilot.chat.generate",
+        "github.copilot.chat.generateAltText",
+        "github.copilot.chat.mcp.setup.check",
+        "github.copilot.chat.mcp.setup.flow",
+        "github.copilot.chat.mcp.setup.validatePackage",
+        "github.copilot.chat.notebook.disableFollowCellExecution",
+        "github.copilot.chat.notebook.enableFollowCellExecution",
+        "github.copilot.chat.openModelPicker",
+        "github.copilot.chat.openSuggestionsPanel",
+        "github.copilot.chat.openUserPreferences",
+        "github.copilot.chat.otel.exportAgentTracesDB",
+        "github.copilot.chat.otel.statusActive",
+        "github.copilot.chat.rerunWithCopilotDebug",
+        "github.copilot.chat.review",
+        "github.copilot.chat.review.apply",
+        "github.copilot.chat.review.applyAndNext",
+        "github.copilot.chat.review.changes",
+        "github.copilot.chat.review.continueInChat",
+        "github.copilot.chat.review.continueInInlineChat",
+        "github.copilot.chat.review.discard",
+        "github.copilot.chat.review.discardAll",
+        "github.copilot.chat.review.discardAndNext",
+        "github.copilot.chat.review.markHelpful",
+        "github.copilot.chat.review.markUnhelpful",
+        "github.copilot.chat.review.next",
+        "github.copilot.chat.review.previous",
+        "github.copilot.chat.review.stagedChanges",
+        "github.copilot.chat.review.stagedFileChange",
+        "github.copilot.chat.review.unstagedChanges",
+        "github.copilot.chat.review.unstagedFileChange",
+        "github.copilot.chat.startCopilotDebugCommand",
+        "github.copilot.chat.toggleStatusMenu",
+        "github.copilot.chat.tools.memory.clearMemories",
+        "github.copilot.chat.tools.memory.showMemories",
+        "github.copilot.chat.triggerPermissiveSignIn",
+        "github.copilot.chronicle.reindex",
+        "github.copilot.cli.newSession",
+        "github.copilot.cli.newSessionToSide",
+        "github.copilot.cli.openInCopilotCLI",
+        "github.copilot.cloud.resetWorkspaceConfirmations",
+        "github.copilot.cloud.sessions.installPRExtension",
+        "github.copilot.cloud.sessions.openInBrowser",
+        "github.copilot.cloud.sessions.proxy.closeChatSessionPullRequest",
+        "github.copilot.debug.collectDiagnostics",
+        "github.copilot.debug.collectWorkspaceIndexDiagnostics",
+        "github.copilot.debug.extensionState",
+        "github.copilot.debug.generateInlineEditTests",
+        "github.copilot.debug.generateSTest",
+        "github.copilot.debug.inlineEdit.clearCache",
+        "github.copilot.debug.inlineEdit.reportNotebookNESIssue",
+        "github.copilot.debug.logTypeScriptContainers",
+        "github.copilot.debug.resetVirtualToolGroups",
+        "github.copilot.debug.showChatLogView",
+        "github.copilot.debug.showContextInspectorView",
+        "github.copilot.debug.showOutputChannel",
+        "github.copilot.debug.togglePowerSaveBlocker",
+        "github.copilot.debug.validateNesRename",
+        "github.copilot.deleteExternalIngestWorkspaceIndex",
+        "github.copilot.devcontainer.generateDevContainerConfig",
+        "github.copilot.git.generateCommitMessage",
+        "github.copilot.git.resolveMergeConflicts",
+        "github.copilot.interactiveSession.feedback",
+        "github.copilot.nes.captureExpected.abort",
+        "github.copilot.nes.captureExpected.confirm",
+        "github.copilot.nes.captureExpected.start",
+        "github.copilot.nes.captureExpected.submit",
+        "github.copilot.open.walkthrough",
+        "github.copilot.report",
+        "github.copilot.search.feedback",
+        "github.copilot.search.markHelpful",
+        "github.copilot.search.markUnhelpful",
+        "github.copilot.sessionSync.deleteSessions",
+        "github.copilot.terminal.explainTerminalLastCommand",
+        "github.copilot.tests.fixTestFailure",
+        "github.copilot.tests.fixTestFailure.fromInline"
+      ],
+      "keybindings": [
+        {
+          "command": "github.copilot.chat.copilotCLI.addFileReference",
+          "key": "ctrl+shift+.",
+          "mac": "cmd+shift+.",
+          "when": "github.copilot.chat.copilotCLI.hasSession && editorTextFocus"
+        },
+        {
+          "command": "github.copilot.chat.rerunWithCopilotDebug",
+          "key": "ctrl+alt+.",
+          "mac": "cmd+alt+.",
+          "when": "github.copilot-chat.activated && terminalShellIntegrationEnabled && terminalFocus && !terminalAltBufferActive"
+        },
+        {
+          "command": "github.copilot.nes.captureExpected.confirm",
+          "key": "ctrl+enter",
+          "mac": "cmd+enter",
+          "when": "copilotNesCaptureMode && editorTextFocus"
+        },
+        {
+          "command": "github.copilot.nes.captureExpected.abort",
+          "key": "escape",
+          "when": "copilotNesCaptureMode && editorTextFocus"
+        }
+      ]
+    },
+    {
+      "folder": "cpp",
+      "manifest_name": "cpp",
+      "main": false,
+      "browser": false,
+      "points": [
+        "grammars",
+        "languages",
+        "problemMatchers",
+        "problemPatterns",
+        "snippets"
+      ],
+      "commands": [],
+      "keybindings": []
+    },
+    {
+      "folder": "csharp",
+      "manifest_name": "csharp",
+      "main": false,
+      "browser": false,
+      "points": [
+        "configurationDefaults",
+        "grammars",
+        "languages",
+        "snippets"
+      ],
+      "commands": [],
+      "keybindings": []
+    },
+    {
+      "folder": "css-language-features",
+      "manifest_name": "css-language-features",
+      "main": true,
+      "browser": true,
+      "points": [
+        "configuration",
+        "configurationDefaults",
+        "jsonValidation"
+      ],
+      "commands": [],
+      "keybindings": []
+    },
+    {
+      "folder": "css",
+      "manifest_name": "css",
+      "main": false,
+      "browser": false,
+      "points": [
+        "grammars",
+        "languages"
+      ],
+      "commands": [],
+      "keybindings": []
+    },
+    {
+      "folder": "dart",
+      "manifest_name": "dart",
+      "main": false,
+      "browser": false,
+      "points": [
+        "grammars",
+        "languages"
+      ],
+      "commands": [],
+      "keybindings": []
+    },
+    {
+      "folder": "debug-auto-launch",
+      "manifest_name": "debug-auto-launch",
+      "main": true,
+      "browser": false,
+      "points": [
+        "commands"
+      ],
+      "commands": [
+        "extension.node-debug.toggleAutoAttach"
+      ],
+      "keybindings": []
+    },
+    {
+      "folder": "debug-server-ready",
+      "manifest_name": "debug-server-ready",
+      "main": true,
+      "browser": false,
+      "points": [
+        "debuggers"
+      ],
+      "commands": [],
+      "keybindings": []
+    },
+    {
+      "folder": "diff",
+      "manifest_name": "diff",
+      "main": false,
+      "browser": false,
+      "points": [
+        "grammars",
+        "languages"
+      ],
+      "commands": [],
+      "keybindings": []
+    },
+    {
+      "folder": "docker",
+      "manifest_name": "docker",
+      "main": false,
+      "browser": false,
+      "points": [
+        "configurationDefaults",
+        "grammars",
+        "languages"
+      ],
+      "commands": [],
+      "keybindings": []
+    },
+    {
+      "folder": "dotenv",
+      "manifest_name": "dotenv",
+      "main": false,
+      "browser": false,
+      "points": [
+        "grammars",
+        "languages"
+      ],
+      "commands": [],
+      "keybindings": []
+    },
+    {
+      "folder": "emmet",
+      "manifest_name": "emmet",
+      "main": true,
+      "browser": true,
+      "points": [
+        "commands",
+        "configuration",
+        "menus"
+      ],
+      "commands": [
+        "editor.emmet.action.balanceIn",
+        "editor.emmet.action.balanceOut",
+        "editor.emmet.action.decrementNumberByOne",
+        "editor.emmet.action.decrementNumberByOneTenth",
+        "editor.emmet.action.decrementNumberByTen",
+        "editor.emmet.action.evaluateMathExpression",
+        "editor.emmet.action.incrementNumberByOne",
+        "editor.emmet.action.incrementNumberByOneTenth",
+        "editor.emmet.action.incrementNumberByTen",
+        "editor.emmet.action.matchTag",
+        "editor.emmet.action.mergeLines",
+        "editor.emmet.action.nextEditPoint",
+        "editor.emmet.action.prevEditPoint",
+        "editor.emmet.action.reflectCSSValue",
+        "editor.emmet.action.removeTag",
+        "editor.emmet.action.selectNextItem",
+        "editor.emmet.action.selectPrevItem",
+        "editor.emmet.action.splitJoinTag",
+        "editor.emmet.action.toggleComment",
+        "editor.emmet.action.updateImageSize",
+        "editor.emmet.action.updateTag",
+        "editor.emmet.action.wrapWithAbbreviation",
+        "workbench.action.showEmmetCommands"
+      ],
+      "keybindings": []
+    },
+    {
+      "folder": "extension-editing",
+      "manifest_name": "extension-editing",
+      "main": true,
+      "browser": true,
+      "points": [
+        "jsonValidation",
+        "languages"
+      ],
+      "commands": [],
+      "keybindings": []
+    },
+    {
+      "folder": "fsharp",
+      "manifest_name": "fsharp",
+      "main": false,
+      "browser": false,
+      "points": [
+        "configurationDefaults",
+        "grammars",
+        "languages",
+        "snippets"
+      ],
+      "commands": [],
+      "keybindings": []
+    },
+    {
+      "folder": "git-base",
+      "manifest_name": "git-base",
+      "main": true,
+      "browser": true,
+      "points": [
+        "commands",
+        "grammars",
+        "languages",
+        "menus"
+      ],
+      "commands": [
+        "git-base.api.getRemoteSources"
+      ],
+      "keybindings": []
+    },
+    {
+      "folder": "git",
+      "manifest_name": "git",
+      "main": true,
+      "browser": false,
+      "points": [
+        "colors",
+        "commands",
+        "configuration",
+        "configurationDefaults",
+        "continueEditSession",
+        "keybindings",
+        "menus",
+        "submenus",
+        "viewsWelcome"
+      ],
+      "commands": [
+        "git.acceptMerge",
+        "git.addRemote",
+        "git.api.getRemoteSources",
+        "git.api.getRepositories",
+        "git.api.getRepositoryState",
+        "git.blame.toggleEditorDecoration",
+        "git.blame.toggleStatusBarItem",
+        "git.branch",
+        "git.branchFrom",
+        "git.checkout",
+        "git.checkoutDetached",
+        "git.cherryPick",
+        "git.cherryPickAbort",
+        "git.clean",
+        "git.cleanAll",
+        "git.cleanAllTracked",
+        "git.cleanAllUntracked",
+        "git.clone",
+        "git.cloneRecursive",
+        "git.close",
+        "git.closeAllDiffEditors",
+        "git.closeAllUnmodifiedEditors",
+        "git.closeOtherRepositories",
+        "git.commit",
+        "git.commitAll",
+        "git.commitAllAmend",
+        "git.commitAllAmendNoVerify",
+        "git.commitAllNoVerify",
+        "git.commitAllSigned",
+        "git.commitAllSignedNoVerify",
+        "git.commitAmend",
+        "git.commitAmendNoVerify",
+        "git.commitEmpty",
+        "git.commitEmptyNoVerify",
+        "git.commitMessageAccept",
+        "git.commitMessageDiscard",
+        "git.commitNoVerify",
+        "git.commitSigned",
+        "git.commitSignedNoVerify",
+        "git.commitStaged",
+        "git.commitStagedAmend",
+        "git.commitStagedAmendNoVerify",
+        "git.commitStagedNoVerify",
+        "git.commitStagedSigned",
+        "git.commitStagedSignedNoVerify",
+        "git.compareWithWorkspace",
+        "git.continueInLocalClone",
+        "git.copyCommitId",
+        "git.copyCommitMessage",
+        "git.createTag",
+        "git.createWorktree",
+        "git.delete",
+        "git.deleteBranch",
+        "git.deleteRemoteBranch",
+        "git.deleteRemoteTag",
+        "git.deleteTag",
+        "git.deleteWorktree",
+        "git.deleteWorktree2",
+        "git.diff.stageHunk",
+        "git.diff.stageSelection",
+        "git.fetch",
+        "git.fetchAll",
+        "git.fetchPrune",
+        "git.fetchRef",
+        "git.graph.checkout",
+        "git.graph.checkoutDetached",
+        "git.graph.cherryPick",
+        "git.graph.compareRef",
+        "git.graph.compareWithMergeBase",
+        "git.graph.compareWithRemote",
+        "git.graph.deleteBranch",
+        "git.graph.deleteTag",
+        "git.ignore",
+        "git.init",
+        "git.manageUnsafeRepositories",
+        "git.merge",
+        "git.mergeAbort",
+        "git.migrateWorktreeChanges",
+        "git.openAllChanges",
+        "git.openChange",
+        "git.openFile",
+        "git.openFile2",
+        "git.openHEADFile",
+        "git.openMergeEditor",
+        "git.openRepositoriesInParentFolders",
+        "git.openRepository",
+        "git.openWorktree",
+        "git.openWorktreeInNewWindow",
+        "git.publish",
+        "git.pull",
+        "git.pullFrom",
+        "git.pullRebase",
+        "git.pullRef",
+        "git.push",
+        "git.pushForce",
+        "git.pushRef",
+        "git.pushTags",
+        "git.pushTo",
+        "git.pushToForce",
+        "git.pushWithTags",
+        "git.pushWithTagsForce",
+        "git.rebase",
+        "git.rebaseAbort",
+        "git.refresh",
+        "git.removeRemote",
+        "git.rename",
+        "git.renameBranch",
+        "git.reopenClosedRepositories",
+        "git.repositories.checkout",
+        "git.repositories.checkoutDetached",
+        "git.repositories.compareRef",
+        "git.repositories.copyBranchName",
+        "git.repositories.copyCommitHash",
+        "git.repositories.copyStashName",
+        "git.repositories.copyTagName",
+        "git.repositories.createBranch",
+        "git.repositories.createFrom",
+        "git.repositories.createTag",
+        "git.repositories.createWorktree",
+        "git.repositories.deleteBranch",
+        "git.repositories.deleteTag",
+        "git.repositories.deleteWorktree",
+        "git.repositories.merge",
+        "git.repositories.openWorktree",
+        "git.repositories.openWorktreeInNewWindow",
+        "git.repositories.rebase",
+        "git.repositories.stashApply",
+        "git.repositories.stashCopyBranchName",
+        "git.repositories.stashDrop",
+        "git.repositories.stashPop",
+        "git.repositories.stashView",
+        "git.repositories.worktreeCopyBranchName",
+        "git.repositories.worktreeCopyCommitHash",
+        "git.repositories.worktreeCopyPath",
+        "git.restoreCommitTemplate",
+        "git.revealFileInOS.linux",
+        "git.revealFileInOS.mac",
+        "git.revealFileInOS.windows",
+        "git.revealInExplorer",
+        "git.revertChange",
+        "git.revertSelectedRanges",
+        "git.runGitMerge",
+        "git.runGitMergeDiff3",
+        "git.showOutput",
+        "git.stage",
+        "git.stageAll",
+        "git.stageAllMerge",
+        "git.stageAllTracked",
+        "git.stageAllUntracked",
+        "git.stageChange",
+        "git.stageFile",
+        "git.stageSelectedRanges",
+        "git.stash",
+        "git.stashApply",
+        "git.stashApplyEditor",
+        "git.stashApplyLatest",
+        "git.stashDrop",
+        "git.stashDropAll",
+        "git.stashDropEditor",
+        "git.stashIncludeUntracked",
+        "git.stashPop",
+        "git.stashPopEditor",
+        "git.stashPopLatest",
+        "git.stashStaged",
+        "git.stashView",
+        "git.sync",
+        "git.syncRebase",
+        "git.timeline.compareWithSelected",
+        "git.timeline.copyCommitId",
+        "git.timeline.copyCommitMessage",
+        "git.timeline.openDiff",
+        "git.timeline.selectForCompare",
+        "git.timeline.viewCommit",
+        "git.undoCommit",
+        "git.unstage",
+        "git.unstageAll",
+        "git.unstageChange",
+        "git.unstageFile",
+        "git.unstageSelectedRanges",
+        "git.viewChanges",
+        "git.viewCommit",
+        "git.viewStagedChanges",
+        "git.viewUntrackedChanges"
+      ],
+      "keybindings": [
+        {
+          "command": "git.stageSelectedRanges",
+          "key": "ctrl+k ctrl+alt+s",
+          "mac": "cmd+k cmd+alt+s",
+          "when": "editorTextFocus && resourceScheme == file"
+        },
+        {
+          "command": "git.unstageSelectedRanges",
+          "key": "ctrl+k ctrl+n",
+          "mac": "cmd+k cmd+n",
+          "when": "editorTextFocus && isInDiffEditor && isInDiffRightEditor && resourceScheme == git"
+        },
+        {
+          "command": "git.revertSelectedRanges",
+          "key": "ctrl+k ctrl+r",
+          "mac": "cmd+k cmd+r",
+          "when": "editorTextFocus && resourceScheme == file"
+        }
+      ]
+    },
+    {
+      "folder": "github-authentication",
+      "manifest_name": "github-authentication",
+      "main": true,
+      "browser": true,
+      "points": [
+        "authentication",
+        "configuration"
+      ],
+      "commands": [],
+      "keybindings": []
+    },
+    {
+      "folder": "github",
+      "manifest_name": "github",
+      "main": true,
+      "browser": false,
+      "points": [
+        "commands",
+        "configuration",
+        "continueEditSession",
+        "markdown.previewStyles",
+        "menus",
+        "viewsWelcome"
+      ],
+      "commands": [
+        "github.copyVscodeDevLink",
+        "github.copyVscodeDevLinkFile",
+        "github.copyVscodeDevLinkWithoutRange",
+        "github.createPullRequest",
+        "github.graph.openOnGitHub",
+        "github.openOnVscodeDev",
+        "github.openPullRequest",
+        "github.publish",
+        "github.timeline.openOnGitHub"
+      ],
+      "keybindings": []
+    },
+    {
+      "folder": "go",
+      "manifest_name": "go",
+      "main": false,
+      "browser": false,
+      "points": [
+        "configurationDefaults",
+        "grammars",
+        "languages"
+      ],
+      "commands": [],
+      "keybindings": []
+    },
+    {
+      "folder": "groovy",
+      "manifest_name": "groovy",
+      "main": false,
+      "browser": false,
+      "points": [
+        "grammars",
+        "languages",
+        "snippets"
+      ],
+      "commands": [],
+      "keybindings": []
+    },
+    {
+      "folder": "grunt",
+      "manifest_name": "grunt",
+      "main": true,
+      "browser": false,
+      "points": [
+        "configuration",
+        "taskDefinitions"
+      ],
+      "commands": [],
+      "keybindings": []
+    },
+    {
+      "folder": "gulp",
+      "manifest_name": "gulp",
+      "main": true,
+      "browser": false,
+      "points": [
+        "configuration",
+        "taskDefinitions"
+      ],
+      "commands": [],
+      "keybindings": []
+    },
+    {
+      "folder": "handlebars",
+      "manifest_name": "handlebars",
+      "main": false,
+      "browser": false,
+      "points": [
+        "grammars",
+        "htmlLanguageParticipants",
+        "languages"
+      ],
+      "commands": [],
+      "keybindings": []
+    },
+    {
+      "folder": "hlsl",
+      "manifest_name": "hlsl",
+      "main": false,
+      "browser": false,
+      "points": [
+        "grammars",
+        "languages"
+      ],
+      "commands": [],
+      "keybindings": []
+    },
+    {
+      "folder": "html-language-features",
+      "manifest_name": "html-language-features",
+      "main": true,
+      "browser": true,
+      "points": [
+        "configuration",
+        "configurationDefaults",
+        "jsonValidation"
+      ],
+      "commands": [],
+      "keybindings": []
+    },
+    {
+      "folder": "html",
+      "manifest_name": "html",
+      "main": false,
+      "browser": false,
+      "points": [
+        "grammars",
+        "languages",
+        "snippets"
+      ],
+      "commands": [],
+      "keybindings": []
+    },
+    {
+      "folder": "ini",
+      "manifest_name": "ini",
+      "main": false,
+      "browser": false,
+      "points": [
+        "grammars",
+        "languages"
+      ],
+      "commands": [],
+      "keybindings": []
+    },
+    {
+      "folder": "ipynb",
+      "manifest_name": "ipynb",
+      "main": true,
+      "browser": true,
+      "points": [
+        "commands",
+        "configuration",
+        "menus",
+        "notebookRenderer",
+        "notebooks"
+      ],
+      "commands": [
+        "ipynb.cleanInvalidImageAttachment",
+        "ipynb.newUntitledIpynb",
+        "ipynb.openIpynbInNotebookEditor",
+        "notebook.cellOutput.addToChat",
+        "notebook.cellOutput.copy",
+        "notebook.cellOutput.openInTextEditor"
+      ],
+      "keybindings": []
+    },
+    {
+      "folder": "jake",
+      "manifest_name": "jake",
+      "main": true,
+      "browser": false,
+      "points": [
+        "configuration",
+        "taskDefinitions"
+      ],
+      "commands": [],
+      "keybindings": []
+    },
+    {
+      "folder": "java",
+      "manifest_name": "java",
+      "main": false,
+      "browser": false,
+      "points": [
+        "grammars",
+        "languages",
+        "snippets"
+      ],
+      "commands": [],
+      "keybindings": []
+    },
+    {
+      "folder": "javascript",
+      "manifest_name": "javascript",
+      "main": false,
+      "browser": false,
+      "points": [
+        "configurationDefaults",
+        "grammars",
+        "languages",
+        "semanticTokenScopes",
+        "snippets"
+      ],
+      "commands": [],
+      "keybindings": []
+    },
+    {
+      "folder": "json-language-features",
+      "manifest_name": "json-language-features",
+      "main": true,
+      "browser": true,
+      "points": [
+        "commands",
+        "configuration",
+        "configurationDefaults",
+        "jsonValidation",
+        "jsonValidationRegistry"
+      ],
+      "commands": [
+        "json.clearCache",
+        "json.sort"
+      ],
+      "keybindings": []
+    },
+    {
+      "folder": "json",
+      "manifest_name": "json",
+      "main": false,
+      "browser": false,
+      "points": [
+        "grammars",
+        "languages"
+      ],
+      "commands": [],
+      "keybindings": []
+    },
+    {
+      "folder": "julia",
+      "manifest_name": "julia",
+      "main": false,
+      "browser": false,
+      "points": [
+        "configurationDefaults",
+        "grammars",
+        "languages"
+      ],
+      "commands": [],
+      "keybindings": []
+    },
+    {
+      "folder": "latex",
+      "manifest_name": "latex",
+      "main": false,
+      "browser": false,
+      "points": [
+        "grammars",
+        "languages"
+      ],
+      "commands": [],
+      "keybindings": []
+    },
+    {
+      "folder": "less",
+      "manifest_name": "less",
+      "main": false,
+      "browser": false,
+      "points": [
+        "grammars",
+        "languages",
+        "problemMatchers"
+      ],
+      "commands": [],
+      "keybindings": []
+    },
+    {
+      "folder": "log",
+      "manifest_name": "log",
+      "main": false,
+      "browser": false,
+      "points": [
+        "grammars",
+        "languages"
+      ],
+      "commands": [],
+      "keybindings": []
+    },
+    {
+      "folder": "lua",
+      "manifest_name": "lua",
+      "main": false,
+      "browser": false,
+      "points": [
+        "grammars",
+        "languages"
+      ],
+      "commands": [],
+      "keybindings": []
+    },
+    {
+      "folder": "make",
+      "manifest_name": "make",
+      "main": false,
+      "browser": false,
+      "points": [
+        "configurationDefaults",
+        "grammars",
+        "languages"
+      ],
+      "commands": [],
+      "keybindings": []
+    },
+    {
+      "folder": "markdown-basics",
+      "manifest_name": "markdown",
+      "main": false,
+      "browser": false,
+      "points": [
+        "configurationDefaults",
+        "grammars",
+        "languages",
+        "snippets"
+      ],
+      "commands": [],
+      "keybindings": []
+    },
+    {
+      "folder": "markdown-language-features",
+      "manifest_name": "markdown-language-features",
+      "main": true,
+      "browser": true,
+      "points": [
+        "commands",
+        "configuration",
+        "configurationDefaults",
+        "customEditors",
+        "jsonValidation",
+        "keybindings",
+        "linkPresentationProviders",
+        "markdown.previewScripts",
+        "markdown.previewStyles",
+        "menus",
+        "notebookRenderer"
+      ],
+      "commands": [
+        "_markdown.copyImage",
+        "_markdown.openFrontMatterSettings",
+        "_markdown.openImage",
+        "markdown.editor.copyLinesDown",
+        "markdown.editor.copyLinesUp",
+        "markdown.editor.cursorDocumentEnd",
+        "markdown.editor.cursorDocumentEndSelect",
+        "markdown.editor.cursorDocumentStart",
+        "markdown.editor.cursorDocumentStartSelect",
+        "markdown.editor.cursorDown",
+        "markdown.editor.cursorDownSelect",
+        "markdown.editor.cursorLeft",
+        "markdown.editor.cursorLeftSelect",
+        "markdown.editor.cursorLogicalLineEnd",
+        "markdown.editor.cursorLogicalLineEndSelect",
+        "markdown.editor.cursorLogicalLineStart",
+        "markdown.editor.cursorLogicalLineStartSelect",
+        "markdown.editor.cursorRight",
+        "markdown.editor.cursorRightSelect",
+        "markdown.editor.cursorUp",
+        "markdown.editor.cursorUpSelect",
+        "markdown.editor.cursorVisualLineEnd",
+        "markdown.editor.cursorVisualLineEndSelect",
+        "markdown.editor.cursorVisualLineStart",
+        "markdown.editor.cursorVisualLineStartSelect",
+        "markdown.editor.cursorWordLeft",
+        "markdown.editor.cursorWordLeftSelect",
+        "markdown.editor.cursorWordRight",
+        "markdown.editor.cursorWordRightSelect",
+        "markdown.editor.deleteLeft",
+        "markdown.editor.deleteLineLeft",
+        "markdown.editor.deleteLineRight",
+        "markdown.editor.deleteLines",
+        "markdown.editor.deleteRight",
+        "markdown.editor.deleteWordLeft",
+        "markdown.editor.deleteWordRight",
+        "markdown.editor.insertHardLineBreak",
+        "markdown.editor.insertImageFromWorkspace",
+        "markdown.editor.insertLinkFromWorkspace",
+        "markdown.editor.insertParagraph",
+        "markdown.editor.insertTab",
+        "markdown.editor.insertTable",
+        "markdown.editor.joinLines",
+        "markdown.editor.moveLinesDown",
+        "markdown.editor.moveLinesUp",
+        "markdown.editor.openInsertMenu",
+        "markdown.editor.outdent",
+        "markdown.editor.redo",
+        "markdown.editor.rename",
+        "markdown.editor.resetZoom",
+        "markdown.editor.selectAll",
+        "markdown.editor.smartEnter",
+        "markdown.editor.table.alignColumnCenter",
+        "markdown.editor.table.alignColumnLeft",
+        "markdown.editor.table.alignColumnNone",
+        "markdown.editor.table.alignColumnRight",
+        "markdown.editor.table.deleteColumn",
+        "markdown.editor.table.deleteRow",
+        "markdown.editor.table.insertColumnLeft",
+        "markdown.editor.table.insertColumnRight",
+        "markdown.editor.table.insertRowAbove",
+        "markdown.editor.table.insertRowBelow",
+        "markdown.editor.toggleBold",
+        "markdown.editor.toggleInlineCode",
+        "markdown.editor.toggleItalic",
+        "markdown.editor.toggleLink",
+        "markdown.editor.toggleLocked",
+        "markdown.editor.toggleTabFocus",
+        "markdown.editor.triggerSuggest",
+        "markdown.editor.undo",
+        "markdown.editor.zoomIn",
+        "markdown.editor.zoomOut",
+        "markdown.findAllFileReferences",
+        "markdown.preview.refresh",
+        "markdown.preview.toggleLock",
+        "markdown.reopenAsPreview",
+        "markdown.reopenAsSource",
+        "markdown.showLockedPreviewToSide",
+        "markdown.showPreview",
+        "markdown.showPreviewSecuritySelector",
+        "markdown.showPreviewToSide",
+        "markdown.showSource",
+        "markdown.togglePreview"
+      ],
+      "keybindings": [
+        {
+          "command": "markdown.editor.triggerSuggest",
+          "key": "ctrl+space",
+          "when": "activeCustomEditorId == 'vscode.markdown.editor' && markdownEditorFocus"
+        },
+        {
+          "command": "markdown.editor.rename",
+          "key": "f2",
+          "when": "activeCustomEditorId == 'vscode.markdown.editor' && markdownEditorFocus"
+        },
+        {
+          "command": "markdown.showPreviewToSide",
+          "key": "ctrl+k v",
+          "mac": "cmd+k v",
+          "when": "editorFocus && editorLangId =~ /^(markdown|prompt|instructions|chatagent|skill)$/ && !notebookEditorFocused"
+        },
+        {
+          "command": "markdown.togglePreview",
+          "key": "shift+ctrl+v",
+          "mac": "shift+cmd+v",
+          "when": "!terminalFocus && ((editorFocus && resourceLangId =~ /^(markdown|prompt|instructions|chatagent|skill)$/ && !notebookEditorFocused) || activeCustomEditorId == 'vscode.markdown.preview.editor')"
+        },
+        {
+          "command": "markdown.editor.cursorLeft",
+          "key": "ctrl+b",
+          "when": "activeCustomEditorId == 'vscode.markdown.editor' && markdownEditorFocus && isMac"
+        },
+        {
+          "command": "markdown.editor.cursorLeft",
+          "key": "left",
+          "when": "activeCustomEditorId == 'vscode.markdown.editor' && markdownEditorFocus"
+        },
+        {
+          "command": "markdown.editor.cursorRight",
+          "key": "ctrl+f",
+          "when": "activeCustomEditorId == 'vscode.markdown.editor' && markdownEditorFocus && isMac"
+        },
+        {
+          "command": "markdown.editor.cursorRight",
+          "key": "right",
+          "when": "activeCustomEditorId == 'vscode.markdown.editor' && markdownEditorFocus"
+        },
+        {
+          "command": "markdown.editor.cursorUp",
+          "key": "ctrl+p",
+          "when": "activeCustomEditorId == 'vscode.markdown.editor' && markdownEditorFocus && isMac"
+        },
+        {
+          "command": "markdown.editor.cursorUp",
+          "key": "up",
+          "when": "activeCustomEditorId == 'vscode.markdown.editor' && markdownEditorFocus"
+        },
+        {
+          "command": "markdown.editor.cursorDown",
+          "key": "ctrl+n",
+          "when": "activeCustomEditorId == 'vscode.markdown.editor' && markdownEditorFocus && isMac"
+        },
+        {
+          "command": "markdown.editor.cursorDown",
+          "key": "down",
+          "when": "activeCustomEditorId == 'vscode.markdown.editor' && markdownEditorFocus"
+        },
+        {
+          "command": "markdown.editor.cursorLeftSelect",
+          "key": "shift+left",
+          "when": "activeCustomEditorId == 'vscode.markdown.editor' && markdownEditorFocus"
+        },
+        {
+          "command": "markdown.editor.cursorRightSelect",
+          "key": "shift+right",
+          "when": "activeCustomEditorId == 'vscode.markdown.editor' && markdownEditorFocus"
+        },
+        {
+          "command": "markdown.editor.cursorUpSelect",
+          "key": "shift+up",
+          "when": "activeCustomEditorId == 'vscode.markdown.editor' && markdownEditorFocus"
+        },
+        {
+          "command": "markdown.editor.cursorDownSelect",
+          "key": "shift+down",
+          "when": "activeCustomEditorId == 'vscode.markdown.editor' && markdownEditorFocus"
+        },
+        {
+          "command": "markdown.editor.cursorWordLeft",
+          "key": "alt+left",
+          "when": "activeCustomEditorId == 'vscode.markdown.editor' && markdownEditorFocus && isMac"
+        },
+        {
+          "command": "markdown.editor.cursorWordLeft",
+          "key": "ctrl+left",
+          "when": "activeCustomEditorId == 'vscode.markdown.editor' && markdownEditorFocus && !isMac"
+        },
+        {
+          "command": "markdown.editor.cursorWordRight",
+          "key": "alt+right",
+          "when": "activeCustomEditorId == 'vscode.markdown.editor' && markdownEditorFocus && isMac"
+        },
+        {
+          "command": "markdown.editor.cursorWordRight",
+          "key": "ctrl+right",
+          "when": "activeCustomEditorId == 'vscode.markdown.editor' && markdownEditorFocus && !isMac"
+        },
+        {
+          "command": "markdown.editor.cursorWordLeftSelect",
+          "key": "shift+alt+left",
+          "when": "activeCustomEditorId == 'vscode.markdown.editor' && markdownEditorFocus && isMac"
+        },
+        {
+          "command": "markdown.editor.cursorWordLeftSelect",
+          "key": "ctrl+shift+left",
+          "when": "activeCustomEditorId == 'vscode.markdown.editor' && markdownEditorFocus && !isMac"
+        },
+        {
+          "command": "markdown.editor.cursorWordRightSelect",
+          "key": "shift+alt+right",
+          "when": "activeCustomEditorId == 'vscode.markdown.editor' && markdownEditorFocus && isMac"
+        },
+        {
+          "command": "markdown.editor.cursorWordRightSelect",
+          "key": "ctrl+shift+right",
+          "when": "activeCustomEditorId == 'vscode.markdown.editor' && markdownEditorFocus && !isMac"
+        },
+        {
+          "command": "markdown.editor.cursorVisualLineStart",
+          "key": "cmd+left",
+          "when": "activeCustomEditorId == 'vscode.markdown.editor' && markdownEditorFocus && isMac"
+        },
+        {
+          "command": "markdown.editor.cursorVisualLineStart",
+          "key": "home",
+          "when": "activeCustomEditorId == 'vscode.markdown.editor' && markdownEditorFocus"
+        },
+        {
+          "command": "markdown.editor.cursorVisualLineEnd",
+          "key": "cmd+right",
+          "when": "activeCustomEditorId == 'vscode.markdown.editor' && markdownEditorFocus && isMac"
+        },
+        {
+          "command": "markdown.editor.cursorVisualLineEnd",
+          "key": "end",
+          "when": "activeCustomEditorId == 'vscode.markdown.editor' && markdownEditorFocus"
+        },
+        {
+          "command": "markdown.editor.cursorVisualLineStartSelect",
+          "key": "shift+cmd+left",
+          "when": "activeCustomEditorId == 'vscode.markdown.editor' && markdownEditorFocus && isMac"
+        },
+        {
+          "command": "markdown.editor.cursorVisualLineStartSelect",
+          "key": "shift+home",
+          "when": "activeCustomEditorId == 'vscode.markdown.editor' && markdownEditorFocus"
+        },
+        {
+          "command": "markdown.editor.cursorVisualLineEndSelect",
+          "key": "shift+cmd+right",
+          "when": "activeCustomEditorId == 'vscode.markdown.editor' && markdownEditorFocus && isMac"
+        },
+        {
+          "command": "markdown.editor.cursorVisualLineEndSelect",
+          "key": "shift+end",
+          "when": "activeCustomEditorId == 'vscode.markdown.editor' && markdownEditorFocus"
+        },
+        {
+          "command": "markdown.editor.cursorLogicalLineStart",
+          "key": "ctrl+a",
+          "when": "activeCustomEditorId == 'vscode.markdown.editor' && markdownEditorFocus && isMac"
+        },
+        {
+          "command": "markdown.editor.cursorLogicalLineEnd",
+          "key": "ctrl+e",
+          "when": "activeCustomEditorId == 'vscode.markdown.editor' && markdownEditorFocus && isMac"
+        },
+        {
+          "command": "markdown.editor.cursorLogicalLineStartSelect",
+          "key": "ctrl+shift+a",
+          "when": "activeCustomEditorId == 'vscode.markdown.editor' && markdownEditorFocus && isMac"
+        },
+        {
+          "command": "markdown.editor.cursorLogicalLineEndSelect",
+          "key": "ctrl+shift+e",
+          "when": "activeCustomEditorId == 'vscode.markdown.editor' && markdownEditorFocus && isMac"
+        },
+        {
+          "command": "markdown.editor.cursorDocumentStart",
+          "key": "cmd+up",
+          "when": "activeCustomEditorId == 'vscode.markdown.editor' && markdownEditorFocus && isMac"
+        },
+        {
+          "command": "markdown.editor.cursorDocumentStart",
+          "key": "ctrl+home",
+          "when": "activeCustomEditorId == 'vscode.markdown.editor' && markdownEditorFocus && !isMac"
+        },
+        {
+          "command": "markdown.editor.cursorDocumentEnd",
+          "key": "cmd+down",
+          "when": "activeCustomEditorId == 'vscode.markdown.editor' && markdownEditorFocus && isMac"
+        },
+        {
+          "command": "markdown.editor.cursorDocumentEnd",
+          "key": "ctrl+end",
+          "when": "activeCustomEditorId == 'vscode.markdown.editor' && markdownEditorFocus && !isMac"
+        },
+        {
+          "command": "markdown.editor.cursorDocumentStartSelect",
+          "key": "shift+cmd+up",
+          "when": "activeCustomEditorId == 'vscode.markdown.editor' && markdownEditorFocus && isMac"
+        },
+        {
+          "command": "markdown.editor.cursorDocumentStartSelect",
+          "key": "ctrl+shift+home",
+          "when": "activeCustomEditorId == 'vscode.markdown.editor' && markdownEditorFocus && !isMac"
+        },
+        {
+          "command": "markdown.editor.cursorDocumentEndSelect",
+          "key": "shift+cmd+down",
+          "when": "activeCustomEditorId == 'vscode.markdown.editor' && markdownEditorFocus && isMac"
+        },
+        {
+          "command": "markdown.editor.cursorDocumentEndSelect",
+          "key": "ctrl+shift+end",
+          "when": "activeCustomEditorId == 'vscode.markdown.editor' && markdownEditorFocus && !isMac"
+        },
+        {
+          "command": "markdown.editor.selectAll",
+          "key": "cmd+a",
+          "when": "activeCustomEditorId == 'vscode.markdown.editor' && markdownEditorFocus && isMac"
+        },
+        {
+          "command": "markdown.editor.selectAll",
+          "key": "ctrl+a",
+          "when": "activeCustomEditorId == 'vscode.markdown.editor' && markdownEditorFocus && !isMac"
+        },
+        {
+          "command": "markdown.editor.deleteLeft",
+          "key": "ctrl+h",
+          "when": "activeCustomEditorId == 'vscode.markdown.editor' && markdownEditorFocus && isMac"
+        },
+        {
+          "command": "markdown.editor.deleteLeft",
+          "key": "ctrl+backspace",
+          "when": "activeCustomEditorId == 'vscode.markdown.editor' && markdownEditorFocus && isMac"
+        },
+        {
+          "command": "markdown.editor.deleteLeft",
+          "key": "backspace",
+          "when": "activeCustomEditorId == 'vscode.markdown.editor' && markdownEditorFocus"
+        },
+        {
+          "command": "markdown.editor.deleteLeft",
+          "key": "shift+backspace",
+          "when": "activeCustomEditorId == 'vscode.markdown.editor' && markdownEditorFocus"
+        },
+        {
+          "command": "markdown.editor.deleteRight",
+          "key": "ctrl+d",
+          "when": "activeCustomEditorId == 'vscode.markdown.editor' && markdownEditorFocus && isMac"
+        },
+        {
+          "command": "markdown.editor.deleteRight",
+          "key": "ctrl+delete",
+          "when": "activeCustomEditorId == 'vscode.markdown.editor' && markdownEditorFocus && isMac"
+        },
+        {
+          "command": "markdown.editor.deleteRight",
+          "key": "delete",
+          "when": "activeCustomEditorId == 'vscode.markdown.editor' && markdownEditorFocus"
+        },
+        {
+          "command": "markdown.editor.deleteWordLeft",
+          "key": "alt+backspace",
+          "when": "activeCustomEditorId == 'vscode.markdown.editor' && markdownEditorFocus && isMac"
+        },
+        {
+          "command": "markdown.editor.deleteWordLeft",
+          "key": "ctrl+backspace",
+          "when": "activeCustomEditorId == 'vscode.markdown.editor' && markdownEditorFocus && !isMac"
+        },
+        {
+          "command": "markdown.editor.deleteWordRight",
+          "key": "alt+delete",
+          "when": "activeCustomEditorId == 'vscode.markdown.editor' && markdownEditorFocus && isMac"
+        },
+        {
+          "command": "markdown.editor.deleteWordRight",
+          "key": "ctrl+delete",
+          "when": "activeCustomEditorId == 'vscode.markdown.editor' && markdownEditorFocus && !isMac"
+        },
+        {
+          "command": "markdown.editor.deleteLineLeft",
+          "key": "cmd+backspace",
+          "when": "activeCustomEditorId == 'vscode.markdown.editor' && markdownEditorFocus && isMac"
+        },
+        {
+          "command": "markdown.editor.deleteLineRight",
+          "key": "cmd+delete",
+          "when": "activeCustomEditorId == 'vscode.markdown.editor' && markdownEditorFocus && isMac"
+        },
+        {
+          "command": "markdown.editor.deleteLineRight",
+          "key": "ctrl+k",
+          "when": "activeCustomEditorId == 'vscode.markdown.editor' && markdownEditorFocus && isMac"
+        },
+        {
+          "command": "markdown.editor.copyLinesUp",
+          "key": "shift+alt+up",
+          "when": "activeCustomEditorId == 'vscode.markdown.editor' && markdownEditorFocus && isMac"
+        },
+        {
+          "command": "markdown.editor.copyLinesUp",
+          "key": "shift+alt+up",
+          "when": "activeCustomEditorId == 'vscode.markdown.editor' && markdownEditorFocus && isWindows"
+        },
+        {
+          "command": "markdown.editor.copyLinesUp",
+          "key": "ctrl+shift+alt+up",
+          "when": "activeCustomEditorId == 'vscode.markdown.editor' && markdownEditorFocus && isLinux"
+        },
+        {
+          "command": "markdown.editor.copyLinesDown",
+          "key": "shift+alt+down",
+          "when": "activeCustomEditorId == 'vscode.markdown.editor' && markdownEditorFocus && isMac"
+        },
+        {
+          "command": "markdown.editor.copyLinesDown",
+          "key": "shift+alt+down",
+          "when": "activeCustomEditorId == 'vscode.markdown.editor' && markdownEditorFocus && isWindows"
+        },
+        {
+          "command": "markdown.editor.copyLinesDown",
+          "key": "ctrl+shift+alt+down",
+          "when": "activeCustomEditorId == 'vscode.markdown.editor' && markdownEditorFocus && isLinux"
+        },
+        {
+          "command": "markdown.editor.moveLinesUp",
+          "key": "alt+up",
+          "when": "activeCustomEditorId == 'vscode.markdown.editor' && markdownEditorFocus"
+        },
+        {
+          "command": "markdown.editor.moveLinesDown",
+          "key": "alt+down",
+          "when": "activeCustomEditorId == 'vscode.markdown.editor' && markdownEditorFocus"
+        },
+        {
+          "command": "markdown.editor.deleteLines",
+          "key": "shift+cmd+k",
+          "when": "activeCustomEditorId == 'vscode.markdown.editor' && markdownEditorFocus && isMac"
+        },
+        {
+          "command": "markdown.editor.deleteLines",
+          "key": "ctrl+shift+k",
+          "when": "activeCustomEditorId == 'vscode.markdown.editor' && markdownEditorFocus && !isMac"
+        },
+        {
+          "command": "markdown.editor.joinLines",
+          "key": "ctrl+j",
+          "when": "activeCustomEditorId == 'vscode.markdown.editor' && markdownEditorFocus && isMac"
+        },
+        {
+          "command": "markdown.editor.toggleBold",
+          "key": "cmd+b",
+          "when": "activeCustomEditorId == 'vscode.markdown.editor' && markdownEditorFocus && isMac"
+        },
+        {
+          "command": "markdown.editor.toggleBold",
+          "key": "ctrl+b",
+          "when": "activeCustomEditorId == 'vscode.markdown.editor' && markdownEditorFocus && !isMac"
+        },
+        {
+          "command": "markdown.editor.toggleItalic",
+          "key": "cmd+i",
+          "when": "activeCustomEditorId == 'vscode.markdown.editor' && markdownEditorFocus && isMac"
+        },
+        {
+          "command": "markdown.editor.toggleItalic",
+          "key": "ctrl+i",
+          "when": "activeCustomEditorId == 'vscode.markdown.editor' && markdownEditorFocus && !isMac"
+        },
+        {
+          "command": "markdown.editor.toggleLocked",
+          "key": "cmd+e",
+          "when": "activeCustomEditorId == 'vscode.markdown.editor' && markdownEditorFocus && isMac"
+        },
+        {
+          "command": "markdown.editor.undo",
+          "key": "cmd+z",
+          "when": "activeCustomEditorId == 'vscode.markdown.editor' && markdownEditorFocus && isMac"
+        },
+        {
+          "command": "markdown.editor.undo",
+          "key": "ctrl+z",
+          "when": "activeCustomEditorId == 'vscode.markdown.editor' && markdownEditorFocus && !isMac"
+        },
+        {
+          "command": "markdown.editor.redo",
+          "key": "shift+cmd+z",
+          "when": "activeCustomEditorId == 'vscode.markdown.editor' && markdownEditorFocus && isMac"
+        },
+        {
+          "command": "markdown.editor.redo",
+          "key": "ctrl+shift+z",
+          "when": "activeCustomEditorId == 'vscode.markdown.editor' && markdownEditorFocus && !isMac"
+        },
+        {
+          "command": "markdown.editor.redo",
+          "key": "ctrl+y",
+          "when": "activeCustomEditorId == 'vscode.markdown.editor' && markdownEditorFocus && !isMac"
+        },
+        {
+          "command": "markdown.editor.smartEnter",
+          "key": "enter",
+          "when": "activeCustomEditorId == 'vscode.markdown.editor' && markdownEditorFocus"
+        },
+        {
+          "command": "markdown.editor.insertHardLineBreak",
+          "key": "shift+enter",
+          "when": "activeCustomEditorId == 'vscode.markdown.editor' && markdownEditorFocus"
+        },
+        {
+          "command": "markdown.editor.insertParagraph",
+          "key": "cmd+enter",
+          "when": "activeCustomEditorId == 'vscode.markdown.editor' && markdownEditorFocus && isMac"
+        },
+        {
+          "command": "markdown.editor.insertParagraph",
+          "key": "ctrl+enter",
+          "when": "activeCustomEditorId == 'vscode.markdown.editor' && markdownEditorFocus"
+        },
+        {
+          "command": "markdown.editor.openInsertMenu",
+          "key": "cmd+.",
+          "when": "activeCustomEditorId == 'vscode.markdown.editor' && markdownEditorFocus && isMac"
+        },
+        {
+          "command": "markdown.editor.openInsertMenu",
+          "key": "ctrl+.",
+          "when": "activeCustomEditorId == 'vscode.markdown.editor' && markdownEditorFocus && !isMac"
+        },
+        {
+          "command": "markdown.editor.openInsertMenu",
+          "key": "alt+insert",
+          "when": "activeCustomEditorId == 'vscode.markdown.editor' && markdownEditorFocus"
+        }
+      ]
+    },
+    {
+      "folder": "markdown-math",
+      "manifest_name": "markdown-math",
+      "main": true,
+      "browser": true,
+      "points": [
+        "configuration",
+        "grammars",
+        "languages",
+        "markdown.markdownItPlugins",
+        "markdown.previewStyles",
+        "notebookRenderer"
+      ],
+      "commands": [],
+      "keybindings": []
+    },
+    {
+      "folder": "merge-conflict",
+      "manifest_name": "merge-conflict",
+      "main": true,
+      "browser": true,
+      "points": [
+        "commands",
+        "configuration",
+        "menus"
+      ],
+      "commands": [
+        "merge-conflict.accept.all-both",
+        "merge-conflict.accept.all-current",
+        "merge-conflict.accept.all-incoming",
+        "merge-conflict.accept.both",
+        "merge-conflict.accept.current",
+        "merge-conflict.accept.incoming",
+        "merge-conflict.accept.selection",
+        "merge-conflict.compare",
+        "merge-conflict.next",
+        "merge-conflict.previous"
+      ],
+      "keybindings": []
+    },
+    {
+      "folder": "mermaid-markdown-features",
+      "manifest_name": "mermaid-markdown-features",
+      "main": true,
+      "browser": true,
+      "points": [
+        "chatOutputRenderers",
+        "commands",
+        "configuration",
+        "languageModelTools",
+        "markdown.codeBlockEditorProviders",
+        "markdown.markdownItPlugins",
+        "markdown.previewScripts",
+        "menus",
+        "notebookRenderer"
+      ],
+      "commands": [
+        "_mermaid-markdown.copySource",
+        "_mermaid-markdown.openInEditor",
+        "_mermaid-markdown.resetPanZoom"
+      ],
+      "keybindings": []
+    },
+    {
+      "folder": "microsoft-authentication",
+      "manifest_name": "microsoft-authentication",
+      "main": true,
+      "browser": false,
+      "points": [
+        "authentication",
+        "configuration"
+      ],
+      "commands": [],
+      "keybindings": []
+    },
+    {
+      "folder": "notebook-renderers",
+      "manifest_name": "builtin-notebook-renderers",
+      "main": false,
+      "browser": false,
+      "points": [
+        "notebookRenderer"
+      ],
+      "commands": [],
+      "keybindings": []
+    },
+    {
+      "folder": "npm",
+      "manifest_name": "npm",
+      "main": true,
+      "browser": true,
+      "points": [
+        "commands",
+        "configuration",
+        "jsonValidation",
+        "languages",
+        "menus",
+        "taskDefinitions",
+        "terminalQuickFixes",
+        "views"
+      ],
+      "commands": [
+        "npm.debugScript",
+        "npm.openScript",
+        "npm.packageManager",
+        "npm.refresh",
+        "npm.runInstall",
+        "npm.runScript",
+        "npm.runScriptFromFolder",
+        "npm.runSelectedScript"
+      ],
+      "keybindings": []
+    },
+    {
+      "folder": "objective-c",
+      "manifest_name": "objective-c",
+      "main": false,
+      "browser": false,
+      "points": [
+        "grammars",
+        "languages"
+      ],
+      "commands": [],
+      "keybindings": []
+    },
+    {
+      "folder": "pdf-preview",
+      "manifest_name": "pdf-preview",
+      "main": true,
+      "browser": true,
+      "points": [
+        "commands",
+        "customEditors",
+        "keybindings",
+        "menus"
+      ],
+      "commands": [
+        "pdfPreview.find",
+        "pdfPreview.findNext",
+        "pdfPreview.findPrevious",
+        "pdfPreview.goToPage",
+        "pdfPreview.goToSection",
+        "pdfPreview.selectZoom",
+        "pdfPreview.zoomIn",
+        "pdfPreview.zoomOut"
+      ],
+      "keybindings": [
+        {
+          "command": "pdfPreview.find",
+          "key": "ctrl+f",
+          "mac": "cmd+f",
+          "when": "activeCustomEditorId == 'vscode.pdfPreview' && editorAreaFocus"
+        },
+        {
+          "command": "pdfPreview.findNext",
+          "key": "f3",
+          "mac": "cmd+g",
+          "when": "activeCustomEditorId == 'vscode.pdfPreview' && editorAreaFocus"
+        },
+        {
+          "command": "pdfPreview.findPrevious",
+          "key": "shift+f3",
+          "mac": "shift+cmd+g",
+          "when": "activeCustomEditorId == 'vscode.pdfPreview' && editorAreaFocus"
+        },
+        {
+          "command": "pdfPreview.goToPage",
+          "key": "ctrl+g",
+          "when": "activeCustomEditorId == 'vscode.pdfPreview' && editorAreaFocus"
+        }
+      ]
+    },
+    {
+      "folder": "perl",
+      "manifest_name": "perl",
+      "main": false,
+      "browser": false,
+      "points": [
+        "grammars",
+        "languages"
+      ],
+      "commands": [],
+      "keybindings": []
+    },
+    {
+      "folder": "php-language-features",
+      "manifest_name": "php-language-features",
+      "main": true,
+      "browser": false,
+      "points": [
+        "configuration",
+        "jsonValidation"
+      ],
+      "commands": [],
+      "keybindings": []
+    },
+    {
+      "folder": "php",
+      "manifest_name": "php",
+      "main": false,
+      "browser": false,
+      "points": [
+        "grammars",
+        "languages",
+        "snippets"
+      ],
+      "commands": [],
+      "keybindings": []
+    },
+    {
+      "folder": "powershell",
+      "manifest_name": "powershell",
+      "main": false,
+      "browser": false,
+      "points": [
+        "grammars",
+        "languages"
+      ],
+      "commands": [],
+      "keybindings": []
+    },
+    {
+      "folder": "prompt-basics",
+      "manifest_name": "prompt",
+      "main": false,
+      "browser": false,
+      "points": [
+        "configurationDefaults",
+        "grammars",
+        "languages"
+      ],
+      "commands": [],
+      "keybindings": []
+    },
+    {
+      "folder": "pug",
+      "manifest_name": "pug",
+      "main": false,
+      "browser": false,
+      "points": [
+        "configurationDefaults",
+        "grammars",
+        "languages"
+      ],
+      "commands": [],
+      "keybindings": []
+    },
+    {
+      "folder": "python",
+      "manifest_name": "python",
+      "main": false,
+      "browser": false,
+      "points": [
+        "configurationDefaults",
+        "grammars",
+        "languages"
+      ],
+      "commands": [],
+      "keybindings": []
+    },
+    {
+      "folder": "r",
+      "manifest_name": "r",
+      "main": false,
+      "browser": false,
+      "points": [
+        "grammars",
+        "languages"
+      ],
+      "commands": [],
+      "keybindings": []
+    },
+    {
+      "folder": "razor",
+      "manifest_name": "razor",
+      "main": false,
+      "browser": false,
+      "points": [
+        "grammars",
+        "languages"
+      ],
+      "commands": [],
+      "keybindings": []
+    },
+    {
+      "folder": "references-view",
+      "manifest_name": "references-view",
+      "main": true,
+      "browser": true,
+      "points": [
+        "commands",
+        "configuration",
+        "keybindings",
+        "menus",
+        "views",
+        "viewsContainers"
+      ],
+      "commands": [
+        "references-view.clear",
+        "references-view.clearHistory",
+        "references-view.copy",
+        "references-view.copyAll",
+        "references-view.copyPath",
+        "references-view.findImplementations",
+        "references-view.findReferences",
+        "references-view.next",
+        "references-view.pickFromHistory",
+        "references-view.prev",
+        "references-view.refind",
+        "references-view.refresh",
+        "references-view.removeCallItem",
+        "references-view.removeReferenceItem",
+        "references-view.removeTypeItem",
+        "references-view.showCallHierarchy",
+        "references-view.showIncomingCalls",
+        "references-view.showOutgoingCalls",
+        "references-view.showSubtypes",
+        "references-view.showSupertypes",
+        "references-view.showTypeHierarchy"
+      ],
+      "keybindings": [
+        {
+          "command": "references-view.findReferences",
+          "key": "shift+alt+f12",
+          "when": "editorHasReferenceProvider"
+        },
+        {
+          "command": "references-view.next",
+          "key": "f4",
+          "when": "reference-list.hasResult"
+        },
+        {
+          "command": "references-view.prev",
+          "key": "shift+f4",
+          "when": "reference-list.hasResult"
+        },
+        {
+          "command": "references-view.showCallHierarchy",
+          "key": "shift+alt+h",
+          "when": "editorHasCallHierarchyProvider"
+        }
+      ]
+    },
+    {
+      "folder": "restructuredtext",
+      "manifest_name": "restructuredtext",
+      "main": false,
+      "browser": false,
+      "points": [
+        "grammars",
+        "languages"
+      ],
+      "commands": [],
+      "keybindings": []
+    },
+    {
+      "folder": "ruby",
+      "manifest_name": "ruby",
+      "main": false,
+      "browser": false,
+      "points": [
+        "configurationDefaults",
+        "grammars",
+        "languages"
+      ],
+      "commands": [],
+      "keybindings": []
+    },
+    {
+      "folder": "rust",
+      "manifest_name": "rust",
+      "main": false,
+      "browser": false,
+      "points": [
+        "grammars",
+        "languages"
+      ],
+      "commands": [],
+      "keybindings": []
+    },
+    {
+      "folder": "scss",
+      "manifest_name": "scss",
+      "main": false,
+      "browser": false,
+      "points": [
+        "grammars",
+        "languages",
+        "problemMatchers"
+      ],
+      "commands": [],
+      "keybindings": []
+    },
+    {
+      "folder": "search-result",
+      "manifest_name": "search-result",
+      "main": true,
+      "browser": true,
+      "points": [
+        "configurationDefaults",
+        "grammars",
+        "languages"
+      ],
+      "commands": [],
+      "keybindings": []
+    },
+    {
+      "folder": "shaderlab",
+      "manifest_name": "shaderlab",
+      "main": false,
+      "browser": false,
+      "points": [
+        "grammars",
+        "languages"
+      ],
+      "commands": [],
+      "keybindings": []
+    },
+    {
+      "folder": "shellscript",
+      "manifest_name": "shellscript",
+      "main": false,
+      "browser": false,
+      "points": [
+        "configurationDefaults",
+        "grammars",
+        "languages"
+      ],
+      "commands": [],
+      "keybindings": []
+    },
+    {
+      "folder": "simple-browser",
+      "manifest_name": "simple-browser",
+      "main": true,
+      "browser": true,
+      "points": [
+        "commands",
+        "configuration",
+        "menus"
+      ],
+      "commands": [
+        "simpleBrowser.show"
+      ],
+      "keybindings": []
+    },
+    {
+      "folder": "sql",
+      "manifest_name": "sql",
+      "main": false,
+      "browser": false,
+      "points": [
+        "grammars",
+        "languages"
+      ],
+      "commands": [],
+      "keybindings": []
+    },
+    {
+      "folder": "swift",
+      "manifest_name": "swift",
+      "main": false,
+      "browser": false,
+      "points": [
+        "grammars",
+        "languages",
+        "snippets"
+      ],
+      "commands": [],
+      "keybindings": []
+    },
+    {
+      "folder": "terminal-suggest",
+      "manifest_name": "terminal-suggest",
+      "main": true,
+      "browser": false,
+      "points": [
+        "commands",
+        "terminal"
+      ],
+      "commands": [
+        "terminal.integrated.suggest.clearCachedGlobals"
+      ],
+      "keybindings": []
+    },
+    {
+      "folder": "theme-abyss",
+      "manifest_name": "theme-abyss",
+      "main": false,
+      "browser": false,
+      "points": [
+        "themes"
+      ],
+      "commands": [],
+      "keybindings": []
+    },
+    {
+      "folder": "theme-defaults",
+      "manifest_name": "theme-defaults",
+      "main": false,
+      "browser": false,
+      "points": [
+        "iconThemes",
+        "themes"
+      ],
+      "commands": [],
+      "keybindings": []
+    },
+    {
+      "folder": "theme-kimbie-dark",
+      "manifest_name": "theme-kimbie-dark",
+      "main": false,
+      "browser": false,
+      "points": [
+        "themes"
+      ],
+      "commands": [],
+      "keybindings": []
+    },
+    {
+      "folder": "theme-modern-icons",
+      "manifest_name": "vscode-modern-icons",
+      "main": false,
+      "browser": false,
+      "points": [
+        "iconThemes"
+      ],
+      "commands": [],
+      "keybindings": []
+    },
+    {
+      "folder": "theme-monokai-dimmed",
+      "manifest_name": "theme-monokai-dimmed",
+      "main": false,
+      "browser": false,
+      "points": [
+        "themes"
+      ],
+      "commands": [],
+      "keybindings": []
+    },
+    {
+      "folder": "theme-monokai",
+      "manifest_name": "theme-monokai",
+      "main": false,
+      "browser": false,
+      "points": [
+        "themes"
+      ],
+      "commands": [],
+      "keybindings": []
+    },
+    {
+      "folder": "theme-quietlight",
+      "manifest_name": "theme-quietlight",
+      "main": false,
+      "browser": false,
+      "points": [
+        "themes"
+      ],
+      "commands": [],
+      "keybindings": []
+    },
+    {
+      "folder": "theme-red",
+      "manifest_name": "theme-red",
+      "main": false,
+      "browser": false,
+      "points": [
+        "themes"
+      ],
+      "commands": [],
+      "keybindings": []
+    },
+    {
+      "folder": "theme-seti",
+      "manifest_name": "vscode-theme-seti",
+      "main": false,
+      "browser": false,
+      "points": [
+        "iconThemes"
+      ],
+      "commands": [],
+      "keybindings": []
+    },
+    {
+      "folder": "theme-solarized-dark",
+      "manifest_name": "theme-solarized-dark",
+      "main": false,
+      "browser": false,
+      "points": [
+        "themes"
+      ],
+      "commands": [],
+      "keybindings": []
+    },
+    {
+      "folder": "theme-solarized-light",
+      "manifest_name": "theme-solarized-light",
+      "main": false,
+      "browser": false,
+      "points": [
+        "themes"
+      ],
+      "commands": [],
+      "keybindings": []
+    },
+    {
+      "folder": "theme-tomorrow-night-blue",
+      "manifest_name": "theme-tomorrow-night-blue",
+      "main": false,
+      "browser": false,
+      "points": [
+        "themes"
+      ],
+      "commands": [],
+      "keybindings": []
+    },
+    {
+      "folder": "tunnel-forwarding",
+      "manifest_name": "tunnel-forwarding",
+      "main": true,
+      "browser": false,
+      "points": [
+        "commands"
+      ],
+      "commands": [
+        "tunnel-forwarding.restart",
+        "tunnel-forwarding.showLog"
+      ],
+      "keybindings": []
+    },
+    {
+      "folder": "typescript-basics",
+      "manifest_name": "typescript",
+      "main": false,
+      "browser": false,
+      "points": [
+        "grammars",
+        "languages",
+        "semanticTokenScopes",
+        "snippets"
+      ],
+      "commands": [],
+      "keybindings": []
+    },
+    {
+      "folder": "typescript-language-features",
+      "manifest_name": "typescript-language-features",
+      "main": true,
+      "browser": true,
+      "points": [
+        "breakpoints",
+        "commands",
+        "configuration",
+        "jsonValidation",
+        "menus",
+        "problemMatchers",
+        "problemPatterns",
+        "taskDefinitions"
+      ],
+      "commands": [
+        "javascript.goToProjectConfig",
+        "javascript.reloadProjects",
+        "javascript.removeUnusedImports",
+        "javascript.sortImports",
+        "typescript.experimental.disableTsgo",
+        "typescript.experimental.enableTsgo",
+        "typescript.findAllFileReferences",
+        "typescript.goToProjectConfig",
+        "typescript.goToSourceDefinition",
+        "typescript.openTsServerLog",
+        "typescript.reloadProjects",
+        "typescript.removeUnusedImports",
+        "typescript.restartTsServer",
+        "typescript.selectTypeScriptVersion",
+        "typescript.sortImports"
+      ],
+      "keybindings": []
+    },
+    {
+      "folder": "vb",
+      "manifest_name": "vb",
+      "main": false,
+      "browser": false,
+      "points": [
+        "grammars",
+        "languages",
+        "snippets"
+      ],
+      "commands": [],
+      "keybindings": []
+    },
+    {
+      "folder": "vscode-api-tests",
+      "manifest_name": "vscode-api-tests",
+      "main": true,
+      "browser": false,
+      "points": [
+        "breakpoints",
+        "chatParticipants",
+        "configuration",
+        "configurationDefaults",
+        "debuggers",
+        "interactiveSession",
+        "languageModelChatProviders",
+        "languageModelTools",
+        "notebooks",
+        "statusBarItems",
+        "taskDefinitions",
+        "views"
+      ],
+      "commands": [],
+      "keybindings": []
+    },
+    {
+      "folder": "vscode-colorize-perf-tests",
+      "manifest_name": "vscode-colorize-perf-tests",
+      "main": true,
+      "browser": false,
+      "points": [],
+      "commands": [],
+      "keybindings": []
+    },
+    {
+      "folder": "vscode-colorize-tests",
+      "manifest_name": "vscode-colorize-tests",
+      "main": true,
+      "browser": false,
+      "points": [
+        "productIconThemes",
+        "semanticTokenModifiers",
+        "semanticTokenScopes",
+        "semanticTokenTypes"
+      ],
+      "commands": [],
+      "keybindings": []
+    },
+    {
+      "folder": "vscode-test-resolver",
+      "manifest_name": "vscode-test-resolver",
+      "main": true,
+      "browser": true,
+      "points": [
+        "commands",
+        "configuration",
+        "menus",
+        "resourceLabelFormatters"
+      ],
+      "commands": [
+        "vscode-testresolver.currentWindow",
+        "vscode-testresolver.currentWindowManaged",
+        "vscode-testresolver.killServerAndTriggerHandledError",
+        "vscode-testresolver.newWindow",
+        "vscode-testresolver.openTunnel",
+        "vscode-testresolver.showLog",
+        "vscode-testresolver.startRemoteServer",
+        "vscode-testresolver.toggleConnectionPause",
+        "vscode-testresolver.toggleConnectionSlowdown"
+      ],
+      "keybindings": []
+    },
+    {
+      "folder": "xml",
+      "manifest_name": "xml",
+      "main": false,
+      "browser": false,
+      "points": [
+        "grammars",
+        "languages"
+      ],
+      "commands": [],
+      "keybindings": []
+    },
+    {
+      "folder": "yaml",
+      "manifest_name": "yaml",
+      "main": false,
+      "browser": false,
+      "points": [
+        "configurationDefaults",
+        "grammars",
+        "languages"
+      ],
+      "commands": [],
+      "keybindings": []
+    }
+  ]
+}

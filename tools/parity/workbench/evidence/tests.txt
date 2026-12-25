@@ -1,0 +1,22 @@
+✔ syntactic calls only, never comments or arbitrary receiver (15.340903ms)
+✔ literal inline Action2 and keybinding/menu feature occurrences (9.550498ms)
+✔ named and conditional factory actions remain unresolved (1.301268ms)
+✔ spread/computed override cannot claim an overwritten literal ID (3.259324ms)
+✔ keybindings and menus keep identity separate from context (3.21561ms)
+✔ setting registry extracts only setting keys and allows nested schema properties (0.932975ms)
+✔ view arrays, container declarations and dynamic descriptors (3.026482ms)
+✔ upstream manifest JSONC/conditional static declarations (1.786954ms)
+✔ invalid documents fail, and test declarations are excluded from source scope (5.437321ms)
+✔ literal count is distinct per kind, repeated sites kept, scan is deterministic (5.500678ms)
+✔ full Git tree reconstructed, header alone and duplicate paths cannot pass (1.525609ms)
+✔ review is a checked case ledger; an ID never proves behavior (0.75983ms)
+✔ unclassified candidate registrars are surfaced but never counted as verified registrations (1.556134ms)
+✔ Git input reads pinned bytes, not dirty working copy, and rejects wrong root (83.785877ms)
+ℹ tests 14
+ℹ suites 0
+ℹ pass 14
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 726.754262

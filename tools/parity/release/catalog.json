@@ -1,0 +1,368 @@
+{
+  "schema": 1,
+  "baseline": "37fc5ba5256bac94e4b5be1c9a0d8c2d7d1e9d6d",
+  "claim": "Conservative release-gate taxonomy, not a complete upstream feature enumeration.",
+  "domains": [
+    {
+      "id": "window-shell",
+      "modes": [
+        "visual",
+        "keyboard",
+        "accessibility",
+        "workflow"
+      ],
+      "acceptance": "Menus, title/command center, activity and status bars, zoom, density and focus traversal match at multiple sizes."
+    },
+    {
+      "id": "editor-core",
+      "modes": [
+        "workflow",
+        "keyboard"
+      ],
+      "acceptance": "Open/edit/save/revert/encoding/EOL/Unicode/IME/undo/redo/dirty conflicts preserve the same text and selections."
+    },
+    {
+      "id": "editor-view",
+      "modes": [
+        "visual",
+        "workflow"
+      ],
+      "acceptance": "Cursor, glyphs, wrapping, line numbers, gutter, decorations, minimap, folding and scrolling agree per fixture."
+    },
+    {
+      "id": "editor-navigation",
+      "modes": [
+        "keyboard",
+        "workflow"
+      ],
+      "acceptance": "Go-to/peek, selection and smart cursor movement preserve exact positions across edits and views."
+    },
+    {
+      "id": "multicursor-column",
+      "modes": [
+        "keyboard",
+        "workflow"
+      ],
+      "acceptance": "Multiple cursors, box selections and per-cursor undo agree on Unicode and tabs."
+    },
+    {
+      "id": "find-replace",
+      "modes": [
+        "keyboard",
+        "workflow"
+      ],
+      "acceptance": "Find and replace, regex, escaping, case and scope produce matching selections/edit histories."
+    },
+    {
+      "id": "editor-actions",
+      "modes": [
+        "keyboard",
+        "workflow"
+      ],
+      "acceptance": "Typing, paste, auto-closing, commenting, indentation, multicursor transforms, format and code actions agree."
+    },
+    {
+      "id": "groups-layout",
+      "modes": [
+        "visual",
+        "keyboard",
+        "workflow"
+      ],
+      "acceptance": "Tabs/groups/splits/previews/pins/drag/auxiliary windows and restoration maintain document identity and focus."
+    },
+    {
+      "id": "diff-merge",
+      "modes": [
+        "visual",
+        "workflow"
+      ],
+      "acceptance": "Side-by-side and inline diff, merge conflicts, navigation and resulting edits agree."
+    },
+    {
+      "id": "explorer-workspaces",
+      "modes": [
+        "visual",
+        "keyboard",
+        "workflow"
+      ],
+      "acceptance": "Single-folder and multiroot workspaces, hidden/filter/order, file ops, symlinks, watchers and stale state agree."
+    },
+    {
+      "id": "search",
+      "modes": [
+        "keyboard",
+        "workflow"
+      ],
+      "acceptance": "Workspace search/replace and exclusions, alternates, indexing and result navigation match."
+    },
+    {
+      "id": "navigation",
+      "modes": [
+        "keyboard",
+        "workflow"
+      ],
+      "acceptance": "Quick open, command palette, symbols, breadcrumbs, outline, timeline and history honor context and cancellation."
+    },
+    {
+      "id": "commands-keybindings",
+      "modes": [
+        "keyboard",
+        "workflow"
+      ],
+      "acceptance": "Command registry, context rules, chord resolution, command menus and configurable keybindings agree."
+    },
+    {
+      "id": "settings",
+      "modes": [
+        "workflow",
+        "lifecycle"
+      ],
+      "acceptance": "Default/user/workspace/resource/language settings and precedence, Settings UI/JSON, policy and profile switching agree."
+    },
+    {
+      "id": "languages-lexical",
+      "modes": [
+        "visual",
+        "interoperability"
+      ],
+      "acceptance": "Every baseline built-in language fixture verifies grammar, comments, indentation, tokens and injections, not just file extensions."
+    },
+    {
+      "id": "languages-semantic",
+      "modes": [
+        "workflow",
+        "interoperability"
+      ],
+      "acceptance": "Test each supported language's actual provider responses: completions/signatures/hover/references/rename/diagnostics/format/code actions."
+    },
+    {
+      "id": "snippets-emmet",
+      "modes": [
+        "keyboard",
+        "workflow"
+      ],
+      "acceptance": "Tab stops, placeholders, variables, transforms, linked edits and abbreviation expansion match real input."
+    },
+    {
+      "id": "extension-host",
+      "modes": [
+        "lifecycle",
+        "interoperability"
+      ],
+      "acceptance": "Run benign extension activation, API/commands/events/edits/dismissal/disposal, worker isolation and reload compatibility."
+    },
+    {
+      "id": "extensions-management",
+      "modes": [
+        "workflow",
+        "lifecycle"
+      ],
+      "acceptance": "Install trusted local extension packages, version checks, enable/disable, profiles, removal and error reporting."
+    },
+    {
+      "id": "terminal",
+      "modes": [
+        "keyboard",
+        "workflow",
+        "lifecycle"
+      ],
+      "acceptance": "PTY lifecycle, resizing, profiles, split tabs, links, shell integration, environment and remoting compatibility."
+    },
+    {
+      "id": "tasks",
+      "modes": [
+        "workflow",
+        "lifecycle"
+      ],
+      "acceptance": "Manual task discovery/config, dependency graph, problem matchers, terminals and cancellation on explicit fixture."
+    },
+    {
+      "id": "debugger",
+      "modes": [
+        "workflow",
+        "lifecycle",
+        "interoperability"
+      ],
+      "acceptance": "Opt-in real adapter/benign program launch, breakpoints, threads/stack/scopes/variables, evaluate, step, restart/stop."
+    },
+    {
+      "id": "testing",
+      "modes": [
+        "workflow",
+        "lifecycle",
+        "interoperability"
+      ],
+      "acceptance": "A real test extension exercises discovery, run/re-run/debug, cancellation, status, output and coverage views."
+    },
+    {
+      "id": "scm",
+      "modes": [
+        "workflow",
+        "interoperability"
+      ],
+      "acceptance": "Git and contributed SCM providers: diff/hunks, stage/unstage, commit/history/branches and controlled remotes."
+    },
+    {
+      "id": "notebooks",
+      "modes": [
+        "visual",
+        "workflow",
+        "interoperability"
+      ],
+      "acceptance": "Verified notebook serializer, kernel, cell editing/execution, outputs and saved format roundtrip."
+    },
+    {
+      "id": "custom-editors-webviews",
+      "modes": [
+        "workflow",
+        "interoperability",
+        "lifecycle"
+      ],
+      "acceptance": "Trusted local custom editors/webviews support messaging, disposal, persistence and scoped resources."
+    },
+    {
+      "id": "settings-sync-accounts",
+      "modes": [
+        "workflow",
+        "lifecycle"
+      ],
+      "acceptance": "Account and settings synchronization interfaces and state transitions; distinguish proprietary backend availability."
+    },
+    {
+      "id": "remote-workspaces",
+      "modes": [
+        "workflow",
+        "interoperability"
+      ],
+      "acceptance": "Remote authority and virtual file providers, transport changes, workbench reopen and extension-host boundary."
+    },
+    {
+      "id": "workspace-trust",
+      "modes": [
+        "workflow",
+        "lifecycle"
+      ],
+      "acceptance": "Permission/trust changes, restricted mode, explicit execution and safe transition without implicit project execution."
+    },
+    {
+      "id": "profiles-storage-recovery",
+      "modes": [
+        "workflow",
+        "lifecycle"
+      ],
+      "acceptance": "Named profiles, persisted layout, backup, crash recovery, unsaved changes and rollback."
+    },
+    {
+      "id": "accessibility",
+      "modes": [
+        "accessibility",
+        "keyboard"
+      ],
+      "acceptance": "Screen reader names, navigation order, role/state, keyboard-only interaction, high contrast and reduced motion."
+    },
+    {
+      "id": "theming-icons",
+      "modes": [
+        "visual",
+        "workflow"
+      ],
+      "acceptance": "Token/semantic colors, workbench color tokens, file/product icons, custom and bundled theme switching."
+    },
+    {
+      "id": "i18n-input",
+      "modes": [
+        "visual",
+        "keyboard",
+        "workflow"
+      ],
+      "acceptance": "Locale/language packs, key layouts, RTL/bidi text, IME and font fallback coverage on target."
+    },
+    {
+      "id": "cli-platform",
+      "modes": [
+        "workflow",
+        "interoperability"
+      ],
+      "acceptance": "CLI args, URLs, single-instance handoff, opening paths/windows, platform/native integration, portable distribution."
+    },
+    {
+      "id": "data-file-providers",
+      "modes": [
+        "workflow",
+        "interoperability"
+      ],
+      "acceptance": "URI schemes, file providers, binary/large files, encoding, links, transient permission errors."
+    },
+    {
+      "id": "output-problems",
+      "modes": [
+        "visual",
+        "workflow"
+      ],
+      "acceptance": "Diagnostics, markers, notifications, Problems and Output channels filter, navigate and report provider changes."
+    },
+    {
+      "id": "views-contributions",
+      "modes": [
+        "workflow",
+        "accessibility"
+      ],
+      "acceptance": "Contributed tree/table views, containers, menus, status items and lifecycles honor context and accessibility."
+    },
+    {
+      "id": "search-replace-editor",
+      "modes": [
+        "visual",
+        "workflow"
+      ],
+      "acceptance": "Search editor documents, decorations and replacements preserve source ranges and workspace scope."
+    },
+    {
+      "id": "terminal-accessibility",
+      "modes": [
+        "accessibility",
+        "keyboard"
+      ],
+      "acceptance": "Accessible buffer, commands, announcements and terminal keyboard ownership."
+    },
+    {
+      "id": "chat-ai-integration",
+      "modes": [
+        "workflow",
+        "interoperability"
+      ],
+      "acceptance": "Open-source chat/contribution APIs, inline features and optional provider capability separated from commercial services."
+    },
+    {
+      "id": "network-updates-telemetry",
+      "modes": [
+        "workflow",
+        "lifecycle"
+      ],
+      "acceptance": "Network policies, proxy/offline behavior, update mechanics and consent boundaries; do not claim private services."
+    },
+    {
+      "id": "performance",
+      "modes": [
+        "benchmark"
+      ],
+      "acceptance": "Paired representative release builds: startup, typing tail latency, GPU/frame time, save, indexing, RSS, CPU. Results scoped by target."
+    },
+    {
+      "id": "installation-distribution",
+      "modes": [
+        "lifecycle",
+        "interoperability"
+      ],
+      "acceptance": "Verify packaging, installation/upgrade/uninstall, notices, supported architectures and installer integrity on each declared OS."
+    },
+    {
+      "id": "other-dynamic-contributions",
+      "modes": [
+        "workflow",
+        "interoperability"
+      ],
+      "acceptance": "Inventory and reconcile dynamically registered functionality not covered by extraction; no placeholder closure."
+    }
+  ]
+}

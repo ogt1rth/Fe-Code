@@ -1,0 +1,10 @@
+[package]
+name = "fe-problems"
+version = "0.1.0"
+edition = "2021"
+publish = false
+description = "Scoped, revision-verified workbench Problems model"
+
+[dependencies]
+fe-buffer = { path = "../fe-buffer" }
+fe-lsp = { path = "../fe-lsp" }

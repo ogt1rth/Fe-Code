@@ -1,0 +1,23 @@
+[package]
+name = "fe-agent"
+version = "0.1.0"
+edition = "2021"
+publish = false
+description = "Explicitly reviewed scoped coding-agent tasks and bounded typed JSONL transport"
+
+[dependencies]
+serde_json = "1"
+
+[target.'cfg(unix)'.dependencies]
+nix = { version = "=0.28.0", default-features = false, features = ["fs", "signal", "process"] }
+
+[dev-dependencies]
+tempfile = "3"
+
+[features]
+fixture-agent = []
+
+[[bin]]
+name = "fe-agent-fixture"
+path = "src/bin/fixture.rs"
+required-features = ["fixture-agent"]

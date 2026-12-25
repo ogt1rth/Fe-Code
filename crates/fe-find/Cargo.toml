@@ -1,0 +1,9 @@
+[package]
+name = "fe-find"
+version = "0.1.0"
+edition = "2021"
+publish = false
+description = "Bounded native editor find and replace"
+
+[dependencies]
+regex = "1.13"

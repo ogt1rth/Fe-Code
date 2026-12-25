@@ -1,0 +1,13 @@
+[package]
+name = "fe-snippets"
+version = "0.1.0"
+edition = "2021"
+publish = false
+description = "Bounded local JSONC snippet catalog and tabstop expansion"
+
+[dependencies]
+fe-settings = { path = "../fe-settings" }
+serde_json = { version = "1", features = ["preserve_order"] }
+
+[target.'cfg(unix)'.dependencies]
+rustix = { version = "1.1", features = ["fs"] }

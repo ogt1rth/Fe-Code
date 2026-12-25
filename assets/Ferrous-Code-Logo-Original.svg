@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" width="1254" height="1254" viewBox="0 0 1254 1254" role="img" aria-labelledby="title desc">
+  <title id="title">Ferrous Code</title>
+  <desc id="desc">Editable vector reconstruction of the third Ferrous Code app icon: folded cyan and blue F between code chevrons on a dark navy rounded square.</desc>
+  <defs>
+    <linearGradient id="background-gradient" x1="0" y1="75" x2="0" y2="1179" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0d172c"/><stop offset=".49" stop-color="#0b1428"/><stop offset="1" stop-color="#081025"/>
+    </linearGradient>
+    <linearGradient id="ribbon-spine-gradient" x1="485" y1="478" x2="485" y2="1000" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0051c3"/><stop offset=".28" stop-color="#025dde"/><stop offset=".48" stop-color="#0677e8"/><stop offset=".57" stop-color="#0269e3"/><stop offset="1" stop-color="#078ff8"/>
+    </linearGradient>
+    <linearGradient id="upper-ribbon-gradient" x1="400" y1="455" x2="966" y2="344" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#10b4fc"/><stop offset=".28" stop-color="#09cbfd"/><stop offset=".68" stop-color="#03f0fd"/><stop offset="1" stop-color="#03f6fc"/>
+    </linearGradient>
+    <linearGradient id="middle-ribbon-gradient" x1="400" y1="725" x2="845" y2="598" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#11b2fc"/><stop offset=".45" stop-color="#10b8fc"/><stop offset=".7" stop-color="#0bc6fc"/><stop offset="1" stop-color="#06e5fd"/>
+    </linearGradient>
+    <linearGradient id="left-chevron-gradient" x1="250" y1="500" x2="294" y2="767" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0bd5fc"/><stop offset=".54" stop-color="#0ab9fc"/><stop offset="1" stop-color="#10aafa"/>
+    </linearGradient>
+    <linearGradient id="right-chevron-gradient" x1="913" y1="500" x2="1059" y2="766" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#10b6fc"/><stop offset="1" stop-color="#0eacfc"/>
+    </linearGradient>
+  </defs>
+  <g id="background">
+    <rect id="outer-black" width="1254" height="1254" fill="#000000"/>
+    <path id="navy-tile" fill="url(#background-gradient)" d="M319 75 H930 C1070 75 1179 184 1179 325 V929 C1179 1069 1070 1179 930 1179 H320 C182 1179 72 1069 72 929 V325 C72 185 181 75 319 75 Z"/>
+  </g>
+  <g id="ferrous-code-symbol">
+    <path id="left-chevron" fill="url(#left-chevron-gradient)" d="M320 499 C333 499 343 509 344 522 C345 530 342 537 336 543 L250 634 L337 724 C347 735 346 750 337 760 C328 770 314 770 305 761 L196 652 C185 641 186 626 196 615 L304 508 C309 502 314 499 320 499 Z"/>
+    <path id="folded-spine" fill="url(#ribbon-spine-gradient)" d="M400 469 Q400 438 432 421 L617 314 Q625 309 639 309 H953 Q969 309 970 324 Q970 331 964 339 L878 456 Q865 477 842 476 H601 Q589 476 580 482 L580 581 Q590 576 600 576 H825 Q846 576 842 596 Q840 602 836 609 L759 720 Q748 737 730 737 H569 V877 Q569 893 553 905 L433 997 Q418 1008 407 995 Q400 989 400 979 Z"/>
+    <path id="upper-ribbon" fill="url(#upper-ribbon-gradient)" d="M400 469 Q400 439 432 420 L617 314 Q626 309 639 309 H952 Q970 309 970 325 Q970 332 965 338 L877 457 Q863 476 842 476 H602 Q588 476 580 481 L400 572 Z"/>
+    <path id="middle-ribbon" fill="url(#middle-ribbon-gradient)" d="M400 700 L580 582 Q591 575 601 575 H824 Q844 575 842 593 Q841 599 836 608 L759 720 Q748 737 730 737 H569 L400 839 Z"/>
+    <path id="right-chevron" fill="url(#right-chevron-gradient)" d="M930 499 C939 499 946 505 953 513 L1054 615 Q1069 631 1055 648 L946 759 C936 770 922 770 912 759 C903 750 904 736 913 726 L1001 634 L913 542 C903 532 903 518 912 508 Q919 499 930 499 Z"/>
+  </g>
+</svg>

@@ -1,0 +1,5724 @@
+{
+  "upstreamCommit": "37fc5ba5256bac94e4b5be1c9a0d8c2d7d1e9d6d",
+  "scope": {
+    "toc": "top-level and immediate child IDs, not individual settings",
+    "fe": "typed literal keys; runtime implementation and known caveats require their documented fixtures",
+    "common": "exact upstream order intersected with the typed FE registry"
+  },
+  "pinnedCategories": {
+    "editor": [
+      "editor/cursor",
+      "editor/find",
+      "editor/font",
+      "editor/format",
+      "editor/diffEditor",
+      "editor/multiDiffEditor",
+      "editor/minimap",
+      "editor/suggestions",
+      "editor/files"
+    ],
+    "workbench": [
+      "workbench/appearance",
+      "workbench/breadcrumbs",
+      "workbench/editor",
+      "workbench/settings",
+      "workbench/zenmode",
+      "workbench/screencastmode",
+      "workbench/browser"
+    ],
+    "window": [
+      "window/newWindow"
+    ],
+    "chat": [
+      "chat/agent",
+      "chat/appearance",
+      "chat/sessions",
+      "chat/tools",
+      "chat/mcp",
+      "chat/context",
+      "chat/inlineChat",
+      "chat/miscellaneous"
+    ],
+    "features": [
+      "features/accessibilitySignals",
+      "features/accessibility",
+      "features/explorer",
+      "features/search",
+      "features/debug",
+      "features/testing",
+      "features/scm",
+      "features/extensions",
+      "features/terminal",
+      "features/task",
+      "features/problems",
+      "features/output",
+      "features/comments",
+      "features/remote",
+      "features/timeline",
+      "features/notebook",
+      "features/mergeEditor",
+      "features/issueReporter"
+    ],
+    "application": [
+      "application/http",
+      "application/keyboard",
+      "application/update",
+      "application/telemetry",
+      "application/settingsSync",
+      "application/network",
+      "application/experimental",
+      "application/other"
+    ],
+    "security": [
+      "security/workspace"
+    ]
+  },
+  "feRegistry": [
+    "editor.detectIndentation",
+    "editor.fontFamily",
+    "editor.fontSize",
+    "editor.fontWeight",
+    "editor.guides.indentation",
+    "editor.insertSpaces",
+    "editor.lineHeight",
+    "editor.lineNumbers",
+    "editor.minimap.enabled",
+    "editor.mouseWheelZoom",
+    "editor.renderLineHighlight",
+    "editor.renderLineHighlightOnlyWhenFocus",
+    "editor.renderWhitespace",
+    "editor.tabSize",
+    "editor.wordWrap",
+    "editor.wordWrapColumn",
+    "explorer.sortOrder",
+    "explorer.sortOrderLexicographicOptions",
+    "explorer.sortOrderReverse",
+    "files.insertFinalNewline",
+    "files.trimFinalNewlines",
+    "search.searchOnType",
+    "search.searchOnTypeDebouncePeriod",
+    "workbench.colorTheme",
+    "workbench.sideBar.location",
+    "workbench.statusBar.visible"
+  ],
+  "commonlyUsed": [
+    {
+      "id": "editor.fontSize",
+      "registeredInFE": true
+    },
+    {
+      "id": "editor.formatOnSave",
+      "registeredInFE": false
+    },
+    {
+      "id": "files.autoSave",
+      "registeredInFE": false
+    },
+    {
+      "id": "GitHub.copilot-chat.manageExtension",
+      "registeredInFE": false
+    },
+    {
+      "id": "editor.defaultFormatter",
+      "registeredInFE": false
+    },
+    {
+      "id": "editor.fontFamily",
+      "registeredInFE": true
+    },
+    {
+      "id": "editor.wordWrap",
+      "registeredInFE": true
+    },
+    {
+      "id": "chat.agent.maxRequests",
+      "registeredInFE": false
+    },
+    {
+      "id": "files.exclude",
+      "registeredInFE": false
+    },
+    {
+      "id": "workbench.colorTheme",
+      "registeredInFE": true
+    },
+    {
+      "id": "editor.tabSize",
+      "registeredInFE": true
+    },
+    {
+      "id": "editor.mouseWheelZoom",
+      "registeredInFE": true
+    },
+    {
+      "id": "editor.formatOnPaste",
+      "registeredInFE": false
+    }
+  ],
+  "pinnedTocSelectors": {
+    "editor": [
+      "editor.*"
+    ],
+    "editor/cursor": [
+      "editor.cursor*"
+    ],
+    "editor/find": [
+      "editor.find.*"
+    ],
+    "editor/font": [
+      "editor.font*"
+    ],
+    "editor/format": [
+      "editor.format*"
+    ],
+    "editor/diffEditor": [
+      "diffEditor.*"
+    ],
+    "editor/multiDiffEditor": [
+      "multiDiffEditor.*"
+    ],
+    "editor/minimap": [
+      "editor.minimap.*"
+    ],
+    "editor/suggestions": [
+      "editor.*suggest*"
+    ],
+    "editor/files": [
+      "files.*"
+    ],
+    "workbench": [
+      "workbench.*"
+    ],
+    "workbench/appearance": [
+      "workbench.activityBar.*",
+      "workbench.*color*",
+      "workbench.fontAliasing",
+      "workbench.iconTheme",
+      "workbench.sidebar.location",
+      "workbench.*.visible",
+      "workbench.tips.enabled",
+      "workbench.tree.*",
+      "workbench.view.*"
+    ],
+    "workbench/breadcrumbs": [
+      "breadcrumbs.*"
+    ],
+    "workbench/editor": [
+      "workbench.editor.*"
+    ],
+    "workbench/settings": [
+      "workbench.settings.*"
+    ],
+    "workbench/zenmode": [
+      "zenmode.*"
+    ],
+    "workbench/screencastmode": [
+      "screencastMode.*"
+    ],
+    "workbench/browser": [
+      "workbench.browser.*"
+    ],
+    "window": [
+      "window.*"
+    ],
+    "window/newWindow": [
+      "window.*newwindow*"
+    ],
+    "chat/agent": [
+      "chat.agent.*",
+      "chat.checkpoints.*",
+      "chat.editRequests",
+      "chat.requestQueuing.*",
+      "chat.undoRequests.*",
+      "chat.customAgentInSubagent.*",
+      "chat.editing.autoAcceptDelay",
+      "chat.editing.confirmEditRequest*",
+      "chat.planAgent.defaultModel"
+    ],
+    "chat/appearance": [
+      "chat.editor.*",
+      "chat.fontFamily",
+      "chat.fontSize",
+      "chat.math.*",
+      "chat.agentsControl.*",
+      "chat.alternativeToolAction.*",
+      "chat.codeBlock.*",
+      "chat.editing.explainChanges.enabled",
+      "chat.editorAssociations",
+      "chat.extensionUnification.*",
+      "chat.inlineReferences.*",
+      "chat.notifyWindow*",
+      "chat.statusWidget.*",
+      "chat.tips.*",
+      "chat.unifiedAgentsBar.*",
+      "accessibility.signals.chatUserActionRequired",
+      "accessibility.signals.chatResponseReceived"
+    ],
+    "chat/sessions": [
+      "chat.agentSessionProjection.*",
+      "chat.sessions.*",
+      "chat.viewProgressBadge.*",
+      "chat.viewSessions.*",
+      "chat.restoreLastPanelSession",
+      "chat.exitAfterDelegation",
+      "chat.repoInfo.*"
+    ],
+    "chat/tools": [
+      "chat.tools.*",
+      "chat.extensionTools.*"
+    ],
+    "chat/mcp": [
+      "mcp",
+      "chat.mcp.*",
+      "mcp.*"
+    ],
+    "chat/context": [
+      "chat.detectParticipant.*",
+      "chat.experimental.detectParticipant.*",
+      "chat.implicitContext.*",
+      "chat.promptFilesLocations",
+      "chat.instructionsFilesLocations",
+      "chat.modeFilesLocations",
+      "chat.agentFilesLocations",
+      "chat.agentSkillsLocations",
+      "chat.hookFilesLocations",
+      "chat.promptFilesRecommendations",
+      "chat.useAgentsMdFile",
+      "chat.useNestedAgentsMdFiles",
+      "chat.useAgentSkills",
+      "chat.experimental.useSkillAdherencePrompt",
+      "chat.useHooks",
+      "chat.includeApplyingInstructions",
+      "chat.includeReferencedInstructions",
+      "chat.useClaudeMdFile"
+    ],
+    "chat/inlineChat": [
+      "inlineChat.*"
+    ],
+    "chat/miscellaneous": [
+      "chat.allowAnonymousAccess"
+    ],
+    "features/accessibilitySignals": [
+      "accessibility.signal*"
+    ],
+    "features/accessibility": [
+      "accessibility.*"
+    ],
+    "features/explorer": [
+      "explorer.*",
+      "outline.*"
+    ],
+    "features/search": [
+      "search.*"
+    ],
+    "features/debug": [
+      "debug.*",
+      "launch"
+    ],
+    "features/testing": [
+      "testing.*"
+    ],
+    "features/scm": [
+      "scm.*"
+    ],
+    "features/extensions": [
+      "extensions.*"
+    ],
+    "features/terminal": [
+      "terminal.*"
+    ],
+    "features/task": [
+      "task.*"
+    ],
+    "features/problems": [
+      "problems.*"
+    ],
+    "features/output": [
+      "output.*"
+    ],
+    "features/comments": [
+      "comments.*"
+    ],
+    "features/remote": [
+      "remote.*"
+    ],
+    "features/timeline": [
+      "timeline.*"
+    ],
+    "features/notebook": [
+      "notebook.*",
+      "interactiveWindow.*"
+    ],
+    "features/mergeEditor": [
+      "mergeEditor.*"
+    ],
+    "features/issueReporter": [
+      "issueReporter.*"
+    ],
+    "application/http": [
+      "http.*"
+    ],
+    "application/keyboard": [
+      "keyboard.*"
+    ],
+    "application/update": [
+      "update.*"
+    ],
+    "application/telemetry": [
+      "telemetry.*"
+    ],
+    "application/settingsSync": [
+      "settingsSync.*"
+    ],
+    "application/network": [
+      "network.*"
+    ],
+    "application/experimental": [
+      "application.experimental.*"
+    ],
+    "application/other": [
+      "application.*"
+    ],
+    "security": [
+      "security.*"
+    ],
+    "security/workspace": [
+      "security.workspace.*"
+    ]
+  },
+  "coreLiteralScope": {
+    "examined": 187,
+    "withCandidates": 64,
+    "uniqueCandidateIds": 856,
+    "excluded": "Computed keys, inherited/object-spread schemas, runtime registrations and conditional availability are not resolved. A literal schema object is evidence, not a guarantee that it is active on every product/platform.",
+    "feKeysWithEvidence": [
+      "editor.detectIndentation",
+      "editor.fontFamily",
+      "editor.guides.indentation",
+      "editor.insertSpaces",
+      "editor.minimap.enabled",
+      "editor.mouseWheelZoom",
+      "editor.renderLineHighlight",
+      "editor.renderLineHighlightOnlyWhenFocus",
+      "editor.renderWhitespace",
+      "editor.tabSize",
+      "editor.wordWrap",
+      "editor.wordWrapColumn",
+      "explorer.sortOrder",
+      "explorer.sortOrderLexicographicOptions",
+      "explorer.sortOrderReverse",
+      "files.insertFinalNewline",
+      "files.trimFinalNewlines",
+      "search.searchOnType",
+      "search.searchOnTypeDebouncePeriod",
+      "workbench.sideBar.location",
+      "workbench.statusBar.visible"
+    ],
+    "feKeysWithoutThisEvidence": [
+      "editor.fontSize",
+      "editor.fontWeight",
+      "editor.lineHeight",
+      "editor.lineNumbers",
+      "workbench.colorTheme"
+    ]
+  },
+  "coreLiteralEvidence": {
+    "src/vs/editor/common/config/editorConfigurationSchema.ts": [
+      {
+        "id": "editor.tabSize",
+        "line": 26,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "editor.indentSize",
+        "line": 33,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "editor.insertSpaces",
+        "line": 47,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "editor.detectIndentation",
+        "line": 52,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "editor.trimAutoWhitespace",
+        "line": 57,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "editor.largeFileOptimizations",
+        "line": 62,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "editor.wordBasedSuggestions",
+        "line": 67,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "editor.semanticHighlighting.enabled",
+        "line": 80,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "editor.stablePeek",
+        "line": 90,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "editor.maxTokenizationLineLength",
+        "line": 95,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "editor.textMateWebAssembly",
+        "line": 100,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "editor.experimental.asyncTokenization",
+        "line": 108,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "editor.experimental.asyncTokenizationLogging",
+        "line": 114,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "editor.experimental.asyncTokenizationVerification",
+        "line": 119,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "editor.experimental.editorViewGlyphCache",
+        "line": 125,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "editor.experimental.editorViewIncrementalRendering",
+        "line": 136,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "editor.experimental.editorViewOverscan",
+        "line": 142,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "editor.experimental.treeSitterTelemetry",
+        "line": 148,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "editor.experimental.preferTreeSitter.css",
+        "line": 157,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "editor.experimental.preferTreeSitter.typescript",
+        "line": 166,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "editor.experimental.preferTreeSitter.ini",
+        "line": 175,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "editor.experimental.preferTreeSitter.regex",
+        "line": 184,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "editor.dirtyDiff.useDiffPackage",
+        "line": 193,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "editor.minimalEdits.useDiffPackage",
+        "line": 200,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "editor.language.brackets",
+        "line": 207,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "editor.language.colorizedBracketPairs",
+        "line": 225,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "diffEditor.maxComputationTime",
+        "line": 243,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "diffEditor.maxFileSize",
+        "line": 248,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "diffEditor.renderSideBySide",
+        "line": 253,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "diffEditor.renderSideBySideInlineBreakpoint",
+        "line": 259,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "diffEditor.useInlineViewWhenSpaceIsLimited",
+        "line": 264,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "diffEditor.hideOriginalLineNumbers",
+        "line": 270,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "diffEditor.renderMarginRevertIcon",
+        "line": 275,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "diffEditor.renderGutterMenu",
+        "line": 281,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "diffEditor.ignoreTrimWhitespace",
+        "line": 287,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "diffEditor.renderIndicators",
+        "line": 292,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "diffEditor.codeLens",
+        "line": 298,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "diffEditor.wordWrap",
+        "line": 303,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "diffEditor.diffAlgorithm",
+        "line": 313,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "diffEditor.experimental.verifyDiffSampleRate",
+        "line": 325,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "diffEditor.hideUnchangedRegions.enabled",
+        "line": 335,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "diffEditor.hideUnchangedRegions.revealLineCount",
+        "line": 341,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "diffEditor.hideUnchangedRegions.minimumLineCount",
+        "line": 347,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "diffEditor.hideUnchangedRegions.contextLineCount",
+        "line": 353,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "diffEditor.experimental.showMoves",
+        "line": 359,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "diffEditor.experimental.showEmptyDecorations",
+        "line": 364,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "diffEditor.experimental.useTrueInlineView",
+        "line": 369,
+        "evidence": "literal-schema-object"
+      }
+    ],
+    "src/vs/editor/common/config/editorOptions.ts": [
+      {
+        "id": "editor.comments.insertSpace",
+        "line": 1612,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "editor.comments.ignoreEmptyLines",
+        "line": 1617,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "editor.find.cursorMoveOnType",
+        "line": 1877,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "editor.find.seedSearchStringFromSelection",
+        "line": 1882,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "editor.find.autoFindInSelection",
+        "line": 1893,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "editor.find.globalFindClipboard",
+        "line": 1904,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "editor.find.addExtraSpaceOnTop",
+        "line": 1910,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "editor.find.loop",
+        "line": 1915,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "editor.find.closeOnResult",
+        "line": 1920,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "editor.find.history",
+        "line": 1925,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "editor.find.replaceHistory",
+        "line": 1935,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "editor.find.findOnType",
+        "line": 1945,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "editor.gotoLocation.alternativeDefinitionCommand",
+        "line": 2355,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "editor.gotoLocation.alternativeTypeDefinitionCommand",
+        "line": 2361,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "editor.gotoLocation.alternativeDeclarationCommand",
+        "line": 2367,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "editor.gotoLocation.alternativeImplementationCommand",
+        "line": 2373,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "editor.gotoLocation.alternativeReferenceCommand",
+        "line": 2379,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "editor.hover.enabled",
+        "line": 2471,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "editor.hover.delay",
+        "line": 2483,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "editor.hover.sticky",
+        "line": 2490,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "editor.hover.hidingDelay",
+        "line": 2495,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "editor.hover.above",
+        "line": 2501,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "editor.hover.showLongLineWarning",
+        "line": 2506,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "editor.wrappingStrategy",
+        "line": 3230,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "editor.lightbulb.enabled",
+        "line": 3294,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "editor.stickyScroll.enabled",
+        "line": 3355,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "editor.stickyScroll.maxLineCount",
+        "line": 3360,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "editor.stickyScroll.defaultModel",
+        "line": 3367,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "editor.stickyScroll.scrollWithEditor",
+        "line": 3373,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "editor.inlayHints.enabled",
+        "line": 3447,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "editor.inlayHints.fontSize",
+        "line": 3459,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "editor.inlayHints.fontFamily",
+        "line": 3464,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "editor.inlayHints.padding",
+        "line": 3469,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "editor.inlayHints.maximumLength",
+        "line": 3474,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "editor.minimap.enabled",
+        "line": 3656,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "editor.minimap.autohide",
+        "line": 3661,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "editor.minimap.size",
+        "line": 3672,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "editor.minimap.side",
+        "line": 3683,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "editor.minimap.showSlider",
+        "line": 3689,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "editor.minimap.scale",
+        "line": 3695,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "editor.minimap.renderCharacters",
+        "line": 3703,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "editor.minimap.maxColumn",
+        "line": 3708,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "editor.minimap.showRegionSectionHeaders",
+        "line": 3713,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "editor.minimap.showMarkSectionHeaders",
+        "line": 3718,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "editor.minimap.markSectionHeaderRegex",
+        "line": 3723,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "editor.minimap.sectionHeaderFontSize",
+        "line": 3728,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "editor.minimap.sectionHeaderLetterSpacing",
+        "line": 3733,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "editor.padding.top",
+        "line": 3816,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "editor.padding.bottom",
+        "line": 3823,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "editor.parameterHints.enabled",
+        "line": 3881,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "editor.parameterHints.cycle",
+        "line": 3886,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "editor.scrollbar.vertical",
+        "line": 4384,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "editor.scrollbar.horizontal",
+        "line": 4395,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "editor.scrollbar.verticalScrollbarSize",
+        "line": 4406,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "editor.scrollbar.horizontalScrollbarSize",
+        "line": 4411,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "editor.scrollbar.scrollByPage",
+        "line": 4416,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "editor.scrollbar.ignoreHorizontalScrollbarInContentHeight",
+        "line": 4421,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "editor.inlineSuggest.enabled",
+        "line": 4774,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "editor.inlineSuggest.showToolbar",
+        "line": 4779,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "editor.inlineSuggest.syntaxHighlightingEnabled",
+        "line": 4790,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "editor.inlineSuggest.suppressSuggestions",
+        "line": 4795,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "editor.inlineSuggest.suppressInSnippetMode",
+        "line": 4800,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "editor.inlineSuggest.minShowDelay",
+        "line": 4805,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "editor.inlineSuggest.experimental.suppressInlineSuggestions",
+        "line": 4812,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "editor.inlineSuggest.experimental.emptyResponseInformation",
+        "line": 4821,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "editor.inlineSuggest.triggerCommandOnProviderChange",
+        "line": 4830,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "editor.inlineSuggest.experimental.showOnSuggestConflict",
+        "line": 4839,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "editor.inlineSuggest.fontFamily",
+        "line": 4849,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "editor.inlineSuggest.edits.allowCodeShifting",
+        "line": 4855,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "editor.inlineSuggest.edits.showLongDistanceHint",
+        "line": 4862,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "editor.inlineSuggest.edits.longDistanceHintContextLineCount",
+        "line": 4868,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "editor.inlineSuggest.edits.renderSideBySide",
+        "line": 4879,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "editor.inlineSuggest.edits.showCollapsed",
+        "line": 4890,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "editor.bracketPairColorization.enabled",
+        "line": 4983,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "editor.bracketPairColorization.independentColorPoolPerBracketType",
+        "line": 4988,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "editor.guides.bracketPairs",
+        "line": 5067,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "editor.guides.bracketPairsHorizontal",
+        "line": 5078,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "editor.guides.highlightActiveBracketPair",
+        "line": 5089,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "editor.guides.indentation",
+        "line": 5094,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "editor.guides.highlightActiveIndentation",
+        "line": 5099,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "editor.suggest.insertMode",
+        "line": 5375,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "editor.suggest.filterGraceful",
+        "line": 5385,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "editor.suggest.localityBonus",
+        "line": 5390,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "editor.suggest.shareSuggestSelections",
+        "line": 5395,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "editor.suggest.selectionMode",
+        "line": 5400,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "editor.suggest.snippetsPreventQuickSuggestions",
+        "line": 5412,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "editor.suggest.reopenOnDelete",
+        "line": 5417,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "editor.suggest.showIcons",
+        "line": 5423,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "editor.suggest.showStatusBar",
+        "line": 5428,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "editor.suggest.preview",
+        "line": 5433,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "editor.suggest.showInlineDetails",
+        "line": 5438,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "editor.suggest.filteredTypes",
+        "line": 5443,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "editor.suggest.showMethods",
+        "line": 5447,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "editor.suggest.showFunctions",
+        "line": 5452,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "editor.suggest.showConstructors",
+        "line": 5457,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "editor.suggest.showDeprecated",
+        "line": 5462,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "editor.suggest.matchOnWordStartOnly",
+        "line": 5467,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "editor.suggest.showFields",
+        "line": 5472,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "editor.suggest.showVariables",
+        "line": 5477,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "editor.suggest.showClasses",
+        "line": 5482,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "editor.suggest.showStructs",
+        "line": 5487,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "editor.suggest.showInterfaces",
+        "line": 5492,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "editor.suggest.showModules",
+        "line": 5497,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "editor.suggest.showProperties",
+        "line": 5502,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "editor.suggest.showEvents",
+        "line": 5507,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "editor.suggest.showOperators",
+        "line": 5512,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "editor.suggest.showUnits",
+        "line": 5517,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "editor.suggest.showValues",
+        "line": 5522,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "editor.suggest.showConstants",
+        "line": 5527,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "editor.suggest.showEnums",
+        "line": 5532,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "editor.suggest.showEnumMembers",
+        "line": 5537,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "editor.suggest.showKeywords",
+        "line": 5542,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "editor.suggest.showWords",
+        "line": 5547,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "editor.suggest.showColors",
+        "line": 5552,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "editor.suggest.showFiles",
+        "line": 5557,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "editor.suggest.showReferences",
+        "line": 5562,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "editor.suggest.showCustomcolors",
+        "line": 5567,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "editor.suggest.showFolders",
+        "line": 5572,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "editor.suggest.showTypeParameters",
+        "line": 5577,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "editor.suggest.showSnippets",
+        "line": 5582,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "editor.suggest.showUsers",
+        "line": 5587,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "editor.suggest.showIssues",
+        "line": 5592,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "editor.smartSelect.selectLeadingAndTrailingWhitespace",
+        "line": 5677,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "editor.smartSelect.selectSubwords",
+        "line": 5682,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "editor.wrappingIndent",
+        "line": 5812,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "editor.dropIntoEditor.enabled",
+        "line": 5916,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "editor.dropIntoEditor.showDropSelector",
+        "line": 5921,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "editor.pasteAs.enabled",
+        "line": 5983,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "editor.pasteAs.showPasteSelector",
+        "line": 5988,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "editor.acceptSuggestionOnCommitCharacter",
+        "line": 6219,
+        "evidence": "registered-editor-option"
+      },
+      {
+        "id": "editor.acceptSuggestionOnEnter",
+        "line": 6223,
+        "evidence": "registered-editor-option"
+      },
+      {
+        "id": "editor.accessibilityPageSize",
+        "line": 6237,
+        "evidence": "registered-editor-option"
+      },
+      {
+        "id": "editor.allowOverflow",
+        "line": 6243,
+        "evidence": "registered-editor-option"
+      },
+      {
+        "id": "editor.allowVariableLineHeights",
+        "line": 6246,
+        "evidence": "registered-editor-option"
+      },
+      {
+        "id": "editor.allowVariableFonts",
+        "line": 6252,
+        "evidence": "registered-editor-option"
+      },
+      {
+        "id": "editor.allowVariableFontsInAccessibilityMode",
+        "line": 6258,
+        "evidence": "registered-editor-option"
+      },
+      {
+        "id": "editor.ariaLabel",
+        "line": 6265,
+        "evidence": "registered-editor-option"
+      },
+      {
+        "id": "editor.ariaRequired",
+        "line": 6268,
+        "evidence": "registered-editor-option"
+      },
+      {
+        "id": "editor.screenReaderAnnounceInlineSuggestion",
+        "line": 6271,
+        "evidence": "registered-editor-option"
+      },
+      {
+        "id": "editor.autoClosingBrackets",
+        "line": 6278,
+        "evidence": "registered-editor-option"
+      },
+      {
+        "id": "editor.autoClosingComments",
+        "line": 6292,
+        "evidence": "registered-editor-option"
+      },
+      {
+        "id": "editor.autoClosingDelete",
+        "line": 6306,
+        "evidence": "registered-editor-option"
+      },
+      {
+        "id": "editor.autoClosingOvertype",
+        "line": 6319,
+        "evidence": "registered-editor-option"
+      },
+      {
+        "id": "editor.autoClosingQuotes",
+        "line": 6332,
+        "evidence": "registered-editor-option"
+      },
+      {
+        "id": "editor.autoIndent",
+        "line": 6346,
+        "evidence": "registered-editor-option"
+      },
+      {
+        "id": "editor.autoIndentOnPaste",
+        "line": 6362,
+        "evidence": "registered-editor-option"
+      },
+      {
+        "id": "editor.autoIndentOnPasteWithinString",
+        "line": 6366,
+        "evidence": "registered-editor-option"
+      },
+      {
+        "id": "editor.automaticLayout",
+        "line": 6370,
+        "evidence": "registered-editor-option"
+      },
+      {
+        "id": "editor.autoSurround",
+        "line": 6373,
+        "evidence": "registered-editor-option"
+      },
+      {
+        "id": "editor.stickyTabStops",
+        "line": 6389,
+        "evidence": "registered-editor-option"
+      },
+      {
+        "id": "editor.codeLens",
+        "line": 6393,
+        "evidence": "registered-editor-option"
+      },
+      {
+        "id": "editor.codeLensFontFamily",
+        "line": 6397,
+        "evidence": "registered-editor-option"
+      },
+      {
+        "id": "editor.codeLensFontSize",
+        "line": 6401,
+        "evidence": "registered-editor-option"
+      },
+      {
+        "id": "editor.colorDecorators",
+        "line": 6408,
+        "evidence": "registered-editor-option"
+      },
+      {
+        "id": "editor.colorDecoratorsActivatedOn",
+        "line": 6412,
+        "evidence": "registered-editor-option"
+      },
+      {
+        "id": "editor.colorDecoratorsLimit",
+        "line": 6420,
+        "evidence": "registered-editor-option"
+      },
+      {
+        "id": "editor.columnSelection",
+        "line": 6426,
+        "evidence": "registered-editor-option"
+      },
+      {
+        "id": "editor.contextmenu",
+        "line": 6431,
+        "evidence": "registered-editor-option"
+      },
+      {
+        "id": "editor.copyWithSyntaxHighlighting",
+        "line": 6434,
+        "evidence": "registered-editor-option"
+      },
+      {
+        "id": "editor.cursorBlinking",
+        "line": 6438,
+        "evidence": "registered-editor-option"
+      },
+      {
+        "id": "editor.cursorSmoothCaretAnimation",
+        "line": 6445,
+        "evidence": "registered-editor-option"
+      },
+      {
+        "id": "editor.cursorStyle",
+        "line": 6458,
+        "evidence": "registered-editor-option"
+      },
+      {
+        "id": "editor.cursorShape",
+        "line": 6465,
+        "evidence": "registered-editor-option"
+      },
+      {
+        "id": "editor.overtypeCursorStyle",
+        "line": 6471,
+        "evidence": "registered-editor-option"
+      },
+      {
+        "id": "editor.cursorSurroundingLines",
+        "line": 6478,
+        "evidence": "registered-editor-option"
+      },
+      {
+        "id": "editor.cursorSurroundingLinesStyle",
+        "line": 6483,
+        "evidence": "registered-editor-option"
+      },
+      {
+        "id": "editor.cursorWidth",
+        "line": 6495,
+        "evidence": "registered-editor-option"
+      },
+      {
+        "id": "editor.cursorHeight",
+        "line": 6500,
+        "evidence": "registered-editor-option"
+      },
+      {
+        "id": "editor.disableLayerHinting",
+        "line": 6505,
+        "evidence": "registered-editor-option"
+      },
+      {
+        "id": "editor.disableMonospaceOptimizations",
+        "line": 6508,
+        "evidence": "registered-editor-option"
+      },
+      {
+        "id": "editor.domReadOnly",
+        "line": 6511,
+        "evidence": "registered-editor-option"
+      },
+      {
+        "id": "editor.doubleClickSelectsBlock",
+        "line": 6514,
+        "evidence": "registered-editor-option"
+      },
+      {
+        "id": "editor.dragAndDrop",
+        "line": 6518,
+        "evidence": "registered-editor-option"
+      },
+      {
+        "id": "editor.editContext",
+        "line": 6524,
+        "evidence": "registered-editor-option"
+      },
+      {
+        "id": "editor.renderRichScreenReaderContent",
+        "line": 6531,
+        "evidence": "registered-editor-option"
+      },
+      {
+        "id": "editor.experimentalWhitespaceRendering",
+        "line": 6539,
+        "evidence": "registered-editor-option"
+      },
+      {
+        "id": "editor.extraEditorClassName",
+        "line": 6552,
+        "evidence": "registered-editor-option"
+      },
+      {
+        "id": "editor.fastScrollSensitivity",
+        "line": 6555,
+        "evidence": "registered-editor-option"
+      },
+      {
+        "id": "editor.fixedOverflowWidgets",
+        "line": 6561,
+        "evidence": "registered-editor-option"
+      },
+      {
+        "id": "editor.folding",
+        "line": 6564,
+        "evidence": "registered-editor-option"
+      },
+      {
+        "id": "editor.foldingStrategy",
+        "line": 6568,
+        "evidence": "registered-editor-option"
+      },
+      {
+        "id": "editor.foldingHighlight",
+        "line": 6580,
+        "evidence": "registered-editor-option"
+      },
+      {
+        "id": "editor.foldingImportsByDefault",
+        "line": 6584,
+        "evidence": "registered-editor-option"
+      },
+      {
+        "id": "editor.foldingMaximumRegions",
+        "line": 6588,
+        "evidence": "registered-editor-option"
+      },
+      {
+        "id": "editor.unfoldOnClickAfterEndOfLine",
+        "line": 6593,
+        "evidence": "registered-editor-option"
+      },
+      {
+        "id": "editor.fontFamily",
+        "line": 6597,
+        "evidence": "registered-editor-option"
+      },
+      {
+        "id": "editor.formatOnPaste",
+        "line": 6606,
+        "evidence": "registered-editor-option"
+      },
+      {
+        "id": "editor.formatOnType",
+        "line": 6610,
+        "evidence": "registered-editor-option"
+      },
+      {
+        "id": "editor.fullwidthCharacterWidth",
+        "line": 6614,
+        "evidence": "registered-editor-option"
+      },
+      {
+        "id": "editor.glyphMargin",
+        "line": 6626,
+        "evidence": "registered-editor-option"
+      },
+      {
+        "id": "editor.hideCursorInOverviewRuler",
+        "line": 6631,
+        "evidence": "registered-editor-option"
+      },
+      {
+        "id": "editor.inDiffEditor",
+        "line": 6636,
+        "evidence": "registered-editor-option"
+      },
+      {
+        "id": "editor.inertialScroll",
+        "line": 6639,
+        "evidence": "registered-editor-option"
+      },
+      {
+        "id": "editor.letterSpacing",
+        "line": 6643,
+        "evidence": "registered-editor-option"
+      },
+      {
+        "id": "editor.lineNumbersMinChars",
+        "line": 6652,
+        "evidence": "registered-editor-option"
+      },
+      {
+        "id": "editor.linkedEditing",
+        "line": 6656,
+        "evidence": "registered-editor-option"
+      },
+      {
+        "id": "editor.links",
+        "line": 6660,
+        "evidence": "registered-editor-option"
+      },
+      {
+        "id": "editor.matchBrackets",
+        "line": 6665,
+        "evidence": "registered-editor-option"
+      },
+      {
+        "id": "editor.mouseStyle",
+        "line": 6672,
+        "evidence": "registered-editor-option"
+      },
+      {
+        "id": "editor.mouseWheelScrollSensitivity",
+        "line": 6677,
+        "evidence": "registered-editor-option"
+      },
+      {
+        "id": "editor.mouseWheelZoom",
+        "line": 6682,
+        "evidence": "registered-editor-option"
+      },
+      {
+        "id": "editor.multiCursorMergeOverlapping",
+        "line": 6690,
+        "evidence": "registered-editor-option"
+      },
+      {
+        "id": "editor.multiCursorModifier",
+        "line": 6694,
+        "evidence": "registered-editor-option"
+      },
+      {
+        "id": "editor.mouseMiddleClickAction",
+        "line": 6713,
+        "evidence": "registered-editor-option"
+      },
+      {
+        "id": "editor.multiCursorPaste",
+        "line": 6718,
+        "evidence": "registered-editor-option"
+      },
+      {
+        "id": "editor.multiCursorLimit",
+        "line": 6730,
+        "evidence": "registered-editor-option"
+      },
+      {
+        "id": "editor.occurrencesHighlight",
+        "line": 6736,
+        "evidence": "registered-editor-option"
+      },
+      {
+        "id": "editor.occurrencesHighlightDelay",
+        "line": 6749,
+        "evidence": "registered-editor-option"
+      },
+      {
+        "id": "editor.occurrencesHighlightFromAllProviders",
+        "line": 6757,
+        "evidence": "registered-editor-option"
+      },
+      {
+        "id": "editor.overtypeOnPaste",
+        "line": 6763,
+        "evidence": "registered-editor-option"
+      },
+      {
+        "id": "editor.overviewRulerBorder",
+        "line": 6767,
+        "evidence": "registered-editor-option"
+      },
+      {
+        "id": "editor.overviewRulerLanes",
+        "line": 6771,
+        "evidence": "registered-editor-option"
+      },
+      {
+        "id": "editor.peekWidgetDefaultFocus",
+        "line": 6778,
+        "evidence": "registered-editor-option"
+      },
+      {
+        "id": "editor.definitionLinkOpensInPeek",
+        "line": 6791,
+        "evidence": "registered-editor-option"
+      },
+      {
+        "id": "editor.quickSuggestionsDelay",
+        "line": 6796,
+        "evidence": "registered-editor-option"
+      },
+      {
+        "id": "editor.readOnly",
+        "line": 6806,
+        "evidence": "registered-editor-option"
+      },
+      {
+        "id": "editor.renameOnType",
+        "line": 6810,
+        "evidence": "registered-editor-option"
+      },
+      {
+        "id": "editor.renderControlCharacters",
+        "line": 6814,
+        "evidence": "registered-editor-option"
+      },
+      {
+        "id": "editor.renderFinalNewline",
+        "line": 6818,
+        "evidence": "registered-editor-option"
+      },
+      {
+        "id": "editor.renderLineHighlight",
+        "line": 6824,
+        "evidence": "registered-editor-option"
+      },
+      {
+        "id": "editor.renderLineHighlightOnlyWhenFocus",
+        "line": 6838,
+        "evidence": "registered-editor-option"
+      },
+      {
+        "id": "editor.renderValidationDecorations",
+        "line": 6842,
+        "evidence": "registered-editor-option"
+      },
+      {
+        "id": "editor.renderWhitespace",
+        "line": 6847,
+        "evidence": "registered-editor-option"
+      },
+      {
+        "id": "editor.revealHorizontalRightPadding",
+        "line": 6862,
+        "evidence": "registered-editor-option"
+      },
+      {
+        "id": "editor.roundedSelection",
+        "line": 6866,
+        "evidence": "registered-editor-option"
+      },
+      {
+        "id": "editor.scrollBeyondLastColumn",
+        "line": 6872,
+        "evidence": "registered-editor-option"
+      },
+      {
+        "id": "editor.scrollBeyondLastLine",
+        "line": 6877,
+        "evidence": "registered-editor-option"
+      },
+      {
+        "id": "editor.scrollOnMiddleClick",
+        "line": 6881,
+        "evidence": "registered-editor-option"
+      },
+      {
+        "id": "editor.scrollPredominantAxis",
+        "line": 6885,
+        "evidence": "registered-editor-option"
+      },
+      {
+        "id": "editor.selectionClipboard",
+        "line": 6889,
+        "evidence": "registered-editor-option"
+      },
+      {
+        "id": "editor.selectionHighlight",
+        "line": 6896,
+        "evidence": "registered-editor-option"
+      },
+      {
+        "id": "editor.selectionHighlightMaxLength",
+        "line": 6900,
+        "evidence": "registered-editor-option"
+      },
+      {
+        "id": "editor.selectionHighlightMultiline",
+        "line": 6905,
+        "evidence": "registered-editor-option"
+      },
+      {
+        "id": "editor.selectedTextMatchMode",
+        "line": 6909,
+        "evidence": "registered-editor-option"
+      },
+      {
+        "id": "editor.selectOnLineNumbers",
+        "line": 6922,
+        "evidence": "registered-editor-option"
+      },
+      {
+        "id": "editor.showFoldingControls",
+        "line": 6925,
+        "evidence": "registered-editor-option"
+      },
+      {
+        "id": "editor.showUnused",
+        "line": 6938,
+        "evidence": "registered-editor-option"
+      },
+      {
+        "id": "editor.showDeprecated",
+        "line": 6942,
+        "evidence": "registered-editor-option"
+      },
+      {
+        "id": "editor.snippetSuggestions",
+        "line": 6947,
+        "evidence": "registered-editor-option"
+      },
+      {
+        "id": "editor.smoothScrolling",
+        "line": 6962,
+        "evidence": "registered-editor-option"
+      },
+      {
+        "id": "editor.stopRenderingLineAfter",
+        "line": 6966,
+        "evidence": "registered-editor-option"
+      },
+      {
+        "id": "editor.inlineCompletionsAccessibilityVerbose",
+        "line": 6972,
+        "evidence": "registered-editor-option"
+      },
+      {
+        "id": "editor.suggestFontSize",
+        "line": 6974,
+        "evidence": "registered-editor-option"
+      },
+      {
+        "id": "editor.suggestLineHeight",
+        "line": 6979,
+        "evidence": "registered-editor-option"
+      },
+      {
+        "id": "editor.suggestOnTriggerCharacters",
+        "line": 6984,
+        "evidence": "registered-editor-option"
+      },
+      {
+        "id": "editor.suggestSelection",
+        "line": 6988,
+        "evidence": "registered-editor-option"
+      },
+      {
+        "id": "editor.tabCompletion",
+        "line": 7001,
+        "evidence": "registered-editor-option"
+      },
+      {
+        "id": "editor.tabIndex",
+        "line": 7014,
+        "evidence": "registered-editor-option"
+      },
+      {
+        "id": "editor.trimWhitespaceOnDelete",
+        "line": 7018,
+        "evidence": "registered-editor-option"
+      },
+      {
+        "id": "editor.unusualLineTerminators",
+        "line": 7023,
+        "evidence": "registered-editor-option"
+      },
+      {
+        "id": "editor.useShadowDOM",
+        "line": 7036,
+        "evidence": "registered-editor-option"
+      },
+      {
+        "id": "editor.useTabStops",
+        "line": 7039,
+        "evidence": "registered-editor-option"
+      },
+      {
+        "id": "editor.wordBreak",
+        "line": 7043,
+        "evidence": "registered-editor-option"
+      },
+      {
+        "id": "editor.wordSeparators",
+        "line": 7056,
+        "evidence": "registered-editor-option"
+      },
+      {
+        "id": "editor.wordWrap",
+        "line": 7060,
+        "evidence": "registered-editor-option"
+      },
+      {
+        "id": "editor.wordWrapIndicator",
+        "line": 7091,
+        "evidence": "registered-editor-option"
+      },
+      {
+        "id": "editor.wordWrapBreakAfterCharacters",
+        "line": 7100,
+        "evidence": "registered-editor-option"
+      },
+      {
+        "id": "editor.wordWrapBreakBeforeCharacters",
+        "line": 7105,
+        "evidence": "registered-editor-option"
+      },
+      {
+        "id": "editor.wordWrapColumn",
+        "line": 7110,
+        "evidence": "registered-editor-option"
+      },
+      {
+        "id": "editor.wordWrapOverride1",
+        "line": 7123,
+        "evidence": "registered-editor-option"
+      },
+      {
+        "id": "editor.wordWrapOverride2",
+        "line": 7128,
+        "evidence": "registered-editor-option"
+      },
+      {
+        "id": "editor.wrapOnEscapedLineFeeds",
+        "line": 7133,
+        "evidence": "registered-editor-option"
+      },
+      {
+        "id": "editor.defaultColorDecorators",
+        "line": 7141,
+        "evidence": "registered-editor-option"
+      }
+    ],
+    "src/vs/editor/contrib/codeAction/browser/codeActionContributions.ts": [
+      {
+        "id": "editor.codeActionWidget.showHeaders",
+        "line": 29,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "editor.codeActionWidget.includeNearbyQuickFixes",
+        "line": 41,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "editor.codeActions.triggerOnFocusChange",
+        "line": 53,
+        "evidence": "literal-schema-object"
+      }
+    ],
+    "src/vs/editor/contrib/rename/browser/rename.ts": [
+      {
+        "id": "editor.rename.enablePreview",
+        "line": 534,
+        "evidence": "literal-schema-object"
+      }
+    ],
+    "src/vs/platform/agentHost/common/agentHostEnablementService.ts": [
+      {
+        "id": "chat.editor.preferCopilotHarness",
+        "line": 71,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "chat.defaultToCopilotHarness",
+        "line": 87,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "chat.editor.localAgent.enabled",
+        "line": 92,
+        "evidence": "literal-schema-object"
+      }
+    ],
+    "src/vs/platform/keyboardLayout/common/keyboardConfig.ts": [
+      {
+        "id": "keyboard.dispatch",
+        "line": 37,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "keyboard.mapAltGrToCtrlAlt",
+        "line": 45,
+        "evidence": "literal-schema-object"
+      }
+    ],
+    "src/vs/platform/meteredConnection/common/meteredConnection.config.contribution.ts": [
+      {
+        "id": "network.meteredConnection",
+        "line": 17,
+        "evidence": "literal-schema-object"
+      }
+    ],
+    "src/vs/platform/request/common/request.ts": [
+      {
+        "id": "http.useLocalProxyConfiguration",
+        "line": 314,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "http.electronFetch",
+        "line": 329,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "http.proxy",
+        "line": 344,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "http.proxyStrictSSL",
+        "line": 351,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "http.proxyKerberosServicePrincipal",
+        "line": 357,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "http.noProxy",
+        "line": 363,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "http.proxyAuthorization",
+        "line": 370,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "http.proxySupport",
+        "line": 376,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "http.systemCertificates",
+        "line": 390,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "http.systemCertificatesNode",
+        "line": 397,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "http.experimental.systemCertificatesV2",
+        "line": 408,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "http.fetchAdditionalSupport",
+        "line": 415,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "http.webSocketAdditionalSupport",
+        "line": 421,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "http.experimental.networkInterfaceCheckInterval",
+        "line": 427,
+        "evidence": "literal-schema-object"
+      }
+    ],
+    "src/vs/platform/telemetry/common/telemetryService.ts": [
+      {
+        "id": "telemetry.feedback.enabled",
+        "line": 391,
+        "evidence": "literal-schema-object"
+      }
+    ],
+    "src/vs/platform/update/common/update.config.contribution.ts": [
+      {
+        "id": "update.mode",
+        "line": 19,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "update.channel",
+        "line": 59,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "update.enableWindowsBackgroundUpdates",
+        "line": 66,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "update.enableEarlyStaging",
+        "line": 74,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "update.restartWhenIdle",
+        "line": 83,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "update.showReleaseNotes",
+        "line": 103,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "update.showReleaseHighlightsVideo",
+        "line": 111,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "update.showPostInstallInfo",
+        "line": 121,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "update.showOutdatedBuildReminder",
+        "line": 129,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "update.titleBar",
+        "line": 137,
+        "evidence": "literal-schema-object"
+      }
+    ],
+    "src/vs/platform/userDataSync/common/userDataSync.ts": [
+      {
+        "id": "settingsSync.ignoredExtensions",
+        "line": 97,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "settingsSync.ignoredSettings",
+        "line": 111,
+        "evidence": "literal-schema-object"
+      }
+    ],
+    "src/vs/sessions/contrib/providers/remoteAgentHost/browser/remoteAgentHost.contribution.ts": [
+      {
+        "id": "chat.sshRemoteAgentHostCommand",
+        "line": 34,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "chat.wslRemoteAgentHostCommand",
+        "line": 41,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "chat.agentHost.forwardSSHAgent",
+        "line": 48,
+        "evidence": "literal-schema-object"
+      }
+    ],
+    "src/vs/workbench/browser/actions/developerActions.ts": [
+      {
+        "id": "screencastMode.verticalOffset",
+        "line": 1465,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "screencastMode.fontSize",
+        "line": 1472,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "screencastMode.keyboardOptions",
+        "line": 1479,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "screencastMode.keyboardOverlayTimeout",
+        "line": 1518,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "screencastMode.mouseIndicatorColor",
+        "line": 1525,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "screencastMode.mouseIndicatorSize",
+        "line": 1531,
+        "evidence": "literal-schema-object"
+      }
+    ],
+    "src/vs/workbench/browser/parts/editor/breadcrumbs.ts": [
+      {
+        "id": "breadcrumbs.enabled",
+        "line": 166,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "breadcrumbs.filePath",
+        "line": 173,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "breadcrumbs.symbolPath",
+        "line": 184,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "breadcrumbs.symbolSortOrder",
+        "line": 195,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "breadcrumbs.icons",
+        "line": 207,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "breadcrumbs.showEditorType",
+        "line": 212,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "breadcrumbs.showInUntitledFiles",
+        "line": 218,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "breadcrumbs.symbolPathSeparator",
+        "line": 223,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "breadcrumbs.showFiles",
+        "line": 229,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "breadcrumbs.showModules",
+        "line": 235,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "breadcrumbs.showNamespaces",
+        "line": 241,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "breadcrumbs.showPackages",
+        "line": 247,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "breadcrumbs.showClasses",
+        "line": 253,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "breadcrumbs.showMethods",
+        "line": 259,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "breadcrumbs.showProperties",
+        "line": 265,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "breadcrumbs.showFields",
+        "line": 271,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "breadcrumbs.showConstructors",
+        "line": 277,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "breadcrumbs.showEnums",
+        "line": 283,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "breadcrumbs.showInterfaces",
+        "line": 289,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "breadcrumbs.showFunctions",
+        "line": 295,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "breadcrumbs.showVariables",
+        "line": 301,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "breadcrumbs.showConstants",
+        "line": 307,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "breadcrumbs.showStrings",
+        "line": 313,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "breadcrumbs.showNumbers",
+        "line": 319,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "breadcrumbs.showBooleans",
+        "line": 325,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "breadcrumbs.showArrays",
+        "line": 331,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "breadcrumbs.showObjects",
+        "line": 337,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "breadcrumbs.showKeys",
+        "line": 343,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "breadcrumbs.showNull",
+        "line": 349,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "breadcrumbs.showEnumMembers",
+        "line": 355,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "breadcrumbs.showStructs",
+        "line": 361,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "breadcrumbs.showEvents",
+        "line": 367,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "breadcrumbs.showOperators",
+        "line": 373,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "breadcrumbs.showTypeParameters",
+        "line": 379,
+        "evidence": "literal-schema-object"
+      }
+    ],
+    "src/vs/workbench/browser/parts/editor/editorConfiguration.ts": [
+      {
+        "id": "workbench.editor.autoLockGroups",
+        "line": 138,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "workbench.editor.defaultBinaryEditor",
+        "line": 153,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "workbench.editorLargeFileConfirmation",
+        "line": 219,
+        "evidence": "literal-schema-object"
+      }
+    ],
+    "src/vs/workbench/browser/workbench.contribution.ts": [
+      {
+        "id": "workbench.externalBrowser",
+        "line": 38,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "workbench.editor.titleScrollbarSizing",
+        "line": 44,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "workbench.editor.titleScrollbarVisibility",
+        "line": 54,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "workbench.editor.alwaysShowEditorActions",
+        "line": 90,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "workbench.editor.wrapTabs",
+        "line": 95,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "workbench.editor.scrollToSwitchTabs",
+        "line": 108,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "workbench.editor.highlightModifiedTabs",
+        "line": 113,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "workbench.editor.decorations.badges",
+        "line": 118,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "workbench.editor.decorations.colors",
+        "line": 123,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "workbench.editor.labelFormat",
+        "line": 157,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "workbench.editor.untitled.labelFormat",
+        "line": 169,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "workbench.editor.empty.hint",
+        "line": 179,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "workbench.editor.experimental.emptyEditorHintActions",
+        "line": 185,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "workbench.editor.experimental.emptyEditorHintOpenInMarkdownEditor",
+        "line": 192,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "workbench.editor.languageDetection",
+        "line": 199,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "workbench.editor.historyBasedLanguageDetection",
+        "line": 205,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "workbench.editor.preferHistoryBasedLanguageDetection",
+        "line": 210,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "workbench.editor.languageDetectionHints",
+        "line": 215,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "workbench.editor.tabActionLocation",
+        "line": 231,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "workbench.editor.tabActionReserveSpace",
+        "line": 237,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "workbench.editor.tabActionCloseVisibility",
+        "line": 242,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "workbench.editor.tabActionUnpinVisibility",
+        "line": 247,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "workbench.editor.showTabIndex",
+        "line": 252,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "workbench.editor.tabSizing",
+        "line": 257,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "workbench.editor.tabSizingFixedMinWidth",
+        "line": 268,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "workbench.editor.tabSizingFixedMaxWidth",
+        "line": 274,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "window.density.editorTabHeight",
+        "line": 280,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "workbench.editor.pinnedTabSizing",
+        "line": 297,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "workbench.editor.pinnedTabsOnSeparateRow",
+        "line": 308,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "workbench.editor.preventPinnedEditorClose",
+        "line": 313,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "workbench.editor.splitSizing",
+        "line": 325,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "workbench.editor.splitOnDragAndDrop",
+        "line": 337,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "workbench.editor.dragToOpenWindow",
+        "line": 343,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "workbench.editor.newWindowDimensions",
+        "line": 348,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "workbench.editor.focusRecentEditorAfterClose",
+        "line": 359,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "workbench.editor.showIcons",
+        "line": 364,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "workbench.editor.enablePreview",
+        "line": 369,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "workbench.editor.enablePreviewFromQuickOpen",
+        "line": 374,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "workbench.editor.enablePreviewFromCodeNavigation",
+        "line": 381,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "workbench.editor.closeOnFileDelete",
+        "line": 386,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "workbench.editor.openPositioning",
+        "line": 391,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "workbench.editor.openSideBySideDirection",
+        "line": 397,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "workbench.editor.closeEmptyGroups",
+        "line": 403,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "workbench.editor.revealIfOpen",
+        "line": 409,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "workbench.editor.useModal",
+        "line": 414,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "workbench.editor.openLinksInModalOnMiddleClick",
+        "line": 428,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "workbench.editor.swipeToNavigate",
+        "line": 433,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "workbench.editor.navigationScope",
+        "line": 444,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "workbench.editor.restoreViewState",
+        "line": 455,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "workbench.editor.sharedViewState",
+        "line": 461,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "workbench.editor.restoreEditors",
+        "line": 466,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "workbench.editor.splitInGroupLayout",
+        "line": 472,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "workbench.editor.centeredLayoutAutoResize",
+        "line": 482,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "workbench.editor.centeredLayoutFixedWidth",
+        "line": 487,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "workbench.editor.doubleClickTabToToggleEditorGroupSizes",
+        "line": 492,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "workbench.editor.autoExpandMinimizedGroups",
+        "line": 504,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "workbench.editor.limit.enabled",
+        "line": 509,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "workbench.editor.limit.value",
+        "line": 514,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "workbench.editor.limit.excludeDirty",
+        "line": 520,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "workbench.editor.limit.perEditorGroup",
+        "line": 525,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "workbench.localHistory.enabled",
+        "line": 530,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "workbench.localHistory.maxFileSize",
+        "line": 536,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "workbench.localHistory.maxFileEntries",
+        "line": 543,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "workbench.localHistory.exclude",
+        "line": 550,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "workbench.localHistory.mergeWindow",
+        "line": 558,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "workbench.commandPalette.history",
+        "line": 565,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "workbench.commandPalette.preserveInput",
+        "line": 571,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "workbench.commandPalette.experimental.suggestCommands",
+        "line": 576,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "workbench.commandPalette.experimental.askChatLocation",
+        "line": 582,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "workbench.commandPalette.showAskInChat",
+        "line": 593,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "workbench.commandPalette.experimental.enableNaturalLanguageSearch",
+        "line": 599,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "workbench.quickOpen.closeOnFocusLost",
+        "line": 605,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "workbench.quickOpen.preserveInput",
+        "line": 610,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "workbench.settings.openDefaultSettings",
+        "line": 615,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "workbench.settings.useSplitJSON",
+        "line": 620,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "workbench.settings.openDefaultKeybindings",
+        "line": 625,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "workbench.settings.alwaysShowAdvancedSettings",
+        "line": 630,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "workbench.sideBar.location",
+        "line": 635,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "workbench.panel.showLabels",
+        "line": 643,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "workbench.panel.defaultLocation",
+        "line": 648,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "workbench.panel.opensMaximized",
+        "line": 655,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "workbench.secondarySideBar.defaultVisibility",
+        "line": 667,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "workbench.secondarySideBar.forceMaximized",
+        "line": 681,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "workbench.secondarySideBar.showLabels",
+        "line": 688,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "workbench.statusBar.visible",
+        "line": 694,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "workbench.activityBar.iconClickBehavior",
+        "line": 752,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "workbench.view.alwaysShowHeaderActions",
+        "line": 763,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "workbench.view.showQuietly",
+        "line": 768,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "workbench.panel.output",
+        "line": 773,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "workbench.fontAliasing",
+        "line": 780,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "workbench.settings.editor",
+        "line": 794,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "workbench.settings.showAISearchToggle",
+        "line": 805,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "workbench.hover.delay",
+        "line": 810,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "workbench.hover.reducedDelay",
+        "line": 818,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "workbench.reduceMotion",
+        "line": 824,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "workbench.reduceTransparency",
+        "line": 836,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "workbench.navigationControl.enabled",
+        "line": 848,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "workbench.layoutControl.type",
+        "line": 864,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "workbench.tips.enabled",
+        "line": 876,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "window.title",
+        "line": 967,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "window.titleSeparator",
+        "line": 973,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "window.menuBarVisibility",
+        "line": 986,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "window.enableMenuBarMnemonics",
+        "line": 1007,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "window.customMenuBarAltFocus",
+        "line": 1014,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "window.openFilesInNewWindow",
+        "line": 1022,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "window.openFoldersInNewWindow",
+        "line": 1039,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "window.confirmBeforeClose",
+        "line": 1051,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "problems.visibility",
+        "line": 1081,
+        "evidence": "literal-schema-object"
+      }
+    ],
+    "src/vs/workbench/browser/workbench.zenMode.contribution.ts": [
+      {
+        "id": "zenMode.fullScreen",
+        "line": 30,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "zenMode.centerLayout",
+        "line": 35,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "zenMode.showTabs",
+        "line": 40,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "zenMode.hideStatusBar",
+        "line": 51,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "zenMode.hideActivityBar",
+        "line": 56,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "zenMode.hideBreadcrumbs",
+        "line": 61,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "zenMode.hideLineNumbers",
+        "line": 66,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "zenMode.restore",
+        "line": 71,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "zenMode.silentNotifications",
+        "line": 76,
+        "evidence": "literal-schema-object"
+      }
+    ],
+    "src/vs/workbench/common/configuration.ts": [
+      {
+        "id": "security.allowedUNCHosts",
+        "line": 242,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "security.restrictUNCAccess",
+        "line": 253,
+        "evidence": "literal-schema-object"
+      }
+    ],
+    "src/vs/workbench/contrib/accessibility/browser/accessibilityConfiguration.ts": [
+      {
+        "id": "accessibility.signalOptions.volume",
+        "line": 363,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "accessibility.signalOptions.debouncePositionChanges",
+        "line": 371,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "accessibility.signalOptions.experimental.delays.general",
+        "line": 377,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "accessibility.signalOptions.experimental.delays.warningAtPosition",
+        "line": 397,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "accessibility.signalOptions.experimental.delays.errorAtPosition",
+        "line": 416,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "accessibility.signals.save",
+        "line": 918,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "accessibility.signals.format",
+        "line": 952,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "accessibility.underlineLinks",
+        "line": 1011,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "accessibility.debugWatchVariableAnnouncements",
+        "line": 1016,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "accessibility.replEditor.readLastExecutionOutput",
+        "line": 1021,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "accessibility.replEditor.autoFocusReplExecution",
+        "line": 1026,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "accessibility.windowTitleOptimized",
+        "line": 1032,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "accessibility.openChatEditedFiles",
+        "line": 1037,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "accessibility.verboseChatProgressUpdates",
+        "line": 1042,
+        "evidence": "literal-schema-object"
+      }
+    ],
+    "src/vs/workbench/contrib/agentsVoice/browser/agentsVoice.contribution.ts": [
+      {
+        "id": "agents.voice.enabled",
+        "line": 621,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "agents.voice.backendUrl",
+        "line": 666,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "agents.voice.speakResponses",
+        "line": 673,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "agents.voice.voice",
+        "line": 686,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "agents.voice.language",
+        "line": 700,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "agents.voice.showTranscript",
+        "line": 719,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "agents.voice.liveTranscript",
+        "line": 725,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "agents.voice.handsFree",
+        "line": 731,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "agents.voice.turn.silenceMs",
+        "line": 737,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "agents.voice.turn.stopPhrases",
+        "line": 754,
+        "evidence": "literal-schema-object"
+      }
+    ],
+    "src/vs/workbench/contrib/browserView/electron-browser/features/browserDataStorageFeatures.ts": [
+      {
+        "id": "workbench.browser.dataStorage",
+        "line": 160,
+        "evidence": "literal-schema-object"
+      }
+    ],
+    "src/vs/workbench/contrib/browserView/electron-browser/features/browserEditorChatFeatures.ts": [
+      {
+        "id": "workbench.browser.enableChatTools",
+        "line": 1134,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "workbench.browser.experimentalUserTools.enabled",
+        "line": 1154,
+        "evidence": "literal-schema-object"
+      }
+    ],
+    "src/vs/workbench/contrib/browserView/electron-browser/features/browserEditorZoomFeature.ts": [
+      {
+        "id": "workbench.browser.pageZoom",
+        "line": 280,
+        "evidence": "literal-schema-object"
+      }
+    ],
+    "src/vs/workbench/contrib/browserView/electron-browser/features/browserTabManagementFeatures.ts": [
+      {
+        "id": "workbench.browser.showInTitleBar",
+        "line": 1003,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "workbench.browser.openLocalhostLinks",
+        "line": 1018,
+        "evidence": "literal-schema-object"
+      }
+    ],
+    "src/vs/workbench/contrib/chat/browser/aiCustomization/chatCustomizations.contribution.ts": [
+      {
+        "id": "chat.customizations.location",
+        "line": 25,
+        "evidence": "literal-schema-object"
+      }
+    ],
+    "src/vs/workbench/contrib/chat/browser/chat.shared.contribution.ts": [
+      {
+        "id": "chat.experimentalSessionsWindowOverride",
+        "line": 354,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "chat.fontSize",
+        "line": 367,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "chat.fontFamily",
+        "line": 374,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "dictation.enabled",
+        "line": 385,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "dictation.model",
+        "line": 402,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "dictation.experimental.llmCleanup",
+        "line": 454,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "dictation.experimental.llmCleanupModel",
+        "line": 471,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "chat.editor.fontSize",
+        "line": 481,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "chat.editor.fontFamily",
+        "line": 486,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "chat.editor.fontWeight",
+        "line": 491,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "chat.editor.wordWrap",
+        "line": 496,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "chat.editor.lineHeight",
+        "line": 502,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "chat.implicitContext.enabled",
+        "line": 552,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "chat.implicitContext.suggestedContext",
+        "line": 574,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "chat.implicitContext.includeActiveEditor",
+        "line": 580,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "chat.editing.autoAcceptDelay",
+        "line": 587,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "chat.editing.confirmEditRequestRemoval",
+        "line": 594,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "chat.editing.confirmEditRequestRetry",
+        "line": 600,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "chat.editing.explainChanges.enabled",
+        "line": 606,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "chat.tips.enabled",
+        "line": 637,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "chat.upvoteAnimation",
+        "line": 643,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "chat.experimental.detectParticipant.enabled",
+        "line": 656,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "chat.detectParticipant.enabled",
+        "line": 708,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "chat.undoRequests.restoreInput",
+        "line": 1057,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "chat.editRequests",
+        "line": 1062,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "chat.checkpoints.enabled",
+        "line": 1200,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "chat.checkpoints.showFileChanges",
+        "line": 1205,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "chat.approvedAccountOrganizations",
+        "line": 2706,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "chat.allowAnonymousAccess",
+        "line": 2724,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "chat.extensionUnification.enabled",
+        "line": 2769,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "chat.agent.maxRequests",
+        "line": 3260,
+        "evidence": "literal-schema-object"
+      }
+    ],
+    "src/vs/workbench/contrib/chat/browser/sessionObserver/sessionObserver.contribution.ts": [
+      {
+        "id": "chat.nextActionPrediction.suggest.replies",
+        "line": 61,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "chat.nextActionPrediction.suggest.steers",
+        "line": 70,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "chat.nextActionPrediction.suggest.redrafts",
+        "line": 79,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "chat.nextActionPrediction.suggest.answers",
+        "line": 88,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "chat.nextActionPrediction.suggest.planReviews",
+        "line": 97,
+        "evidence": "literal-schema-object"
+      }
+    ],
+    "src/vs/workbench/contrib/comments/browser/comments.contribution.ts": [
+      {
+        "id": "comments.openPanel",
+        "line": 108,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "comments.openView",
+        "line": 115,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "comments.useRelativeTime",
+        "line": 122,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "comments.visible",
+        "line": 127,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "comments.maxHeight",
+        "line": 132,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "comments.collapseOnResolve",
+        "line": 137,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "comments.thread.confirmOnCollapse",
+        "line": 142,
+        "evidence": "literal-schema-object"
+      }
+    ],
+    "src/vs/workbench/contrib/debug/browser/debug.contribution.ts": [
+      {
+        "id": "debug.showVariableTypes",
+        "line": 494,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "debug.allowBreakpointsEverywhere",
+        "line": 499,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "debug.gutterMiddleClickAction",
+        "line": 504,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "debug.openExplorerOnEnd",
+        "line": 516,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "debug.closeReadonlyTabsOnEnd",
+        "line": 521,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "debug.inlineValues",
+        "line": 526,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "debug.toolBarLocation",
+        "line": 537,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "debug.showInStatusBar",
+        "line": 548,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "debug.console.closeOnEnd",
+        "line": 555,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "debug.terminal.clearBeforeReusing",
+        "line": 560,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "debug.openDebug",
+        "line": 565,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "debug.showSubSessionsInToolBar",
+        "line": 570,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "debug.console.fontSize",
+        "line": 575,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "debug.console.fontFamily",
+        "line": 580,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "debug.console.lineHeight",
+        "line": 585,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "debug.console.wordWrap",
+        "line": 590,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "debug.console.historySuggestions",
+        "line": 595,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "debug.console.collapseIdenticalLines",
+        "line": 600,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "debug.console.acceptSuggestionOnEnter",
+        "line": 605,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "debug.console.maximumLines",
+        "line": 610,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "debug.console.filters",
+        "line": 615,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "debug.focusWindowOnBreak",
+        "line": 630,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "debug.focusEditorOnBreak",
+        "line": 635,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "debug.onTaskErrors",
+        "line": 640,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "debug.showBreakpointsInOverviewRuler",
+        "line": 646,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "debug.breakpointsView.presentation",
+        "line": 651,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "debug.showInlineBreakpointCandidates",
+        "line": 657,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "debug.saveBeforeStart",
+        "line": 662,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "debug.confirmOnExit",
+        "line": 673,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "debug.disassemblyView.showSourceCode",
+        "line": 683,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "debug.disassemblyView.closeOnEnd",
+        "line": 688,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "debug.autoExpandLazyVariables",
+        "line": 693,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "debug.enableStatusBarColor",
+        "line": 704,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "debug.hideLauncherWhileDebugging",
+        "line": 709,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "debug.hideSlowPreLaunchWarning",
+        "line": 714,
+        "evidence": "literal-schema-object"
+      }
+    ],
+    "src/vs/workbench/contrib/editSessions/browser/editSessions.contribution.ts": [
+      {
+        "id": "workbench.experimental.cloudChanges.autoStore",
+        "line": 1160,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "workbench.cloudChanges.autoResume",
+        "line": 1171,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "workbench.cloudChanges.continueOn",
+        "line": 1182,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "workbench.experimental.cloudChanges.partialMatches.enabled",
+        "line": 1193,
+        "evidence": "literal-schema-object"
+      }
+    ],
+    "src/vs/workbench/contrib/extensions/browser/extensions.contribution.ts": [
+      {
+        "id": "extensions.autoUpdate",
+        "line": 137,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "extensions.autoUpdateDelay",
+        "line": 170,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "extensions.autoCheckUpdates",
+        "line": 188,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "extensions.ignoreRecommendations",
+        "line": 195,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "extensions.showRecommendationsOnlyOnDemand",
+        "line": 201,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "extensions.closeExtensionDetailsOnViewChange",
+        "line": 207,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "extensions.confirmedUriHandlerExtensionIds",
+        "line": 212,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "extensions.webWorker",
+        "line": 221,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "extensions.supportVirtualWorkspaces",
+        "line": 232,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "extensions.experimental.affinity",
+        "line": 249,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "extensions.experimental.deferredStartupFinishedActivation",
+        "line": 292,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "extensions.experimental.issueQuickAccess",
+        "line": 297,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "extensions.allowOpenInModalEditor",
+        "line": 302,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "extensions.supportNodeGlobalNavigator",
+        "line": 376,
+        "evidence": "literal-schema-object"
+      }
+    ],
+    "src/vs/workbench/contrib/externalTerminal/electron-browser/externalTerminal.contribution.ts": [
+      {
+        "id": "terminal.external.windowsExec",
+        "line": 150,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "terminal.external.osxExec",
+        "line": 156,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "terminal.external.linuxExec",
+        "line": 162,
+        "evidence": "literal-schema-object"
+      }
+    ],
+    "src/vs/workbench/contrib/files/browser/files.contribution.ts": [
+      {
+        "id": "files.encoding",
+        "line": 212,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "files.autoGuessEncoding",
+        "line": 221,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "files.candidateGuessEncodings",
+        "line": 227,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "files.eol",
+        "line": 238,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "files.enableTrash",
+        "line": 254,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "files.trimTrailingWhitespace",
+        "line": 259,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "files.trimTrailingWhitespaceInRegexAndStrings",
+        "line": 265,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "files.insertFinalNewline",
+        "line": 271,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "files.trimFinalNewlines",
+        "line": 277,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "files.autoSave",
+        "line": 283,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "files.autoSaveDelay",
+        "line": 297,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "files.autoSaveWorkspaceFilesOnly",
+        "line": 304,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "files.autoSaveWhenNoErrors",
+        "line": 310,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "files.watcherExclude",
+        "line": 316,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "files.watcherInclude",
+        "line": 334,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "files.defaultLanguage",
+        "line": 344,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "files.restoreUndoStack",
+        "line": 371,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "files.saveConflictResolution",
+        "line": 376,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "files.dialog.defaultPath",
+        "line": 390,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "files.simpleDialog.enable",
+        "line": 397,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "files.simpleDialog.selectInitialPath",
+        "line": 402,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "files.participants.timeout",
+        "line": 413,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "editor.formatOnSave",
+        "line": 424,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "editor.formatOnSaveMode",
+        "line": 429,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "explorer.openEditors.visible",
+        "line": 454,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "explorer.openEditors.minVisible",
+        "line": 460,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "explorer.openEditors.sortOrder",
+        "line": 466,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "explorer.focusEditorOnSingleClick",
+        "line": 477,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "explorer.autoReveal",
+        "line": 482,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "explorer.autoRevealExclude",
+        "line": 493,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "explorer.enableDragAndDrop",
+        "line": 517,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "explorer.confirmDragAndDrop",
+        "line": 522,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "explorer.confirmPasteNative",
+        "line": 527,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "explorer.confirmDelete",
+        "line": 532,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "explorer.enableUndo",
+        "line": 537,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "explorer.confirmUndo",
+        "line": 542,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "explorer.expandSingleFolderWorkspaces",
+        "line": 553,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "explorer.sortOrder",
+        "line": 558,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "explorer.sortOrderLexicographicOptions",
+        "line": 572,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "explorer.sortOrderReverse",
+        "line": 584,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "explorer.decorations.colors",
+        "line": 589,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "explorer.decorations.badges",
+        "line": 594,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "explorer.incrementalNaming",
+        "line": 599,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "explorer.autoOpenDroppedFile",
+        "line": 610,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "explorer.compactFolders",
+        "line": 615,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "explorer.copyRelativePathSeparator",
+        "line": 620,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "explorer.copyPathSeparator",
+        "line": 635,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "explorer.excludeGitIgnore",
+        "line": 650,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "explorer.fileNesting.enabled",
+        "line": 656,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "explorer.fileNesting.expand",
+        "line": 662,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "explorer.fileNesting.patterns",
+        "line": 667,
+        "evidence": "literal-schema-object"
+      }
+    ],
+    "src/vs/workbench/contrib/imageCarousel/common/imageCarouselConfiguration.ts": [
+      {
+        "id": "imageCarousel.explorerContextMenu.enabled",
+        "line": 17,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "imageCarousel.chat.enabled",
+        "line": 23,
+        "evidence": "literal-schema-object"
+      }
+    ],
+    "src/vs/workbench/contrib/issue/browser/issue.contribution.ts": [
+      {
+        "id": "issueReporter.experimental.webReporter",
+        "line": 31,
+        "evidence": "literal-schema-object"
+      }
+    ],
+    "src/vs/workbench/contrib/issue/electron-browser/issue.contribution.ts": [
+      {
+        "id": "issueReporter.wizard.enabled",
+        "line": 62,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "issueReporter.wizard.openLocation",
+        "line": 68,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "issueReporter.wizard.fullWorkspaceScan",
+        "line": 92,
+        "evidence": "literal-schema-object"
+      }
+    ],
+    "src/vs/workbench/contrib/markers/browser/markers.contribution.ts": [
+      {
+        "id": "problems.autoReveal",
+        "line": 99,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "problems.defaultViewMode",
+        "line": 104,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "problems.showCurrentInStatus",
+        "line": 110,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "problems.sortOrder",
+        "line": 115,
+        "evidence": "literal-schema-object"
+      }
+    ],
+    "src/vs/workbench/contrib/markers/browser/markersFileDecorations.ts": [
+      {
+        "id": "problems.decorations.enabled",
+        "line": 109,
+        "evidence": "literal-schema-object"
+      }
+    ],
+    "src/vs/workbench/contrib/mergeEditor/browser/mergeEditor.contribution.ts": [
+      {
+        "id": "mergeEditor.diffAlgorithm",
+        "line": 46,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "mergeEditor.showDeletionMarkers",
+        "line": 57,
+        "evidence": "literal-schema-object"
+      }
+    ],
+    "src/vs/workbench/contrib/notebook/browser/contrib/navigation/arrow.ts": [
+      {
+        "id": "notebook.navigation.allowNavigateToSurroundingCells",
+        "line": 475,
+        "evidence": "literal-schema-object"
+      }
+    ],
+    "src/vs/workbench/contrib/notebook/browser/diff/notebookDiffActions.ts": [
+      {
+        "id": "notebook.diff.ignoreMetadata",
+        "line": 735,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "notebook.diff.ignoreOutputs",
+        "line": 740,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "notebook.diff.experimental.toggleInline",
+        "line": 745,
+        "evidence": "literal-schema-object"
+      }
+    ],
+    "src/vs/workbench/contrib/notebook/browser/view/cellParts/cellEditorOptions.ts": [
+      {
+        "id": "notebook.lineNumbers",
+        "line": 197,
+        "evidence": "literal-schema-object"
+      }
+    ],
+    "src/vs/workbench/contrib/outline/browser/outline.contribution.ts": [
+      {
+        "id": "outline.showFiles",
+        "line": 82,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "outline.showModules",
+        "line": 88,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "outline.showNamespaces",
+        "line": 94,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "outline.showPackages",
+        "line": 100,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "outline.showClasses",
+        "line": 106,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "outline.showMethods",
+        "line": 112,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "outline.showProperties",
+        "line": 118,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "outline.showFields",
+        "line": 124,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "outline.showConstructors",
+        "line": 130,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "outline.showEnums",
+        "line": 136,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "outline.showInterfaces",
+        "line": 142,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "outline.showFunctions",
+        "line": 148,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "outline.showVariables",
+        "line": 154,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "outline.showConstants",
+        "line": 160,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "outline.showStrings",
+        "line": 166,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "outline.showNumbers",
+        "line": 172,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "outline.showBooleans",
+        "line": 178,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "outline.showArrays",
+        "line": 184,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "outline.showObjects",
+        "line": 190,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "outline.showKeys",
+        "line": 196,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "outline.showNull",
+        "line": 202,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "outline.showEnumMembers",
+        "line": 208,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "outline.showStructs",
+        "line": 214,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "outline.showEvents",
+        "line": 220,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "outline.showOperators",
+        "line": 226,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "outline.showTypeParameters",
+        "line": 232,
+        "evidence": "literal-schema-object"
+      }
+    ],
+    "src/vs/workbench/contrib/output/browser/output.contribution.ts": [
+      {
+        "id": "output.smartScroll.enabled",
+        "line": 845,
+        "evidence": "literal-schema-object"
+      }
+    ],
+    "src/vs/workbench/contrib/performance/browser/performance.contribution.ts": [
+      {
+        "id": "telemetry.performance.inputLatencySamplingProbability",
+        "line": 147,
+        "evidence": "literal-schema-object"
+      }
+    ],
+    "src/vs/workbench/contrib/performance/electron-browser/performance.contribution.ts": [
+      {
+        "id": "application.experimental.rendererProfiling",
+        "line": 30,
+        "evidence": "literal-schema-object"
+      }
+    ],
+    "src/vs/workbench/contrib/preferences/common/preferencesContribution.ts": [
+      {
+        "id": "workbench.settings.enableNaturalLanguageSearch",
+        "line": 117,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "workbench.settings.settingsSearchTocBehavior",
+        "line": 124,
+        "evidence": "literal-schema-object"
+      }
+    ],
+    "src/vs/workbench/contrib/remote/browser/remoteIndicator.ts": [
+      {
+        "id": "workbench.remoteIndicator.showExtensionRecommendations",
+        "line": 870,
+        "evidence": "literal-schema-object"
+      }
+    ],
+    "src/vs/workbench/contrib/remote/common/remote.contribution.ts": [
+      {
+        "id": "remote.extensionKind",
+        "line": 209,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "remote.restoreForwardedPorts",
+        "line": 222,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "remote.autoForwardPorts",
+        "line": 227,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "remote.autoForwardPortsSource",
+        "line": 232,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "remote.autoForwardPortsFallback",
+        "line": 243,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "remote.forwardOnOpen",
+        "line": 248,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "remote.portsAttributes",
+        "line": 256,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "remote.otherPortsAttributes",
+        "line": 317,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "remote.localPortHost",
+        "line": 358,
+        "evidence": "literal-schema-object"
+      }
+    ],
+    "src/vs/workbench/contrib/remote/electron-browser/remote.contribution.ts": [
+      {
+        "id": "remote.downloadExtensionsLocally",
+        "line": 216,
+        "evidence": "literal-schema-object"
+      }
+    ],
+    "src/vs/workbench/contrib/sash/browser/sash.contribution.ts": [
+      {
+        "id": "workbench.sash.autoHideGrippers",
+        "line": 24,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "workbench.sash.autoHideGrippersDelay",
+        "line": 29,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "workbench.sash.size",
+        "line": 36,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "workbench.sash.hoverDelay",
+        "line": 43,
+        "evidence": "literal-schema-object"
+      }
+    ],
+    "src/vs/workbench/contrib/scm/browser/quickDiff.contribution.ts": [
+      {
+        "id": "scm.diffDecorations",
+        "line": 41,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "scm.diffDecorationsGutterWidth",
+        "line": 54,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "scm.diffDecorationsGutterVisibility",
+        "line": 60,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "scm.diffDecorationsGutterAction",
+        "line": 70,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "scm.diffDecorationsGutterPattern",
+        "line": 80,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "scm.diffDecorationsIgnoreTrimWhitespace",
+        "line": 99,
+        "evidence": "literal-schema-object"
+      }
+    ],
+    "src/vs/workbench/contrib/scm/browser/scm.contribution.ts": [
+      {
+        "id": "scm.diffDecorations",
+        "line": 169,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "scm.diffDecorationsGutterWidth",
+        "line": 182,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "scm.diffDecorationsGutterVisibility",
+        "line": 188,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "scm.diffDecorationsGutterAction",
+        "line": 198,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "scm.diffDecorationsGutterPattern",
+        "line": 208,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "scm.diffDecorationsIgnoreTrimWhitespace",
+        "line": 227,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "scm.alwaysShowActions",
+        "line": 238,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "scm.countBadge",
+        "line": 243,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "scm.providerCountBadge",
+        "line": 254,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "scm.defaultViewMode",
+        "line": 265,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "scm.defaultViewSortKey",
+        "line": 275,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "scm.autoReveal",
+        "line": 286,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "scm.inputFontFamily",
+        "line": 291,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "scm.inputFontSize",
+        "line": 296,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "scm.inputMaxLineCount",
+        "line": 301,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "scm.inputMinLineCount",
+        "line": 308,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "scm.alwaysShowRepositories",
+        "line": 315,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "scm.repositories.sortOrder",
+        "line": 320,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "scm.repositories.visible",
+        "line": 331,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "scm.repositories.selectionMode",
+        "line": 336,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "scm.repositories.explorer",
+        "line": 346,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "scm.showActionButton",
+        "line": 352,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "scm.showInputActionButton",
+        "line": 357,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "scm.workingSets.enabled",
+        "line": 362,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "scm.workingSets.default",
+        "line": 367,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "scm.compactFolders",
+        "line": 377,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "scm.structuralDiff.enabled",
+        "line": 382,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "scm.graph.pageOnScroll",
+        "line": 388,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "scm.graph.pageSize",
+        "line": 393,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "scm.graph.badges",
+        "line": 400,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "scm.graph.showIncomingChanges",
+        "line": 410,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "scm.graph.showOutgoingChanges",
+        "line": 415,
+        "evidence": "literal-schema-object"
+      }
+    ],
+    "src/vs/workbench/contrib/search/browser/search.common.contribution.ts": [
+      {
+        "id": "search.useIgnoreFiles",
+        "line": 63,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "search.useGlobalIgnoreFiles",
+        "line": 74,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "search.useParentIgnoreFiles",
+        "line": 80,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "search.ripgrep.maxThreads",
+        "line": 86,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "search.followSymlinks",
+        "line": 91,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "search.smartCase",
+        "line": 96,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "search.maxResults",
+        "line": 101,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "search.sortOrder",
+        "line": 106,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "search.searchOnType",
+        "line": 120,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "search.searchOnTypeDebouncePeriod",
+        "line": 125,
+        "evidence": "literal-schema-object"
+      }
+    ],
+    "src/vs/workbench/contrib/search/browser/search.contribution.ts": [
+      {
+        "id": "search.quickOpen.includeSymbols",
+        "line": 117,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "search.quickOpen.includeHistory",
+        "line": 122,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "search.quickOpen.history.filterSortOrder",
+        "line": 128,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "search.globalFindClipboard",
+        "line": 138,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "search.collapseResults",
+        "line": 144,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "search.useReplacePreview",
+        "line": 155,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "search.showLineNumbers",
+        "line": 160,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "search.actionsPosition",
+        "line": 165,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "search.seedWithNearestWord",
+        "line": 175,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "search.seedOnFocus",
+        "line": 180,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "search.decorations.colors",
+        "line": 185,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "search.decorations.badges",
+        "line": 190,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "search.defaultViewMode",
+        "line": 195,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "search.quickAccess.preserveInput",
+        "line": 205,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "search.experimental.closedNotebookRichContentResults",
+        "line": 210,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "search.searchView.semanticSearchBehavior",
+        "line": 215,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "search.searchView.keywordSuggestions",
+        "line": 227,
+        "evidence": "literal-schema-object"
+      }
+    ],
+    "src/vs/workbench/contrib/searchEditor/browser/searchEditor.contribution.ts": [
+      {
+        "id": "search.searchEditor.doubleClickBehaviour",
+        "line": 66,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "search.searchEditor.singleClickBehaviour",
+        "line": 77,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "search.searchEditor.reusePriorSearchConfiguration",
+        "line": 87,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "search.searchEditor.defaultNumberOfContextLines",
+        "line": 92,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "search.searchEditor.focusResultsOnSearch",
+        "line": 97,
+        "evidence": "literal-schema-object"
+      }
+    ],
+    "src/vs/workbench/contrib/share/browser/share.contribution.ts": [
+      {
+        "id": "workbench.experimental.share.enabled",
+        "line": 165,
+        "evidence": "literal-schema-object"
+      }
+    ],
+    "src/vs/workbench/contrib/snippets/browser/snippets.contribution.ts": [
+      {
+        "id": "editor.snippets.codeActions.enabled",
+        "line": 40,
+        "evidence": "literal-schema-object"
+      }
+    ],
+    "src/vs/workbench/contrib/timeline/browser/timeline.contribution.ts": [
+      {
+        "id": "timeline.pageSize",
+        "line": 53,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "timeline.pageOnScroll",
+        "line": 58,
+        "evidence": "literal-schema-object"
+      }
+    ],
+    "src/vs/workbench/contrib/url/browser/url.contribution.ts": [
+      {
+        "id": "workbench.trustedDomains.promptInTrustedWorkspace",
+        "line": 85,
+        "evidence": "literal-schema-object"
+      }
+    ],
+    "src/vs/workbench/contrib/welcomeGettingStarted/browser/gettingStarted.contribution.ts": [
+      {
+        "id": "workbench.welcomePage.walkthroughs.openOnInstall",
+        "line": 309,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "workbench.startupEditor",
+        "line": 315,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "workbench.welcomePage.preferReducedMotion",
+        "line": 333,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "workbench.welcomePage.experimentalOnboarding",
+        "line": 340,
+        "evidence": "literal-schema-object"
+      }
+    ],
+    "src/vs/workbench/electron-browser/desktop.contribution.ts": [
+      {
+        "id": "application.shellEnvironmentResolutionTimeout",
+        "line": 147,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "window.confirmSaveUntitledWorkspace",
+        "line": 166,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "window.openWithoutArgumentsInNewWindow",
+        "line": 171,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "window.restoreWindows",
+        "line": 182,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "window.restoreFullscreen",
+        "line": 196,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "window.zoomLevel",
+        "line": 202,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "window.zoomPerWindow",
+        "line": 211,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "window.newWindowDimensions",
+        "line": 217,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "window.closeWhenEmpty",
+        "line": 231,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "window.doubleClickIconToClose",
+        "line": 236,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "window.titleBarStyle",
+        "line": 242,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "window.controlsStyle",
+        "line": 249,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "window.customTitleBarVisibility",
+        "line": 257,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "window.menuStyle",
+        "line": 271,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "window.dialogStyle",
+        "line": 292,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "window.nativeTabs",
+        "line": 300,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "window.nativeFullScreen",
+        "line": 307,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "window.clickThroughInactive",
+        "line": 314,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "window.border",
+        "line": 321,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "telemetry.enableCrashReporter",
+        "line": 348,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "keyboard.touchbar.enabled",
+        "line": 365,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "keyboard.touchbar.ignored",
+        "line": 371,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "security.promptForLocalFileProtocolHandling",
+        "line": 387,
+        "evidence": "literal-schema-object"
+      },
+      {
+        "id": "security.promptForRemoteFileProtocolHandling",
+        "line": 393,
+        "evidence": "literal-schema-object"
+      }
+    ],
+    "src/vs/workbench/services/assignment/common/assignmentService.ts": [
+      {
+        "id": "workbench.enableExperiments",
+        "line": 766,
+        "evidence": "literal-schema-object"
+      }
+    ],
+    "src/vs/workbench/services/keybinding/browser/keyboardLayoutService.ts": [
+      {
+        "id": "keyboard.layout",
+        "line": 649,
+        "evidence": "literal-schema-object"
+      }
+    ]
+  },
+  "feAdditionalVerifiedRegistrations": {
+    "editor.fontSize": [
+      {
+        "file": "src/vs/editor/common/config/editorOptions.ts",
+        "line": 2200
+      },
+      {
+        "file": "src/vs/editor/common/config/editorOptions.ts",
+        "line": 6603
+      }
+    ],
+    "editor.fontWeight": [
+      {
+        "file": "src/vs/editor/common/config/editorOptions.ts",
+        "line": 2236
+      },
+      {
+        "file": "src/vs/editor/common/config/editorOptions.ts",
+        "line": 6604
+      }
+    ],
+    "editor.lineHeight": [
+      {
+        "file": "src/vs/editor/common/config/editorOptions.ts",
+        "line": 3538
+      },
+      {
+        "file": "src/vs/editor/common/config/editorOptions.ts",
+        "line": 6650
+      }
+    ],
+    "editor.lineNumbers": [
+      {
+        "file": "src/vs/editor/common/config/editorOptions.ts",
+        "line": 4088
+      },
+      {
+        "file": "src/vs/editor/common/config/editorOptions.ts",
+        "line": 6651
+      }
+    ],
+    "workbench.colorTheme": [
+      {
+        "file": "src/vs/workbench/services/themes/common/workbenchThemeService.ts",
+        "line": 25
+      },
+      {
+        "file": "src/vs/workbench/services/themes/common/themeConfiguration.ts",
+        "line": 137
+      }
+    ]
+  },
+  "builtInManifestScope": {
+    "examined": 96,
+    "declaring": 24,
+    "declarations": 749,
+    "uniqueSettingIds": 749,
+    "excluded": "core TS registrations, dynamic or computed settings, language defaults, extension configurationDefaults, nested tests/tools, runtime installs",
+    "unreadable": []
+  },
+  "builtInManifestDeclarations": {
+    "extensions/copilot/package.json": [
+      "github.copilot.chat.additionalReadAccessPaths",
+      "github.copilot.chat.agent.autoFix",
+      "github.copilot.chat.agent.backgroundTodoAgent.enabled",
+      "github.copilot.chat.agent.currentEditorContext.enabled",
+      "github.copilot.chat.agent.largeToolResultsToDisk.enabled",
+      "github.copilot.chat.agent.largeToolResultsToDisk.thresholdBytes",
+      "github.copilot.chat.agent.longToolCallCachePreservation.enabled",
+      "github.copilot.chat.agent.longToolCallCachePreservation.maxProbes",
+      "github.copilot.chat.agent.omitFileAttachmentContents",
+      "github.copilot.chat.agent.temperature",
+      "github.copilot.chat.agentDebugLog.fileLogging.enabled",
+      "github.copilot.chat.agentDebugLog.fileLogging.flushIntervalMs",
+      "github.copilot.chat.agentDebugLog.fileLogging.maxRetainedSessionLogs",
+      "github.copilot.chat.agentDebugLog.fileLogging.maxSessionLogSizeMB",
+      "github.copilot.chat.agentHistorySummarizationMode",
+      "github.copilot.chat.alternateGeminiModelFPrompt.enabled",
+      "github.copilot.chat.alternateGptPrompt.enabled",
+      "github.copilot.chat.anthropic.contextEditing.mode",
+      "github.copilot.chat.anthropic.promptCaching.extendedTtl",
+      "github.copilot.chat.anthropic.promptCaching.extendedTtlMessages",
+      "github.copilot.chat.anthropic.tools.websearch.allowedDomains",
+      "github.copilot.chat.anthropic.tools.websearch.blockedDomains",
+      "github.copilot.chat.anthropic.tools.websearch.enabled",
+      "github.copilot.chat.anthropic.tools.websearch.maxUses",
+      "github.copilot.chat.anthropic.tools.websearch.userLocation",
+      "github.copilot.chat.anthropic.useMessagesApi",
+      "github.copilot.chat.askAgent.additionalTools",
+      "github.copilot.chat.askAgent.model",
+      "github.copilot.chat.backgroundAgent.enabled",
+      "github.copilot.chat.chatCompletionsTokenParameter",
+      "github.copilot.chat.claudeOpus5Prompt.enabled",
+      "github.copilot.chat.claudeSonnet5Prompt.enabled",
+      "github.copilot.chat.cli.terminalLinks.enabled",
+      "github.copilot.chat.cloudAgent.enabled",
+      "github.copilot.chat.codeGeneration.instructions",
+      "github.copilot.chat.codeGeneration.useInstructionFiles",
+      "github.copilot.chat.codesearch.agent.enabled",
+      "github.copilot.chat.codesearch.enabled",
+      "github.copilot.chat.commitMessageGeneration.instructions",
+      "github.copilot.chat.completionsFetcher",
+      "github.copilot.chat.copilotDebugCommand.enabled",
+      "github.copilot.chat.customInstructionsInSystemMessage",
+      "github.copilot.chat.debug.requestLogger.maxEntries",
+      "github.copilot.chat.debugTerminalCommandPatterns",
+      "github.copilot.chat.editRecording.enabled",
+      "github.copilot.chat.edits.batchReplaceStringDescriptions",
+      "github.copilot.chat.edits.gemini3MultiReplaceString",
+      "github.copilot.chat.enableUserPreferences",
+      "github.copilot.chat.executionSubagent.enabled",
+      "github.copilot.chat.executionSubagent.model",
+      "github.copilot.chat.executionSubagent.toolCallLimit",
+      "github.copilot.chat.executionSubagent.turnWisePrompting",
+      "github.copilot.chat.executionSubagent.useAgenticProxy",
+      "github.copilot.chat.exploreAgent.enabled",
+      "github.copilot.chat.exploreAgent.model",
+      "github.copilot.chat.feedback.onChange",
+      "github.copilot.chat.gemini35FlashReducedToolUsePrompt.enabled",
+      "github.copilot.chat.gemini3GetChangedFilesTool.enabled",
+      "github.copilot.chat.geminiFlashPromptAdditions.enabled",
+      "github.copilot.chat.getChangedFilesTool.enabled",
+      "github.copilot.chat.githubMcpServer.channel",
+      "github.copilot.chat.githubMcpServer.enabled",
+      "github.copilot.chat.githubMcpServer.lockdown",
+      "github.copilot.chat.githubMcpServer.readonly",
+      "github.copilot.chat.githubMcpServer.toolsets",
+      "github.copilot.chat.gpt55GetChangedFilesTool.enabled",
+      "github.copilot.chat.gpt55ReadFileTool.enabled",
+      "github.copilot.chat.gpt56Verbosity.enabled",
+      "github.copilot.chat.gpt5AlternativePatch",
+      "github.copilot.chat.imageUpload.enabled",
+      "github.copilot.chat.implementAgent.model",
+      "github.copilot.chat.inlineChat.enableThinking",
+      "github.copilot.chat.inlineEdits.chatSessionContextProvider.enabled",
+      "github.copilot.chat.inlineEdits.diagnosticsContextProvider.enabled",
+      "github.copilot.chat.inlineEdits.nextCursorPrediction.currentFileMaxTokens",
+      "github.copilot.chat.inlineEdits.renameSymbolSuggestions",
+      "github.copilot.chat.inlineEdits.triggerOnEditorChangeAfterSeconds",
+      "github.copilot.chat.inlineEdits.xtabProvider.modelConfiguration",
+      "github.copilot.chat.instantApply.shortContextLimit",
+      "github.copilot.chat.instantApply.shortContextModelName",
+      "github.copilot.chat.languageContext.fix.typescript.enabled",
+      "github.copilot.chat.languageContext.inline.typescript.enabled",
+      "github.copilot.chat.languageContext.typescript.cacheTimeout",
+      "github.copilot.chat.languageContext.typescript.enabled",
+      "github.copilot.chat.languageContext.typescript.includeDocumentation",
+      "github.copilot.chat.languageContext.typescript.items",
+      "github.copilot.chat.languageContext.typescript7.enabled",
+      "github.copilot.chat.localIndex.enabled",
+      "github.copilot.chat.localWorkspaceRecording.enabled",
+      "github.copilot.chat.localeOverride",
+      "github.copilot.chat.modelCapabilityOverrides",
+      "github.copilot.chat.nesFetcher",
+      "github.copilot.chat.notebook.alternativeFormat",
+      "github.copilot.chat.notebook.alternativeNESFormat.enabled",
+      "github.copilot.chat.notebook.enhancedNextEditSuggestions.enabled",
+      "github.copilot.chat.notebook.followCellExecution.enabled",
+      "github.copilot.chat.notebook.summaryExperimentEnabled",
+      "github.copilot.chat.notebook.variableFilteringEnabled",
+      "github.copilot.chat.omitBaseAgentInstructions",
+      "github.copilot.chat.organizationCustomAgents.enabled",
+      "github.copilot.chat.organizationInstructions.enabled",
+      "github.copilot.chat.otel.captureContent",
+      "github.copilot.chat.otel.captureIdentity",
+      "github.copilot.chat.otel.dbSpanExporter.enabled",
+      "github.copilot.chat.otel.enabled",
+      "github.copilot.chat.otel.exporterType",
+      "github.copilot.chat.otel.headers",
+      "github.copilot.chat.otel.maxAttributeSizeChars",
+      "github.copilot.chat.otel.otlpEndpoint",
+      "github.copilot.chat.otel.outfile",
+      "github.copilot.chat.otel.protocol",
+      "github.copilot.chat.otel.resourceAttributes",
+      "github.copilot.chat.otel.serviceName",
+      "github.copilot.chat.planAgent.additionalTools",
+      "github.copilot.chat.projectLabels.chat",
+      "github.copilot.chat.projectLabels.expanded",
+      "github.copilot.chat.projectLabels.inline",
+      "github.copilot.chat.promptFileContextProvider.enabled",
+      "github.copilot.chat.pullRequestDescriptionGeneration.instructions",
+      "github.copilot.chat.rateLimitAutoSwitchToAuto",
+      "github.copilot.chat.reasoningEffortOverride",
+      "github.copilot.chat.recordVideoSkill.enabled",
+      "github.copilot.chat.responsesApi.promptCacheBreakpoint.enabled",
+      "github.copilot.chat.responsesApi.promptCacheKey.enabled",
+      "github.copilot.chat.responsesApiContextManagement.enabled",
+      "github.copilot.chat.review.intent",
+      "github.copilot.chat.reviewAgent.enabled",
+      "github.copilot.chat.reviewSelection.enabled",
+      "github.copilot.chat.reviewSelection.instructions",
+      "github.copilot.chat.scopeSelection",
+      "github.copilot.chat.searchSubagent.enabled",
+      "github.copilot.chat.searchSubagent.model",
+      "github.copilot.chat.searchSubagent.subagentSemanticSearchEnabled",
+      "github.copilot.chat.searchSubagent.thoroughnessEnabled",
+      "github.copilot.chat.searchSubagent.toolCallLimit",
+      "github.copilot.chat.searchSubagent.useAgenticProxy",
+      "github.copilot.chat.setupTests.enabled",
+      "github.copilot.chat.skillTool.enabled",
+      "github.copilot.chat.summarizeAgentConversationHistory.enabled",
+      "github.copilot.chat.summarizeAgentConversationHistoryThreshold",
+      "github.copilot.chat.switchAgent.enabled",
+      "github.copilot.chat.terminalChatLocation",
+      "github.copilot.chat.testGeneration.instructions",
+      "github.copilot.chat.tools.defaultToolsGrouped",
+      "github.copilot.chat.tools.grepSearch.defaultMaxResults",
+      "github.copilot.chat.tools.grepSearch.maxResultsCap",
+      "github.copilot.chat.tools.grepSearch.outputFormat",
+      "github.copilot.chat.tools.readFile.allowLineAdjustments",
+      "github.copilot.chat.tools.viewImage.enabled",
+      "github.copilot.chat.updated53CodexPrompt.enabled",
+      "github.copilot.chat.useResponsesApiTruncation",
+      "github.copilot.chat.virtualTools.threshold",
+      "github.copilot.chat.workspace.codeSearchExternalIngest.enabled",
+      "github.copilot.chat.workspace.enableCodeSearch",
+      "github.copilot.chat.workspace.maxLocalIndexSize",
+      "github.copilot.chat.workspace.preferredEmbeddingsModel",
+      "github.copilot.completions.chat.enabled",
+      "github.copilot.editor.enableCodeActions",
+      "github.copilot.enable",
+      "github.copilot.nextEditSuggestions.allowWhitespaceOnlyChanges",
+      "github.copilot.nextEditSuggestions.eagerness",
+      "github.copilot.nextEditSuggestions.enabled",
+      "github.copilot.nextEditSuggestions.extendedRange",
+      "github.copilot.nextEditSuggestions.fixes",
+      "github.copilot.nextEditSuggestions.preferredModel",
+      "github.copilot.renameSuggestions.triggerAutomatically",
+      "github.copilot.selectedCompletionModel"
+    ],
+    "extensions/css-language-features/package.json": [
+      "css.completion.completePropertyWithSemicolon",
+      "css.completion.triggerPropertyValueCompletion",
+      "css.customData",
+      "css.format.braceStyle",
+      "css.format.enable",
+      "css.format.maxPreserveNewLines",
+      "css.format.newlineBetweenRules",
+      "css.format.newlineBetweenSelectors",
+      "css.format.preserveNewLines",
+      "css.format.spaceAroundSelectorSeparator",
+      "css.hover.documentation",
+      "css.hover.references",
+      "css.lint.argumentsInColorFunction",
+      "css.lint.boxModel",
+      "css.lint.compatibleVendorPrefixes",
+      "css.lint.duplicateProperties",
+      "css.lint.emptyRules",
+      "css.lint.float",
+      "css.lint.fontFaceProperties",
+      "css.lint.hexColorLength",
+      "css.lint.idSelector",
+      "css.lint.ieHack",
+      "css.lint.importStatement",
+      "css.lint.important",
+      "css.lint.propertyIgnoredDueToDisplay",
+      "css.lint.universalSelector",
+      "css.lint.unknownAtRules",
+      "css.lint.unknownProperties",
+      "css.lint.unknownVendorSpecificProperties",
+      "css.lint.validProperties",
+      "css.lint.vendorPrefix",
+      "css.lint.zeroUnits",
+      "css.trace.server",
+      "css.validate",
+      "less.completion.completePropertyWithSemicolon",
+      "less.completion.triggerPropertyValueCompletion",
+      "less.format.braceStyle",
+      "less.format.enable",
+      "less.format.maxPreserveNewLines",
+      "less.format.newlineBetweenRules",
+      "less.format.newlineBetweenSelectors",
+      "less.format.preserveNewLines",
+      "less.format.spaceAroundSelectorSeparator",
+      "less.hover.documentation",
+      "less.hover.references",
+      "less.lint.argumentsInColorFunction",
+      "less.lint.boxModel",
+      "less.lint.compatibleVendorPrefixes",
+      "less.lint.duplicateProperties",
+      "less.lint.emptyRules",
+      "less.lint.float",
+      "less.lint.fontFaceProperties",
+      "less.lint.hexColorLength",
+      "less.lint.idSelector",
+      "less.lint.ieHack",
+      "less.lint.importStatement",
+      "less.lint.important",
+      "less.lint.propertyIgnoredDueToDisplay",
+      "less.lint.universalSelector",
+      "less.lint.unknownAtRules",
+      "less.lint.unknownProperties",
+      "less.lint.unknownVendorSpecificProperties",
+      "less.lint.validProperties",
+      "less.lint.vendorPrefix",
+      "less.lint.zeroUnits",
+      "less.validate",
+      "scss.completion.completePropertyWithSemicolon",
+      "scss.completion.triggerPropertyValueCompletion",
+      "scss.format.braceStyle",
+      "scss.format.enable",
+      "scss.format.maxPreserveNewLines",
+      "scss.format.newlineBetweenRules",
+      "scss.format.newlineBetweenSelectors",
+      "scss.format.preserveNewLines",
+      "scss.format.spaceAroundSelectorSeparator",
+      "scss.hover.documentation",
+      "scss.hover.references",
+      "scss.lint.argumentsInColorFunction",
+      "scss.lint.boxModel",
+      "scss.lint.compatibleVendorPrefixes",
+      "scss.lint.duplicateProperties",
+      "scss.lint.emptyRules",
+      "scss.lint.float",
+      "scss.lint.fontFaceProperties",
+      "scss.lint.hexColorLength",
+      "scss.lint.idSelector",
+      "scss.lint.ieHack",
+      "scss.lint.importStatement",
+      "scss.lint.important",
+      "scss.lint.propertyIgnoredDueToDisplay",
+      "scss.lint.universalSelector",
+      "scss.lint.unknownAtRules",
+      "scss.lint.unknownProperties",
+      "scss.lint.unknownVendorSpecificProperties",
+      "scss.lint.validProperties",
+      "scss.lint.vendorPrefix",
+      "scss.lint.zeroUnits",
+      "scss.validate"
+    ],
+    "extensions/emmet/package.json": [
+      "emmet.excludeLanguages",
+      "emmet.extensionsPath",
+      "emmet.includeLanguages",
+      "emmet.optimizeStylesheetParsing",
+      "emmet.preferences",
+      "emmet.showAbbreviationSuggestions",
+      "emmet.showExpandedAbbreviation",
+      "emmet.showSuggestionsAsSnippets",
+      "emmet.syntaxProfiles",
+      "emmet.triggerExpansionOnTab",
+      "emmet.useInlineCompletions",
+      "emmet.variables"
+    ],
+    "extensions/git/package.json": [
+      "git.addAICoAuthor",
+      "git.allowForcePush",
+      "git.allowNoVerifyCommit",
+      "git.alwaysShowStagedChangesResourceGroup",
+      "git.alwaysSignOff",
+      "git.autoRepositoryDetection",
+      "git.autoStash",
+      "git.autofetch",
+      "git.autofetchPeriod",
+      "git.autorefresh",
+      "git.blame.editorDecoration.disableHover",
+      "git.blame.editorDecoration.enabled",
+      "git.blame.editorDecoration.template",
+      "git.blame.ignoreWhitespace",
+      "git.blame.statusBarItem.enabled",
+      "git.blame.statusBarItem.template",
+      "git.branchPrefix",
+      "git.branchProtection",
+      "git.branchProtectionPrompt",
+      "git.branchRandomName.dictionary",
+      "git.branchRandomName.enable",
+      "git.branchSortOrder",
+      "git.branchValidationRegex",
+      "git.branchWhitespaceChar",
+      "git.checkoutType",
+      "git.closeDiffOnOperation",
+      "git.commandsToLog",
+      "git.commitShortHashLength",
+      "git.confirmCommittedDelete",
+      "git.confirmEmptyCommits",
+      "git.confirmForcePush",
+      "git.confirmNoVerifyCommit",
+      "git.confirmSync",
+      "git.countBadge",
+      "git.decorations.enabled",
+      "git.defaultBranchName",
+      "git.defaultCloneDirectory",
+      "git.detectSubmodules",
+      "git.detectSubmodulesLimit",
+      "git.detectWorktrees",
+      "git.detectWorktreesLimit",
+      "git.diagnosticsCommitHook.enabled",
+      "git.diagnosticsCommitHook.sources",
+      "git.discardUntrackedChangesToTrash",
+      "git.enableCommitSigning",
+      "git.enableSmartCommit",
+      "git.enableStatusBarSync",
+      "git.enabled",
+      "git.fetchOnPull",
+      "git.followTagsWhenSync",
+      "git.githubAuthentication",
+      "git.ignoreLegacyWarning",
+      "git.ignoreLimitWarning",
+      "git.ignoreMissingGitWarning",
+      "git.ignoreRebaseWarning",
+      "git.ignoreSubmodules",
+      "git.ignoreWindowsGit27Warning",
+      "git.ignoredRepositories",
+      "git.inputValidation",
+      "git.inputValidationLength",
+      "git.inputValidationSubjectLength",
+      "git.mergeEditor",
+      "git.openAfterClone",
+      "git.openDiffOnClick",
+      "git.openRepositoryInParentFolders",
+      "git.optimisticUpdate",
+      "git.path",
+      "git.postCommitCommand",
+      "git.promptToSaveFilesBeforeCommit",
+      "git.promptToSaveFilesBeforeStash",
+      "git.pruneOnFetch",
+      "git.pullBeforeCheckout",
+      "git.pullTags",
+      "git.rebaseWhenSync",
+      "git.rememberPostCommitCommand",
+      "git.replaceTagsWhenPull",
+      "git.repositoryScanIgnoredFolders",
+      "git.repositoryScanMaxDepth",
+      "git.requireGitUserConfig",
+      "git.scanRepositories",
+      "git.showActionButton",
+      "git.showCommitInput",
+      "git.showInlineOpenFileAction",
+      "git.showProgress",
+      "git.showPushSuccessNotification",
+      "git.showReferenceDetails",
+      "git.similarityThreshold",
+      "git.smartCommitChanges",
+      "git.statusLimit",
+      "git.suggestSmartCommit",
+      "git.supportCancellation",
+      "git.terminalAuthentication",
+      "git.terminalGitEditor",
+      "git.timeline.date",
+      "git.timeline.showAuthor",
+      "git.timeline.showUncommitted",
+      "git.untrackedChanges",
+      "git.useCommitInputAsStashMessage",
+      "git.useEditorAsCommitInput",
+      "git.useForcePushIfIncludes",
+      "git.useForcePushWithLease",
+      "git.useIntegratedAskPass",
+      "git.verboseCommit",
+      "git.worktreeIncludeFiles",
+      "git.worktreeSymlinkFolders"
+    ],
+    "extensions/github-authentication/package.json": [
+      "github-authentication.preferDeviceCodeFlow",
+      "github-authentication.useElectronFetch",
+      "github-enterprise.uri",
+      "github-enterprise.uris"
+    ],
+    "extensions/github/package.json": [
+      "github.branchProtection",
+      "github.gitAuthentication",
+      "github.gitProtocol",
+      "github.showAvatar"
+    ],
+    "extensions/grunt/package.json": [
+      "grunt.autoDetect"
+    ],
+    "extensions/gulp/package.json": [
+      "gulp.autoDetect"
+    ],
+    "extensions/html-language-features/package.json": [
+      "html.autoClosingTags",
+      "html.autoCreateQuotes",
+      "html.completion.attributeDefaultValue",
+      "html.customData",
+      "html.format.contentUnformatted",
+      "html.format.enable",
+      "html.format.extraLiners",
+      "html.format.indentHandlebars",
+      "html.format.indentInnerHtml",
+      "html.format.maxPreserveNewLines",
+      "html.format.preserveNewLines",
+      "html.format.templating",
+      "html.format.unformatted",
+      "html.format.unformattedContentDelimiter",
+      "html.format.wrapAttributes",
+      "html.format.wrapAttributesIndentSize",
+      "html.format.wrapLineLength",
+      "html.hover.documentation",
+      "html.hover.references",
+      "html.suggest.hideEndTagSuggestions",
+      "html.suggest.html5",
+      "html.trace.server",
+      "html.validate.scripts",
+      "html.validate.styles"
+    ],
+    "extensions/ipynb/package.json": [
+      "ipynb.experimental.serialization",
+      "ipynb.pasteImagesAsAttachments.enabled"
+    ],
+    "extensions/jake/package.json": [
+      "jake.autoDetect"
+    ],
+    "extensions/json-language-features/package.json": [
+      "json.colorDecorators.enable",
+      "json.format.enable",
+      "json.format.keepLines",
+      "json.maxItemsComputed",
+      "json.schemaDownload.enable",
+      "json.schemaDownload.trustedDomains",
+      "json.schemas",
+      "json.trace.server",
+      "json.validate.enable"
+    ],
+    "extensions/markdown-language-features/package.json": [
+      "markdown.copyFiles.destination",
+      "markdown.copyFiles.overwriteBehavior",
+      "markdown.editor.drop.copyIntoWorkspace",
+      "markdown.editor.drop.enabled",
+      "markdown.editor.filePaste.audioSnippet",
+      "markdown.editor.filePaste.copyIntoWorkspace",
+      "markdown.editor.filePaste.enabled",
+      "markdown.editor.filePaste.videoSnippet",
+      "markdown.editor.highlightActiveBlock",
+      "markdown.editor.initialMode",
+      "markdown.editor.insertActions.enabled",
+      "markdown.editor.pasteUrlAsFormattedLink.enabled",
+      "markdown.editor.quickSuggestions",
+      "markdown.editor.renderWhitespace",
+      "markdown.editor.updateLinksOnPaste.enabled",
+      "markdown.editor.zoom",
+      "markdown.experimental.richLinks.enabled",
+      "markdown.links.openLocation",
+      "markdown.occurrencesHighlight.enabled",
+      "markdown.preferredMdPathExtensionStyle",
+      "markdown.preview.breaks",
+      "markdown.preview.doubleClickToSwitchToEditor",
+      "markdown.preview.fontFamily",
+      "markdown.preview.fontSize",
+      "markdown.preview.frontMatter",
+      "markdown.preview.lineHeight",
+      "markdown.preview.linkify",
+      "markdown.preview.markEditorSelection",
+      "markdown.preview.openMarkdownLinks",
+      "markdown.preview.scrollEditorWithPreview",
+      "markdown.preview.scrollPreviewWithEditor",
+      "markdown.preview.typographer",
+      "markdown.server.log",
+      "markdown.styles",
+      "markdown.suggest.paths.enabled",
+      "markdown.suggest.paths.includeWorkspaceHeaderCompletions",
+      "markdown.trace.server",
+      "markdown.updateLinksOnFileMove.enableForDirectories",
+      "markdown.updateLinksOnFileMove.enabled",
+      "markdown.updateLinksOnFileMove.include",
+      "markdown.validate.duplicateLinkDefinitions.enabled",
+      "markdown.validate.enabled",
+      "markdown.validate.fileLinks.enabled",
+      "markdown.validate.fileLinks.markdownFragmentLinks",
+      "markdown.validate.fragmentLinks.enabled",
+      "markdown.validate.ignoredLinks",
+      "markdown.validate.referenceLinks.enabled",
+      "markdown.validate.unusedLinkDefinitions.enabled"
+    ],
+    "extensions/markdown-math/package.json": [
+      "markdown.math.enabled",
+      "markdown.math.macros"
+    ],
+    "extensions/merge-conflict/package.json": [
+      "merge-conflict.autoNavigateNextConflict.enabled",
+      "merge-conflict.codeLens.enabled",
+      "merge-conflict.decorators.enabled",
+      "merge-conflict.diffViewPosition"
+    ],
+    "extensions/mermaid-markdown-features/package.json": [
+      "markdown-mermaid.controls.show",
+      "markdown-mermaid.darkModeTheme",
+      "markdown-mermaid.interactiveEditing.enabled",
+      "markdown-mermaid.languages",
+      "markdown-mermaid.lightModeTheme",
+      "markdown-mermaid.maxHeight",
+      "markdown-mermaid.maxTextSize",
+      "markdown-mermaid.mouseNavigation.enabled",
+      "markdown-mermaid.resizable"
+    ],
+    "extensions/microsoft-authentication/package.json": [
+      "microsoft-authentication.implementation",
+      "microsoft-sovereign-cloud.customEnvironment",
+      "microsoft-sovereign-cloud.environment"
+    ],
+    "extensions/npm/package.json": [
+      "npm.autoDetect",
+      "npm.enableRunFromFolder",
+      "npm.exclude",
+      "npm.fetchOnlinePackageInfo",
+      "npm.packageManager",
+      "npm.runSilent",
+      "npm.scriptExplorerAction",
+      "npm.scriptExplorerExclude",
+      "npm.scriptHover",
+      "npm.scriptRunner"
+    ],
+    "extensions/php-language-features/package.json": [
+      "php.suggest.basic",
+      "php.validate.enable",
+      "php.validate.executablePath",
+      "php.validate.run"
+    ],
+    "extensions/references-view/package.json": [
+      "references.preferredLocation"
+    ],
+    "extensions/simple-browser/package.json": [
+      "simpleBrowser.focusLockIndicator.enabled"
+    ],
+    "extensions/typescript-language-features/package.json": [
+      "javascript.autoClosingTags",
+      "javascript.format.enable",
+      "javascript.format.indentSwitchCase",
+      "javascript.format.insertSpaceAfterCommaDelimiter",
+      "javascript.format.insertSpaceAfterConstructor",
+      "javascript.format.insertSpaceAfterFunctionKeywordForAnonymousFunctions",
+      "javascript.format.insertSpaceAfterKeywordsInControlFlowStatements",
+      "javascript.format.insertSpaceAfterOpeningAndBeforeClosingEmptyBraces",
+      "javascript.format.insertSpaceAfterOpeningAndBeforeClosingJsxExpressionBraces",
+      "javascript.format.insertSpaceAfterOpeningAndBeforeClosingNonemptyBraces",
+      "javascript.format.insertSpaceAfterOpeningAndBeforeClosingNonemptyBrackets",
+      "javascript.format.insertSpaceAfterOpeningAndBeforeClosingNonemptyParenthesis",
+      "javascript.format.insertSpaceAfterOpeningAndBeforeClosingTemplateStringBraces",
+      "javascript.format.insertSpaceAfterSemicolonInForStatements",
+      "javascript.format.insertSpaceBeforeAndAfterBinaryOperators",
+      "javascript.format.insertSpaceBeforeFunctionParenthesis",
+      "javascript.format.placeOpenBraceOnNewLineForControlBlocks",
+      "javascript.format.placeOpenBraceOnNewLineForFunctions",
+      "javascript.format.semicolons",
+      "javascript.inlayHints.functionLikeReturnTypes.enabled",
+      "javascript.inlayHints.parameterNames.enabled",
+      "javascript.inlayHints.parameterNames.suppressWhenArgumentMatchesName",
+      "javascript.inlayHints.parameterTypes.enabled",
+      "javascript.inlayHints.propertyDeclarationTypes.enabled",
+      "javascript.inlayHints.variableTypes.enabled",
+      "javascript.inlayHints.variableTypes.suppressWhenTypeMatchesName",
+      "javascript.preferGoToSourceDefinition",
+      "javascript.preferences.autoImportFileExcludePatterns",
+      "javascript.preferences.autoImportSpecifierExcludeRegexes",
+      "javascript.preferences.importModuleSpecifier",
+      "javascript.preferences.importModuleSpecifierEnding",
+      "javascript.preferences.jsxAttributeCompletionStyle",
+      "javascript.preferences.organizeImports",
+      "javascript.preferences.quoteStyle",
+      "javascript.preferences.renameMatchingJsxTags",
+      "javascript.preferences.useAliasesForRenames",
+      "javascript.referencesCodeLens.enabled",
+      "javascript.referencesCodeLens.showOnAllFunctions",
+      "javascript.suggest.autoImports",
+      "javascript.suggest.classMemberSnippets.enabled",
+      "javascript.suggest.completeFunctionCalls",
+      "javascript.suggest.completeJSDocs",
+      "javascript.suggest.enabled",
+      "javascript.suggest.includeAutomaticOptionalChainCompletions",
+      "javascript.suggest.includeCompletionsForImportStatements",
+      "javascript.suggest.jsdoc.generateReturns",
+      "javascript.suggest.names",
+      "javascript.suggest.paths",
+      "javascript.suggestionActions.enabled",
+      "javascript.updateImportsOnFileMove.enabled",
+      "javascript.updateImportsOnPaste.enabled",
+      "javascript.validate.enable",
+      "js/ts.autoClosingTags.enabled",
+      "js/ts.experimental.useTsgo",
+      "js/ts.format.enabled",
+      "js/ts.format.indentSwitchCase",
+      "js/ts.format.insertSpaceAfterCommaDelimiter",
+      "js/ts.format.insertSpaceAfterConstructor",
+      "js/ts.format.insertSpaceAfterFunctionKeywordForAnonymousFunctions",
+      "js/ts.format.insertSpaceAfterKeywordsInControlFlowStatements",
+      "js/ts.format.insertSpaceAfterOpeningAndBeforeClosingEmptyBraces",
+      "js/ts.format.insertSpaceAfterOpeningAndBeforeClosingJsxExpressionBraces",
+      "js/ts.format.insertSpaceAfterOpeningAndBeforeClosingNonemptyBraces",
+      "js/ts.format.insertSpaceAfterOpeningAndBeforeClosingNonemptyBrackets",
+      "js/ts.format.insertSpaceAfterOpeningAndBeforeClosingNonemptyParenthesis",
+      "js/ts.format.insertSpaceAfterOpeningAndBeforeClosingTemplateStringBraces",
+      "js/ts.format.insertSpaceAfterSemicolonInForStatements",
+      "js/ts.format.insertSpaceAfterTypeAssertion",
+      "js/ts.format.insertSpaceBeforeAndAfterBinaryOperators",
+      "js/ts.format.insertSpaceBeforeFunctionParenthesis",
+      "js/ts.format.placeOpenBraceOnNewLineForControlBlocks",
+      "js/ts.format.placeOpenBraceOnNewLineForFunctions",
+      "js/ts.format.semicolons",
+      "js/ts.hover.maximumLength",
+      "js/ts.implementationsCodeLens.enabled",
+      "js/ts.implementationsCodeLens.showOnAllClassMethods",
+      "js/ts.implementationsCodeLens.showOnInterfaceMethods",
+      "js/ts.implicitProjectConfig.checkJs",
+      "js/ts.implicitProjectConfig.experimentalDecorators",
+      "js/ts.implicitProjectConfig.module",
+      "js/ts.implicitProjectConfig.strict",
+      "js/ts.implicitProjectConfig.strictFunctionTypes",
+      "js/ts.implicitProjectConfig.strictNullChecks",
+      "js/ts.implicitProjectConfig.target",
+      "js/ts.inlayHints.enumMemberValues.enabled",
+      "js/ts.inlayHints.functionLikeReturnTypes.enabled",
+      "js/ts.inlayHints.parameterNames.enabled",
+      "js/ts.inlayHints.parameterNames.suppressWhenArgumentMatchesName",
+      "js/ts.inlayHints.parameterTypes.enabled",
+      "js/ts.inlayHints.propertyDeclarationTypes.enabled",
+      "js/ts.inlayHints.variableTypes.enabled",
+      "js/ts.inlayHints.variableTypes.suppressWhenTypeMatchesName",
+      "js/ts.locale",
+      "js/ts.preferGoToSourceDefinition",
+      "js/ts.preferences.autoImportFileExcludePatterns",
+      "js/ts.preferences.autoImportSpecifierExcludeRegexes",
+      "js/ts.preferences.importModuleSpecifier",
+      "js/ts.preferences.importModuleSpecifierEnding",
+      "js/ts.preferences.includePackageJsonAutoImports",
+      "js/ts.preferences.jsxAttributeCompletionStyle",
+      "js/ts.preferences.organizeImports",
+      "js/ts.preferences.preferTypeOnlyAutoImports",
+      "js/ts.preferences.quoteStyle",
+      "js/ts.preferences.renameMatchingJsxTags",
+      "js/ts.preferences.useAliasesForRenames",
+      "js/ts.referencesCodeLens.enabled",
+      "js/ts.referencesCodeLens.showOnAllFunctions",
+      "js/ts.reportStyleChecksAsWarnings",
+      "js/ts.suggest.autoImports",
+      "js/ts.suggest.classMemberSnippets.enabled",
+      "js/ts.suggest.completeFunctionCalls",
+      "js/ts.suggest.enabled",
+      "js/ts.suggest.includeAutomaticOptionalChainCompletions",
+      "js/ts.suggest.includeCompletionsForImportStatements",
+      "js/ts.suggest.jsdoc.enabled",
+      "js/ts.suggest.jsdoc.generateReturns",
+      "js/ts.suggest.names",
+      "js/ts.suggest.objectLiteralMethodSnippets.enabled",
+      "js/ts.suggest.paths",
+      "js/ts.suggestionActions.enabled",
+      "js/ts.tsc.autoDetect",
+      "js/ts.tsdk.path",
+      "js/ts.tsdk.promptToUseWorkspaceVersion",
+      "js/ts.tsserver.automaticTypeAcquisition.enabled",
+      "js/ts.tsserver.checkNpmIsInstalled",
+      "js/ts.tsserver.diagnosticDir",
+      "js/ts.tsserver.experimental.enableProjectDiagnostics",
+      "js/ts.tsserver.heapProfile",
+      "js/ts.tsserver.heapSnapshot",
+      "js/ts.tsserver.log",
+      "js/ts.tsserver.maxMemory",
+      "js/ts.tsserver.node.path",
+      "js/ts.tsserver.npm.path",
+      "js/ts.tsserver.pluginPaths",
+      "js/ts.tsserver.tracing.enabled",
+      "js/ts.tsserver.useSyntaxServer",
+      "js/ts.tsserver.watchOptions",
+      "js/ts.tsserver.web.projectWideIntellisense.enabled",
+      "js/ts.tsserver.web.projectWideIntellisense.suppressSemanticErrors",
+      "js/ts.tsserver.web.typeAcquisition.enabled",
+      "js/ts.updateImportsOnFileMove.enabled",
+      "js/ts.updateImportsOnPaste.enabled",
+      "js/ts.validate.enabled",
+      "js/ts.workspaceSymbols.excludeLibrarySymbols",
+      "js/ts.workspaceSymbols.scope",
+      "typescript.autoClosingTags",
+      "typescript.check.npmIsInstalled",
+      "typescript.disableAutomaticTypeAcquisition",
+      "typescript.enablePromptUseWorkspaceTsdk",
+      "typescript.experimental.useTsgo",
+      "typescript.format.enable",
+      "typescript.format.indentSwitchCase",
+      "typescript.format.insertSpaceAfterCommaDelimiter",
+      "typescript.format.insertSpaceAfterConstructor",
+      "typescript.format.insertSpaceAfterFunctionKeywordForAnonymousFunctions",
+      "typescript.format.insertSpaceAfterKeywordsInControlFlowStatements",
+      "typescript.format.insertSpaceAfterOpeningAndBeforeClosingEmptyBraces",
+      "typescript.format.insertSpaceAfterOpeningAndBeforeClosingJsxExpressionBraces",
+      "typescript.format.insertSpaceAfterOpeningAndBeforeClosingNonemptyBraces",
+      "typescript.format.insertSpaceAfterOpeningAndBeforeClosingNonemptyBrackets",
+      "typescript.format.insertSpaceAfterOpeningAndBeforeClosingNonemptyParenthesis",
+      "typescript.format.insertSpaceAfterOpeningAndBeforeClosingTemplateStringBraces",
+      "typescript.format.insertSpaceAfterSemicolonInForStatements",
+      "typescript.format.insertSpaceAfterTypeAssertion",
+      "typescript.format.insertSpaceBeforeAndAfterBinaryOperators",
+      "typescript.format.insertSpaceBeforeFunctionParenthesis",
+      "typescript.format.placeOpenBraceOnNewLineForControlBlocks",
+      "typescript.format.placeOpenBraceOnNewLineForFunctions",
+      "typescript.format.semicolons",
+      "typescript.implementationsCodeLens.enabled",
+      "typescript.implementationsCodeLens.showOnAllClassMethods",
+      "typescript.implementationsCodeLens.showOnInterfaceMethods",
+      "typescript.inlayHints.enumMemberValues.enabled",
+      "typescript.inlayHints.functionLikeReturnTypes.enabled",
+      "typescript.inlayHints.parameterNames.enabled",
+      "typescript.inlayHints.parameterNames.suppressWhenArgumentMatchesName",
+      "typescript.inlayHints.parameterTypes.enabled",
+      "typescript.inlayHints.propertyDeclarationTypes.enabled",
+      "typescript.inlayHints.variableTypes.enabled",
+      "typescript.inlayHints.variableTypes.suppressWhenTypeMatchesName",
+      "typescript.locale",
+      "typescript.npm",
+      "typescript.preferGoToSourceDefinition",
+      "typescript.preferences.autoImportFileExcludePatterns",
+      "typescript.preferences.autoImportSpecifierExcludeRegexes",
+      "typescript.preferences.importModuleSpecifier",
+      "typescript.preferences.importModuleSpecifierEnding",
+      "typescript.preferences.includePackageJsonAutoImports",
+      "typescript.preferences.jsxAttributeCompletionStyle",
+      "typescript.preferences.organizeImports",
+      "typescript.preferences.preferTypeOnlyAutoImports",
+      "typescript.preferences.quoteStyle",
+      "typescript.preferences.renameMatchingJsxTags",
+      "typescript.preferences.useAliasesForRenames",
+      "typescript.referencesCodeLens.enabled",
+      "typescript.referencesCodeLens.showOnAllFunctions",
+      "typescript.reportStyleChecksAsWarnings",
+      "typescript.suggest.autoImports",
+      "typescript.suggest.classMemberSnippets.enabled",
+      "typescript.suggest.completeFunctionCalls",
+      "typescript.suggest.completeJSDocs",
+      "typescript.suggest.enabled",
+      "typescript.suggest.includeAutomaticOptionalChainCompletions",
+      "typescript.suggest.includeCompletionsForImportStatements",
+      "typescript.suggest.jsdoc.generateReturns",
+      "typescript.suggest.objectLiteralMethodSnippets.enabled",
+      "typescript.suggest.paths",
+      "typescript.suggestionActions.enabled",
+      "typescript.tsc.autoDetect",
+      "typescript.tsdk",
+      "typescript.tsserver.enableTracing",
+      "typescript.tsserver.experimental.enableProjectDiagnostics",
+      "typescript.tsserver.log",
+      "typescript.tsserver.maxTsServerMemory",
+      "typescript.tsserver.nodePath",
+      "typescript.tsserver.pluginPaths",
+      "typescript.tsserver.useSyntaxServer",
+      "typescript.tsserver.watchOptions",
+      "typescript.tsserver.web.projectWideIntellisense.enabled",
+      "typescript.tsserver.web.projectWideIntellisense.suppressSemanticErrors",
+      "typescript.tsserver.web.typeAcquisition.enabled",
+      "typescript.updateImportsOnFileMove.enabled",
+      "typescript.updateImportsOnPaste.enabled",
+      "typescript.validate.enable",
+      "typescript.workspaceSymbols.excludeLibrarySymbols",
+      "typescript.workspaceSymbols.scope"
+    ],
+    "extensions/vscode-api-tests/package.json": [
+      "farboo.config0",
+      "farboo.config4",
+      "farboo.get",
+      "farboo.nested.config1",
+      "farboo.nested.config2",
+      "integration-test.http.proxy",
+      "integration-test.http.proxyAuth"
+    ],
+    "extensions/vscode-test-resolver/package.json": [
+      "testresolver.agentHostBridgeConnectionToken",
+      "testresolver.agentHostBridgePort",
+      "testresolver.agentHostPort",
+      "testresolver.startupDelay",
+      "testresolver.startupError",
+      "testresolver.supportPublicPorts"
+    ]
+  }
+}

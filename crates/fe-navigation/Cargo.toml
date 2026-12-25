@@ -1,0 +1,9 @@
+[package]
+name="fe-navigation"
+version="0.1.0"
+edition="2021"
+publish=false
+description="Bounded Code-OSS word and logical-line cursor semantics"
+
+[dependencies]
+fe-buffer={path="../fe-buffer"}

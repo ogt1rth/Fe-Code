@@ -1,0 +1,27 @@
+# Headless virtual-editor and latest-query acceptance
+
+This is a bounded, non-window correctness workload and optional **CPU-side component** timing sample. The harness compiles the same `crates/fe-app/src/virtual_editor.rs` (and its real line-label helper) into the existing `engine-sample` Cargo example. It creates only an egui Context, never an eframe native App, render device, desktop capture, system input, user file, or editor profile. It is not measuring the entire workbench pipeline; the app's minimap, workspace tree, syntax highlighting, input method, clipboard, watcher, dialogs, accessibility and native rendering are excluded.
+
+The small correctness test produces a synthetic 4,000-row document with unique row IDs, mixed LF/CRLF/bare CR, non-ASCII scalars including emoji and combining marks, plus a 24,576-scalar long suffix. A 900×360 logical-point editor with an explicitly fixed 12pt mono font (18pt row height) is drawn from the same virtual editor module. After one warmup, four seeks target the beginning, long row, middle and last row. The check reads actual text paint shapes from egui output, not the viewport geometry's estimate alone. Markers must be contiguous, unique, start at the reported first visible row, include the target, be no more than 21 logical rows, and each bounded text shape contains at most 808 scalars. This is CPU shape generation, not GPU rasterization. It also checks bounded 64-scalar slices from the long line against independently generated reference strings; an actual synthetic `Event::Text` at a Unicode cursor updates exactly the expected line and caret, then one undo restores all source bytes and clean revision.
+
+The worker correctness check generates a private disposable 12-file text workspace with exactly three known line-2 hits, verifies a pre-cancelled search returns no hits, issues 32 superseding requests and requires only the last request ID's exact expected results, then cancels another request and verifies no stale reply is published before retry. It captures the sequence's elapsed wall-clock time (including scheduling and 1ms polling); it cannot prove time-to-abort an already-running request because a superseded request might finish before cancellation. It reads no other files.
+
+Run small tests on a free build queue (no GUI), one job:
+
+```sh
+CARGO_BUILD_JOBS=1 cargo test --offline --locked -j1 -p fe-code --example engine-sample headless_contract::tests
+```
+
+When the machine is idle and the operator approves, run the bounded optional benchmark from exact committed source, not while work or video playback is ongoing:
+
+```sh
+CARGO_BUILD_JOBS=1 nice -n 10 cargo run --offline --release --locked -j1 -p fe-code --example engine-sample -- --headless-contract 3 > /tmp/fe-headless.csv 2> /tmp/fe-headless-worker.log
+```
+
+Accepts only 1–5 repetitions. For each repetition, both fixed 4k and 40k-row synthetic documents are generated, correctness checks run and four shape frame durations, 256 indexed long-line slices, a Unicode input frame, plus a quiet (no-event) component frame are reported. The quiet frame's raw egui root viewport repaint delay reports a component scheduling hint **not actual FPS, CPU consumption, frame deadlines, or the full app's idle repaint state**. It may be zero due to framework initialization or animations; huge millisecond values may mean no scheduled repaint. Review raw values alongside source behavior; don't treat them as a latency score. Worker observations go to stderr with separate named fields, not mislabeled editor rows. Exit nonzero on any check failure. The existing v1 fixture argument mode remains unchanged.
+
+Record Git commit and clean status, compiler/profile, exact OS/CPU, fixture counts/bytes, per-sample observations, no failures, and whether the host was occupied. The generated workload deliberately excludes project execution and user files. A passed headless contract does not establish real visible frame times, native input responsiveness, GPU performance, regression from VS Code, or universal hardware wins. No competitor comparison is implemented; the earlier invalid VS Code renderer trial remains invalid.
+
+## Saved-baseline memory comparison (future experiment, not measured)
+
+To isolate the persistent rope saved-baseline change at `93f09a4`, compare that exact Git revision with its relevant pre-change base `ab0e8bd`, using identical release compiler/profile and an isolated test target per revision. Use a separately reviewed headless driver that calls each revision's actual `Tab::from_opened` (not a simulated string baseline), opens and retains sixteen deterministic distinct 1 MiB UTF-8 documents above the virtual-editor threshold, confirms line/byte counts and exact readback, and idles at a synchronization marker. Start a fresh process per sample; report process RSS/physical footprint before opening and after all tabs are retained, explicitly distinguishing process RSS, transient construction allocations and allocator retention. Use the same fixture contents and sample order on both revisions; verify dirty edit in one tab leaves all other tabs and the saved baseline unchanged. The post-open delta is a process-level observation, not per-tab allocation accounting; shared fallback/retention can affect memory. Neither build nor execute this experiment while the user's Mac is occupied. The new source's root-sharing/independent-edit unit test is correctness evidence only, not a numerical memory reduction.

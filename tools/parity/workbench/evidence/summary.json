@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "pin": "37fc5ba5256bac94e4b5be1c9a0d8c2d7d1e9d6d",
+  "tree": "e0f755e2aee336196145225f756bd031fcbe97b7",
+  "parser": "typescript 6.0.3",
+  "scanned": 7050,
+  "byteCount": 100590082,
+  "scanSetSha256": "722288de38c2288d9ce50e7d54a34a405d77a71e3678cae054ffd6160b04ad7e",
+  "byKind": {
+    "command": {
+      "literalSites": 1259,
+      "unresolvedSites": 1806,
+      "uniqueLiteralIds": 1254
+    },
+    "keybinding": {
+      "literalSites": 312,
+      "unresolvedSites": 316,
+      "uniqueLiteralIds": 261
+    },
+    "menuItem": {
+      "literalSites": 1266,
+      "unresolvedSites": 883,
+      "uniqueLiteralIds": 796
+    },
+    "view": {
+      "literalSites": 9,
+      "unresolvedSites": 40,
+      "uniqueLiteralIds": 9
+    },
+    "viewContainer": {
+      "literalSites": 3,
+      "unresolvedSites": 23,
+      "uniqueLiteralIds": 3
+    },
+    "setting": {
+      "literalSites": 1268,
+      "unresolvedSites": 542,
+      "uniqueLiteralIds": 1262
+    }
+  },
+  "sha256": "98b72269a3329b22686ba69b1cb5aec7a39cd7ccaba0177c3427b80726f426ef",
+  "size": 1482964,
+  "matchedFiles": 640,
+  "sourceAreas": 427,
+  "unclassifiedApiNames": 315,
+  "unclassifiedApiSites": 1180,
+  "replayByteIdentical": true,
+  "caseCounts": {
+    "partial": 2,
+    "known-gap": 4,
+    "untested": 5
+  },
+  "syntheticTestsPassed": 14
+}

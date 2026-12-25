@@ -1,0 +1,12 @@
+[package]
+name = "fe-buffer"
+version = "0.1.0"
+edition = "2021"
+publish = false
+description = "Fe Code's indexed UTF-8 text and editing history"
+
+[dependencies]
+ropey = { version = "=1.6.1", default-features = false, features = ["simd", "cr_lines"] }
+str_indices = { version = "=0.4.4", default-features = false, features = ["simd"] }
+memchr = "=2.8.4"
+unicode-segmentation = "=1.14.0"

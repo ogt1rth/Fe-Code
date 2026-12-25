@@ -1,0 +1,37 @@
+{
+  "repo": "https://github.com/microsoft/vscode",
+  "upstream_pin": "37fc5ba5256bac94e4b5be1c9a0d8c2d7d1e9d6d",
+  "root_tree": "e0f755e2aee336196145225f756bd031fcbe97b7",
+  "files": [
+    {
+      "local": "reference/linesOperations.ts",
+      "upstream_relative": "src/vs/editor/contrib/linesOperations/browser/linesOperations.ts",
+      "url": "https://raw.githubusercontent.com/microsoft/vscode/37fc5ba5256bac94e4b5be1c9a0d8c2d7d1e9d6d/src/vs/editor/contrib/linesOperations/browser/linesOperations.ts",
+      "git_blob_oid": "ace033b74f286296b65ffd47e60dae39250506b8",
+      "sha256": "10f37829eb48e2873cb51e29bd1e2692f26d9e04096668d4206c352547c10ae3",
+      "bytes": 46113
+    },
+    {
+      "local": "reference/linesOperations.test.ts",
+      "upstream_relative": "src/vs/editor/contrib/linesOperations/test/browser/linesOperations.test.ts",
+      "url": "https://raw.githubusercontent.com/microsoft/vscode/37fc5ba5256bac94e4b5be1c9a0d8c2d7d1e9d6d/src/vs/editor/contrib/linesOperations/test/browser/linesOperations.test.ts",
+      "git_blob_oid": "822909dd6242fdc621a984cdbe6ab54278e174d0",
+      "sha256": "b1b323600aaf0faa9b145494209fb2acc6fc9fce2cf7ffe617f5c41bf8ea63f1",
+      "bytes": 62800
+    },
+    {
+      "local": "reference/LICENSE.txt",
+      "upstream_relative": "LICENSE.txt",
+      "url": "https://raw.githubusercontent.com/microsoft/vscode/37fc5ba5256bac94e4b5be1c9a0d8c2d7d1e9d6d/LICENSE.txt",
+      "git_blob_oid": "0ac28ee234d232ac0691f39cebf95bf6b2a763a5",
+      "sha256": "9480271317925265e806a9a196aaa33410a962fa9d4d1e248a4a5187bc8c9df9",
+      "bytes": 1088
+    }
+  ],
+  "source_license": "MIT, reference/LICENSE.txt",
+  "verified_official_compiler_sha": "31a0d3ac9383dfdeb4fce86eeed5ade3230131c635264c0eab7252dbf235f28e",
+  "verified_std_sha": "dd33653107c36e040082050d9e547e64dac5b456ba74069430d838c00c189a05",
+  "verified_rustfmt_sha": "903e768f7626f78ed2d6cb82c1820b93bd339afec8575102e847fd3a379d33e5",
+  "compiler_version": "rustc 1.94.0 (4a4ef493e 2026-03-02)",
+  "registry_dependencies": 0
+}

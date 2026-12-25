@@ -1,0 +1,5190 @@
+{
+  "commit": "37fc5ba5256bac94e4b5be1c9a0d8c2d7d1e9d6d",
+  "git_tree_entries": 4742,
+  "groups": [
+    {
+      "category": "api-declarations",
+      "entries": 195,
+      "state": "unreviewed",
+      "surface": "src/vscode-dts [direct files]",
+      "test_named_entries": 0,
+      "tree_anchor": "src/vscode-dts",
+      "tree_oid": "eaf127c5027de984d77dcdc1f51f6fa92873e630"
+    },
+    {
+      "category": "base-infrastructure",
+      "entries": 172,
+      "state": "unreviewed",
+      "surface": "src/vs/base/browser",
+      "test_named_entries": 0,
+      "tree_anchor": "src/vs/base/browser",
+      "tree_oid": "1de749138cb9856b744023a2911e9b94b56f6c5a"
+    },
+    {
+      "category": "base-infrastructure",
+      "entries": 165,
+      "state": "unreviewed",
+      "surface": "src/vs/base/common",
+      "test_named_entries": 0,
+      "tree_anchor": "src/vs/base/common",
+      "tree_oid": "6866d8686596bbbf3aadb44bb860aecaef6314d5"
+    },
+    {
+      "category": "base-infrastructure",
+      "entries": 26,
+      "state": "unreviewed",
+      "surface": "src/vs/base/node",
+      "test_named_entries": 0,
+      "tree_anchor": "src/vs/base/node",
+      "tree_oid": "416a2a7c7d85d250ceff4f38c3c4c3c9a69a541e"
+    },
+    {
+      "category": "base-infrastructure",
+      "entries": 43,
+      "state": "unreviewed",
+      "surface": "src/vs/base/parts",
+      "test_named_entries": 14,
+      "tree_anchor": "src/vs/base/parts",
+      "tree_oid": "3ea9b89221d50d32ac0fcd4fab55430bb0cde4e2"
+    },
+    {
+      "category": "base-infrastructure",
+      "entries": 200,
+      "state": "unreviewed",
+      "surface": "src/vs/base/test",
+      "test_named_entries": 200,
+      "tree_anchor": "src/vs/base/test",
+      "tree_oid": "321ad00a2b2f18f9608602c595b29f7ddd1601bb"
+    },
+    {
+      "category": "desktop-web-shell",
+      "entries": 4,
+      "state": "unreviewed",
+      "surface": "src/vs/code/browser",
+      "test_named_entries": 0,
+      "tree_anchor": "src/vs/code/browser",
+      "tree_oid": "fc6377fa2758d17d9933d3583c4866676b8862ab"
+    },
+    {
+      "category": "desktop-web-shell",
+      "entries": 4,
+      "state": "unreviewed",
+      "surface": "src/vs/code/electron-browser",
+      "test_named_entries": 0,
+      "tree_anchor": "src/vs/code/electron-browser",
+      "tree_oid": "7368d26ab70b520190ecb8900a7ec44f2ff6e1a4"
+    },
+    {
+      "category": "desktop-web-shell",
+      "entries": 2,
+      "state": "unreviewed",
+      "surface": "src/vs/code/electron-main",
+      "test_named_entries": 0,
+      "tree_anchor": "src/vs/code/electron-main",
+      "tree_oid": "dd5ce862658ca6e3b2611c8636204335566c7d49"
+    },
+    {
+      "category": "desktop-web-shell",
+      "entries": 9,
+      "state": "unreviewed",
+      "surface": "src/vs/code/electron-utility",
+      "test_named_entries": 0,
+      "tree_anchor": "src/vs/code/electron-utility",
+      "tree_oid": "f23598f200c5de6387175b01a982e449d6dd0a7e"
+    },
+    {
+      "category": "desktop-web-shell",
+      "entries": 3,
+      "state": "unreviewed",
+      "surface": "src/vs/code/node",
+      "test_named_entries": 0,
+      "tree_anchor": "src/vs/code/node",
+      "tree_oid": "9a8527e7441b42ce6cc69ca3364b414f05897e9f"
+    },
+    {
+      "category": "desktop-web-shell",
+      "entries": 6,
+      "state": "unreviewed",
+      "surface": "src/vs/code/test",
+      "test_named_entries": 6,
+      "tree_anchor": "src/vs/code/test",
+      "tree_oid": "e37a71baa39e835bc186c8336761d56f1f38a10d"
+    },
+    {
+      "category": "editor-contribution",
+      "entries": 3,
+      "state": "unreviewed",
+      "surface": "src/vs/editor/contrib/anchorSelect",
+      "test_named_entries": 1,
+      "tree_anchor": "src/vs/editor/contrib/anchorSelect",
+      "tree_oid": "acb7101ce3890429bdcebe4ac5e49185bb67c554"
+    },
+    {
+      "category": "editor-contribution",
+      "entries": 3,
+      "state": "unreviewed",
+      "surface": "src/vs/editor/contrib/bracketMatching",
+      "test_named_entries": 1,
+      "tree_anchor": "src/vs/editor/contrib/bracketMatching",
+      "tree_oid": "e7d0ebdbd49fda5e4cdd30c6a453fe7dffcbe99f"
+    },
+    {
+      "category": "editor-contribution",
+      "entries": 4,
+      "state": "unreviewed",
+      "surface": "src/vs/editor/contrib/caretOperations",
+      "test_named_entries": 1,
+      "tree_anchor": "src/vs/editor/contrib/caretOperations",
+      "tree_oid": "c89faf22ead61abe87f7501a7340deab34433989"
+    },
+    {
+      "category": "editor-contribution",
+      "entries": 1,
+      "state": "unreviewed",
+      "surface": "src/vs/editor/contrib/clipboard",
+      "test_named_entries": 0,
+      "tree_anchor": "src/vs/editor/contrib/clipboard",
+      "tree_oid": "e30370abc1e7a10a8c8a478668f3657280bb7ed1"
+    },
+    {
+      "category": "editor-contribution",
+      "entries": 13,
+      "state": "unreviewed",
+      "surface": "src/vs/editor/contrib/codeAction",
+      "test_named_entries": 3,
+      "tree_anchor": "src/vs/editor/contrib/codeAction",
+      "tree_oid": "7aca238354da3d444c5dfb87de7bada24777a57a"
+    },
+    {
+      "category": "editor-contribution",
+      "entries": 5,
+      "state": "unreviewed",
+      "surface": "src/vs/editor/contrib/codelens",
+      "test_named_entries": 0,
+      "tree_anchor": "src/vs/editor/contrib/codelens",
+      "tree_oid": "02668c6125affbcb75b80adb5d7d4e1a9ef44e01"
+    },
+    {
+      "category": "editor-contribution",
+      "entries": 26,
+      "state": "unreviewed",
+      "surface": "src/vs/editor/contrib/colorPicker",
+      "test_named_entries": 4,
+      "tree_anchor": "src/vs/editor/contrib/colorPicker",
+      "tree_oid": "5c022f01570347d05cef58239a0bc6fb89b69382"
+    },
+    {
+      "category": "editor-contribution",
+      "entries": 5,
+      "state": "unreviewed",
+      "surface": "src/vs/editor/contrib/comment",
+      "test_named_entries": 2,
+      "tree_anchor": "src/vs/editor/contrib/comment",
+      "tree_oid": "02887b30c1b3845b5d661f98207511ddff85c1f6"
+    },
+    {
+      "category": "editor-contribution",
+      "entries": 1,
+      "state": "unreviewed",
+      "surface": "src/vs/editor/contrib/contextmenu",
+      "test_named_entries": 0,
+      "tree_anchor": "src/vs/editor/contrib/contextmenu",
+      "tree_oid": "a5a039412f3ce93373f90f7e776b8019c95a323e"
+    },
+    {
+      "category": "editor-contribution",
+      "entries": 2,
+      "state": "unreviewed",
+      "surface": "src/vs/editor/contrib/cursorUndo",
+      "test_named_entries": 1,
+      "tree_anchor": "src/vs/editor/contrib/cursorUndo",
+      "tree_oid": "f152eacf3237d645e2fbd99b1845849b5435d13c"
+    },
+    {
+      "category": "editor-contribution",
+      "entries": 1,
+      "state": "unreviewed",
+      "surface": "src/vs/editor/contrib/diffEditorBreadcrumbs",
+      "test_named_entries": 0,
+      "tree_anchor": "src/vs/editor/contrib/diffEditorBreadcrumbs",
+      "tree_oid": "28024c853e3f26ca2cee0dce396ab41fb09c4519"
+    },
+    {
+      "category": "editor-contribution",
+      "entries": 3,
+      "state": "unreviewed",
+      "surface": "src/vs/editor/contrib/dnd",
+      "test_named_entries": 0,
+      "tree_anchor": "src/vs/editor/contrib/dnd",
+      "tree_oid": "309246ccf6826f47acdae8804babe2a291f86152"
+    },
+    {
+      "category": "editor-contribution",
+      "entries": 3,
+      "state": "unreviewed",
+      "surface": "src/vs/editor/contrib/documentSymbols",
+      "test_named_entries": 1,
+      "tree_anchor": "src/vs/editor/contrib/documentSymbols",
+      "tree_oid": "2e751f3a6ab32d2cdbb6f4ef63d06110c7ec1a16"
+    },
+    {
+      "category": "editor-contribution",
+      "entries": 11,
+      "state": "unreviewed",
+      "surface": "src/vs/editor/contrib/dropOrPasteInto",
+      "test_named_entries": 2,
+      "tree_anchor": "src/vs/editor/contrib/dropOrPasteInto",
+      "tree_oid": "745fb004642f4ea147da26f5521279d595bd5987"
+    },
+    {
+      "category": "editor-contribution",
+      "entries": 3,
+      "state": "unreviewed",
+      "surface": "src/vs/editor/contrib/editorState",
+      "test_named_entries": 1,
+      "tree_anchor": "src/vs/editor/contrib/editorState",
+      "tree_oid": "f622b645e7ccf1ba287a018acfeb1cdb2980411c"
+    },
+    {
+      "category": "editor-contribution",
+      "entries": 16,
+      "state": "unreviewed",
+      "surface": "src/vs/editor/contrib/find",
+      "test_named_entries": 4,
+      "tree_anchor": "src/vs/editor/contrib/find",
+      "tree_oid": "2e19f1e47ff87669db6450c2a4eb4fb46c3412f4"
+    },
+    {
+      "category": "editor-contribution",
+      "entries": 3,
+      "state": "unreviewed",
+      "surface": "src/vs/editor/contrib/floatingMenu",
+      "test_named_entries": 0,
+      "tree_anchor": "src/vs/editor/contrib/floatingMenu",
+      "tree_oid": "735d039147bedae5f1318f2f554e61727754649d"
+    },
+    {
+      "category": "editor-contribution",
+      "entries": 14,
+      "state": "unreviewed",
+      "surface": "src/vs/editor/contrib/folding",
+      "test_named_entries": 6,
+      "tree_anchor": "src/vs/editor/contrib/folding",
+      "tree_oid": "9451f171ab724404735f8b32643c49dda92e8960"
+    },
+    {
+      "category": "editor-contribution",
+      "entries": 1,
+      "state": "unreviewed",
+      "surface": "src/vs/editor/contrib/fontZoom",
+      "test_named_entries": 0,
+      "tree_anchor": "src/vs/editor/contrib/fontZoom",
+      "tree_oid": "74c022cb4cb1f68c0ca08055ee27fa86944cdec0"
+    },
+    {
+      "category": "editor-contribution",
+      "entries": 3,
+      "state": "unreviewed",
+      "surface": "src/vs/editor/contrib/format",
+      "test_named_entries": 0,
+      "tree_anchor": "src/vs/editor/contrib/format",
+      "tree_oid": "7a2089e9b07920f51c63dedac779dcf3a5866c30"
+    },
+    {
+      "category": "editor-contribution",
+      "entries": 5,
+      "state": "unreviewed",
+      "surface": "src/vs/editor/contrib/gotoError",
+      "test_named_entries": 0,
+      "tree_anchor": "src/vs/editor/contrib/gotoError",
+      "tree_oid": "90444a80f923b4a42907da03183c1705d39cb2fc"
+    },
+    {
+      "category": "editor-contribution",
+      "entries": 12,
+      "state": "unreviewed",
+      "surface": "src/vs/editor/contrib/gotoSymbol",
+      "test_named_entries": 1,
+      "tree_anchor": "src/vs/editor/contrib/gotoSymbol",
+      "tree_oid": "5e32f78c33090ff0f4085fc738ea5d423e9f83e0"
+    },
+    {
+      "category": "editor-contribution",
+      "entries": 1,
+      "state": "unreviewed",
+      "surface": "src/vs/editor/contrib/gpu",
+      "test_named_entries": 0,
+      "tree_anchor": "src/vs/editor/contrib/gpu",
+      "tree_oid": "af3fa18f9aa286ee1319a79472ceb9fabe0fc45a"
+    },
+    {
+      "category": "editor-contribution",
+      "entries": 28,
+      "state": "unreviewed",
+      "surface": "src/vs/editor/contrib/hover",
+      "test_named_entries": 5,
+      "tree_anchor": "src/vs/editor/contrib/hover",
+      "tree_oid": "1a1a1c5e8034d0614efffa09f2acfdfe27000808"
+    },
+    {
+      "category": "editor-contribution",
+      "entries": 3,
+      "state": "unreviewed",
+      "surface": "src/vs/editor/contrib/inPlaceReplace",
+      "test_named_entries": 0,
+      "tree_anchor": "src/vs/editor/contrib/inPlaceReplace",
+      "tree_oid": "1ce2017ce930895c4fd7c4a5729e7ca926b798b0"
+    },
+    {
+      "category": "editor-contribution",
+      "entries": 5,
+      "state": "unreviewed",
+      "surface": "src/vs/editor/contrib/indentation",
+      "test_named_entries": 2,
+      "tree_anchor": "src/vs/editor/contrib/indentation",
+      "tree_oid": "3c1c380aaacd786b40f224ca04cf452fea8e4c94"
+    },
+    {
+      "category": "editor-contribution",
+      "entries": 5,
+      "state": "unreviewed",
+      "surface": "src/vs/editor/contrib/inlayHints",
+      "test_named_entries": 0,
+      "tree_anchor": "src/vs/editor/contrib/inlayHints",
+      "tree_oid": "dbecdc4748c4ef0b70196bd21740749763832151"
+    },
+    {
+      "category": "editor-contribution",
+      "entries": 72,
+      "state": "unreviewed",
+      "surface": "src/vs/editor/contrib/inlineCompletions",
+      "test_named_entries": 14,
+      "tree_anchor": "src/vs/editor/contrib/inlineCompletions",
+      "tree_oid": "0559930916dc841fd2c48ef3727d9453b7ca6e3c"
+    },
+    {
+      "category": "editor-contribution",
+      "entries": 2,
+      "state": "unreviewed",
+      "surface": "src/vs/editor/contrib/inlineProgress",
+      "test_named_entries": 0,
+      "tree_anchor": "src/vs/editor/contrib/inlineProgress",
+      "tree_oid": "fff42a78ae3c87afb90e414f59b3917bea9a68db"
+    },
+    {
+      "category": "editor-contribution",
+      "entries": 2,
+      "state": "unreviewed",
+      "surface": "src/vs/editor/contrib/insertFinalNewLine",
+      "test_named_entries": 0,
+      "tree_anchor": "src/vs/editor/contrib/insertFinalNewLine",
+      "tree_oid": "b28ceccb3ca5a3b0acd39ee232142b9516fe3f73"
+    },
+    {
+      "category": "editor-contribution",
+      "entries": 2,
+      "state": "unreviewed",
+      "surface": "src/vs/editor/contrib/lineSelection",
+      "test_named_entries": 1,
+      "tree_anchor": "src/vs/editor/contrib/lineSelection",
+      "tree_oid": "6188d388c107c129fdb1f47ab862a322cff8047f"
+    },
+    {
+      "category": "editor-contribution",
+      "entries": 8,
+      "state": "unreviewed",
+      "surface": "src/vs/editor/contrib/linesOperations",
+      "test_named_entries": 4,
+      "tree_anchor": "src/vs/editor/contrib/linesOperations",
+      "tree_oid": "38fdbb6e5854e53e5be00dda0c9ca8c7b20701cf"
+    },
+    {
+      "category": "editor-contribution",
+      "entries": 3,
+      "state": "unreviewed",
+      "surface": "src/vs/editor/contrib/linkedEditing",
+      "test_named_entries": 1,
+      "tree_anchor": "src/vs/editor/contrib/linkedEditing",
+      "tree_oid": "77cb21509147ca1f96bcb06feb1b0141755e730d"
+    },
+    {
+      "category": "editor-contribution",
+      "entries": 3,
+      "state": "unreviewed",
+      "surface": "src/vs/editor/contrib/links",
+      "test_named_entries": 0,
+      "tree_anchor": "src/vs/editor/contrib/links",
+      "tree_oid": "be83e449c4c3b46e2bf61bbf28705f3933be0b24"
+    },
+    {
+      "category": "editor-contribution",
+      "entries": 1,
+      "state": "unreviewed",
+      "surface": "src/vs/editor/contrib/longLinesHelper",
+      "test_named_entries": 0,
+      "tree_anchor": "src/vs/editor/contrib/longLinesHelper",
+      "tree_oid": "6aa3d346182a9c8b85c71ac99770bfb387504be3"
+    },
+    {
+      "category": "editor-contribution",
+      "entries": 3,
+      "state": "unreviewed",
+      "surface": "src/vs/editor/contrib/message",
+      "test_named_entries": 1,
+      "tree_anchor": "src/vs/editor/contrib/message",
+      "tree_oid": "9a1c623b73f87f2167d6eeb060a70ab23600cbc6"
+    },
+    {
+      "category": "editor-contribution",
+      "entries": 3,
+      "state": "unreviewed",
+      "surface": "src/vs/editor/contrib/middleScroll",
+      "test_named_entries": 0,
+      "tree_anchor": "src/vs/editor/contrib/middleScroll",
+      "tree_oid": "470e39978bb50d30058e27bb34aef4916b9a6128"
+    },
+    {
+      "category": "editor-contribution",
+      "entries": 2,
+      "state": "unreviewed",
+      "surface": "src/vs/editor/contrib/multicursor",
+      "test_named_entries": 1,
+      "tree_anchor": "src/vs/editor/contrib/multicursor",
+      "tree_oid": "cbf5dd17b4cef577fedbb00ec0724b26f64f5b05"
+    },
+    {
+      "category": "editor-contribution",
+      "entries": 6,
+      "state": "unreviewed",
+      "surface": "src/vs/editor/contrib/parameterHints",
+      "test_named_entries": 1,
+      "tree_anchor": "src/vs/editor/contrib/parameterHints",
+      "tree_oid": "fb0b1adec63a15a41bd50b4da1b172667fb81f12"
+    },
+    {
+      "category": "editor-contribution",
+      "entries": 2,
+      "state": "unreviewed",
+      "surface": "src/vs/editor/contrib/peekView",
+      "test_named_entries": 0,
+      "tree_anchor": "src/vs/editor/contrib/peekView",
+      "tree_oid": "69e4290c26a106c5114546928856754cb69acd3d"
+    },
+    {
+      "category": "editor-contribution",
+      "entries": 3,
+      "state": "unreviewed",
+      "surface": "src/vs/editor/contrib/placeholderText",
+      "test_named_entries": 0,
+      "tree_anchor": "src/vs/editor/contrib/placeholderText",
+      "tree_oid": "1ccc7b84b8c52dad274d49f782955f830e0ea479"
+    },
+    {
+      "category": "editor-contribution",
+      "entries": 5,
+      "state": "unreviewed",
+      "surface": "src/vs/editor/contrib/quickAccess",
+      "test_named_entries": 1,
+      "tree_anchor": "src/vs/editor/contrib/quickAccess",
+      "tree_oid": "0a8f947d46b7fdd232543ddd076c0fa75742aae6"
+    },
+    {
+      "category": "editor-contribution",
+      "entries": 1,
+      "state": "unreviewed",
+      "surface": "src/vs/editor/contrib/readOnlyMessage",
+      "test_named_entries": 0,
+      "tree_anchor": "src/vs/editor/contrib/readOnlyMessage",
+      "tree_oid": "9f5a0326ee5ac17144c3904240c03bbc5115da15"
+    },
+    {
+      "category": "editor-contribution",
+      "entries": 3,
+      "state": "unreviewed",
+      "surface": "src/vs/editor/contrib/rename",
+      "test_named_entries": 0,
+      "tree_anchor": "src/vs/editor/contrib/rename",
+      "tree_oid": "49dfc43bfa5d054065cb4dc3067104f463f77806"
+    },
+    {
+      "category": "editor-contribution",
+      "entries": 1,
+      "state": "unreviewed",
+      "surface": "src/vs/editor/contrib/sectionHeaders",
+      "test_named_entries": 0,
+      "tree_anchor": "src/vs/editor/contrib/sectionHeaders",
+      "tree_oid": "cceb216c0e5eb5e996295a739ff1b9a839aa3442"
+    },
+    {
+      "category": "editor-contribution",
+      "entries": 7,
+      "state": "unreviewed",
+      "surface": "src/vs/editor/contrib/semanticTokens",
+      "test_named_entries": 3,
+      "tree_anchor": "src/vs/editor/contrib/semanticTokens",
+      "tree_oid": "21fa061d2f4a2f3f97f58a7a1b7da1b13c5c9507"
+    },
+    {
+      "category": "editor-contribution",
+      "entries": 4,
+      "state": "unreviewed",
+      "surface": "src/vs/editor/contrib/smartSelect",
+      "test_named_entries": 1,
+      "tree_anchor": "src/vs/editor/contrib/smartSelect",
+      "tree_oid": "4d21dbd5d4a21b1c09dc6b9076ca5a8bc3d8143b"
+    },
+    {
+      "category": "editor-contribution",
+      "entries": 12,
+      "state": "unreviewed",
+      "surface": "src/vs/editor/contrib/snippet",
+      "test_named_entries": 5,
+      "tree_anchor": "src/vs/editor/contrib/snippet",
+      "tree_oid": "c0f68eb2dd36aadecbcbc16769c2fe2b5c5b23d9"
+    },
+    {
+      "category": "editor-contribution",
+      "entries": 9,
+      "state": "unreviewed",
+      "surface": "src/vs/editor/contrib/stickyScroll",
+      "test_named_entries": 1,
+      "tree_anchor": "src/vs/editor/contrib/stickyScroll",
+      "tree_oid": "dcc70902759817a05353bd9256440ef7284f5f61"
+    },
+    {
+      "category": "editor-contribution",
+      "entries": 3,
+      "state": "unreviewed",
+      "surface": "src/vs/editor/contrib/structuralDiff",
+      "test_named_entries": 1,
+      "tree_anchor": "src/vs/editor/contrib/structuralDiff",
+      "tree_oid": "e597b0fe891075b151a194250186108741542fd7"
+    },
+    {
+      "category": "editor-contribution",
+      "entries": 25,
+      "state": "unreviewed",
+      "surface": "src/vs/editor/contrib/suggest",
+      "test_named_entries": 9,
+      "tree_anchor": "src/vs/editor/contrib/suggest",
+      "tree_oid": "2e9a003bb13cd8c14b780329c222efa270089e59"
+    },
+    {
+      "category": "editor-contribution",
+      "entries": 2,
+      "state": "unreviewed",
+      "surface": "src/vs/editor/contrib/symbolIcons",
+      "test_named_entries": 0,
+      "tree_anchor": "src/vs/editor/contrib/symbolIcons",
+      "tree_oid": "39c3b79db87fd798bfdf18254297c631265ad7ca"
+    },
+    {
+      "category": "editor-contribution",
+      "entries": 1,
+      "state": "unreviewed",
+      "surface": "src/vs/editor/contrib/toggleTabFocusMode",
+      "test_named_entries": 0,
+      "tree_anchor": "src/vs/editor/contrib/toggleTabFocusMode",
+      "tree_oid": "3ffabadc3079fb6e196fcabd53e6422349e0c916"
+    },
+    {
+      "category": "editor-contribution",
+      "entries": 1,
+      "state": "unreviewed",
+      "surface": "src/vs/editor/contrib/tokenization",
+      "test_named_entries": 0,
+      "tree_anchor": "src/vs/editor/contrib/tokenization",
+      "tree_oid": "7b8efa8dbf3d87aa19a00b57bb813e45355d99a8"
+    },
+    {
+      "category": "editor-contribution",
+      "entries": 4,
+      "state": "unreviewed",
+      "surface": "src/vs/editor/contrib/unicodeHighlighter",
+      "test_named_entries": 0,
+      "tree_anchor": "src/vs/editor/contrib/unicodeHighlighter",
+      "tree_oid": "fbdcacecfae2f73b4a82a03fc72a98470a5d8be9"
+    },
+    {
+      "category": "editor-contribution",
+      "entries": 1,
+      "state": "unreviewed",
+      "surface": "src/vs/editor/contrib/unusualLineTerminators",
+      "test_named_entries": 0,
+      "tree_anchor": "src/vs/editor/contrib/unusualLineTerminators",
+      "tree_oid": "5a239f06614cdff329a90aa8bf473fe930e8b55e"
+    },
+    {
+      "category": "editor-contribution",
+      "entries": 5,
+      "state": "unreviewed",
+      "surface": "src/vs/editor/contrib/wordHighlighter",
+      "test_named_entries": 1,
+      "tree_anchor": "src/vs/editor/contrib/wordHighlighter",
+      "tree_oid": "d31e8e3a777c3f772ca3e10fe38524c245d59e06"
+    },
+    {
+      "category": "editor-contribution",
+      "entries": 3,
+      "state": "unreviewed",
+      "surface": "src/vs/editor/contrib/wordOperations",
+      "test_named_entries": 2,
+      "tree_anchor": "src/vs/editor/contrib/wordOperations",
+      "tree_oid": "f648b2091b58407f062bb7764f9a53e9d8f1f10a"
+    },
+    {
+      "category": "editor-contribution",
+      "entries": 3,
+      "state": "unreviewed",
+      "surface": "src/vs/editor/contrib/wordPartOperations",
+      "test_named_entries": 2,
+      "tree_anchor": "src/vs/editor/contrib/wordPartOperations",
+      "tree_oid": "f9e1e7417c0282f1f9ac324bc3f112adc208204f"
+    },
+    {
+      "category": "editor-contribution",
+      "entries": 3,
+      "state": "unreviewed",
+      "surface": "src/vs/editor/contrib/zoneWidget",
+      "test_named_entries": 1,
+      "tree_anchor": "src/vs/editor/contrib/zoneWidget",
+      "tree_oid": "32ca8c7e52ea65ba351a54168afe86342ed8d1d5"
+    },
+    {
+      "category": "editor-infrastructure",
+      "entries": 4,
+      "state": "unreviewed",
+      "surface": "src/vs/editor [direct files]",
+      "test_named_entries": 0,
+      "tree_anchor": "src/vs/editor",
+      "tree_oid": "0d535b4e81202f10a8bd2e15892537260c7d6435"
+    },
+    {
+      "category": "editor-infrastructure",
+      "entries": 194,
+      "state": "unreviewed",
+      "surface": "src/vs/editor/browser",
+      "test_named_entries": 0,
+      "tree_anchor": "src/vs/editor/browser",
+      "tree_oid": "f6b7c09ddc73fbb1524fa022277fea16e6e3dbd4"
+    },
+    {
+      "category": "editor-infrastructure",
+      "entries": 238,
+      "state": "unreviewed",
+      "surface": "src/vs/editor/common",
+      "test_named_entries": 0,
+      "tree_anchor": "src/vs/editor/common",
+      "tree_oid": "2bf40858cf7c0d9d9f6b744670ed4ffdc4875e90"
+    },
+    {
+      "category": "editor-infrastructure",
+      "entries": 36,
+      "state": "unreviewed",
+      "surface": "src/vs/editor/standalone",
+      "test_named_entries": 4,
+      "tree_anchor": "src/vs/editor/standalone",
+      "tree_oid": "402ec82312f82d4d3f648efaf1bc8cd77fd5f9b3"
+    },
+    {
+      "category": "editor-infrastructure",
+      "entries": 498,
+      "state": "unreviewed",
+      "surface": "src/vs/editor/test",
+      "test_named_entries": 498,
+      "tree_anchor": "src/vs/editor/test",
+      "tree_oid": "0e78feaf7e4e547ca04cbb06bdadac30642b724f"
+    },
+    {
+      "category": "extension-api",
+      "entries": 104,
+      "state": "unreviewed",
+      "surface": "src/vs/workbench/api/browser",
+      "test_named_entries": 0,
+      "tree_anchor": "src/vs/workbench/api/browser",
+      "tree_oid": "b78438e18eed4d4ac00bbdcfa8d77a9fe15fe3b2"
+    },
+    {
+      "category": "extension-api",
+      "entries": 139,
+      "state": "unreviewed",
+      "surface": "src/vs/workbench/api/common",
+      "test_named_entries": 0,
+      "tree_anchor": "src/vs/workbench/api/common",
+      "tree_oid": "0e4dcdfe34c40efde93ffa2f989b46f1f6aaf46c"
+    },
+    {
+      "category": "extension-api",
+      "entries": 20,
+      "state": "unreviewed",
+      "surface": "src/vs/workbench/api/node",
+      "test_named_entries": 0,
+      "tree_anchor": "src/vs/workbench/api/node",
+      "tree_oid": "c2287e35f1d4cbd45194772e6b7b1221d917c4cd"
+    },
+    {
+      "category": "extension-api",
+      "entries": 121,
+      "state": "unreviewed",
+      "surface": "src/vs/workbench/api/test",
+      "test_named_entries": 121,
+      "tree_anchor": "src/vs/workbench/api/test",
+      "tree_oid": "e9b140fba37d0c46e92266dd98d52d85b38842ac"
+    },
+    {
+      "category": "extension-api",
+      "entries": 5,
+      "state": "unreviewed",
+      "surface": "src/vs/workbench/api/worker",
+      "test_named_entries": 0,
+      "tree_anchor": "src/vs/workbench/api/worker",
+      "tree_oid": "1e0479dbb1222fb84a51c5baafe895de6685afd0"
+    },
+    {
+      "category": "extension-source",
+      "entries": 8,
+      "state": "unreviewed",
+      "surface": "extensions [direct files]",
+      "test_named_entries": 0,
+      "tree_anchor": "extensions",
+      "tree_oid": "0cc44ad0d7efe223cb06c9d1e03ef60b38717ddd"
+    },
+    {
+      "category": "extension-source",
+      "entries": 7,
+      "state": "unreviewed",
+      "surface": "extensions/bat",
+      "test_named_entries": 0,
+      "tree_anchor": "extensions/bat",
+      "tree_oid": "ca7928cf8b10f918b14f4ab382904ca352285a0e"
+    },
+    {
+      "category": "extension-source",
+      "entries": 6,
+      "state": "unreviewed",
+      "surface": "extensions/clojure",
+      "test_named_entries": 0,
+      "tree_anchor": "extensions/clojure",
+      "tree_oid": "40b2f37f7cfa1ac93c253d6ad72eeea18b5b8d26"
+    },
+    {
+      "category": "extension-source",
+      "entries": 7,
+      "state": "unreviewed",
+      "surface": "extensions/coffeescript",
+      "test_named_entries": 0,
+      "tree_anchor": "extensions/coffeescript",
+      "tree_oid": "8502493db55271e0b614adf59d9535c5d4329ecb"
+    },
+    {
+      "category": "extension-source",
+      "entries": 18,
+      "state": "unreviewed",
+      "surface": "extensions/configuration-editing",
+      "test_named_entries": 3,
+      "tree_anchor": "extensions/configuration-editing",
+      "tree_oid": "8f3cee6d1c33d1e7fd544bb58e4b8e4219cb6376"
+    },
+    {
+      "category": "extension-source",
+      "entries": 3203,
+      "state": "unreviewed",
+      "surface": "extensions/copilot",
+      "test_named_entries": 1446,
+      "tree_anchor": "extensions/copilot",
+      "tree_oid": "eb492f44d89d707ab515befd0410cf00028aa52a"
+    },
+    {
+      "category": "extension-source",
+      "entries": 13,
+      "state": "unreviewed",
+      "surface": "extensions/cpp",
+      "test_named_entries": 0,
+      "tree_anchor": "extensions/cpp",
+      "tree_oid": "b1bbfd117f79910f6172893cd0519b092f806b92"
+    },
+    {
+      "category": "extension-source",
+      "entries": 7,
+      "state": "unreviewed",
+      "surface": "extensions/csharp",
+      "test_named_entries": 0,
+      "tree_anchor": "extensions/csharp",
+      "tree_oid": "526d04bc95e82a58d8811b00d8278bf6a5c25078"
+    },
+    {
+      "category": "extension-source",
+      "entries": 7,
+      "state": "unreviewed",
+      "surface": "extensions/css",
+      "test_named_entries": 0,
+      "tree_anchor": "extensions/css",
+      "tree_oid": "59fdc5ba8f303050373ffb849eda6f57b5da5c02"
+    },
+    {
+      "category": "extension-source",
+      "entries": 55,
+      "state": "unreviewed",
+      "surface": "extensions/css-language-features",
+      "test_named_entries": 14,
+      "tree_anchor": "extensions/css-language-features",
+      "tree_oid": "eed5062f030bd872c3a49e2c89ea99df5ab3ff5e"
+    },
+    {
+      "category": "extension-source",
+      "entries": 6,
+      "state": "unreviewed",
+      "surface": "extensions/dart",
+      "test_named_entries": 0,
+      "tree_anchor": "extensions/dart",
+      "tree_oid": "386b7a1895a918f391b03ba7bc64e12036f5f38d"
+    },
+    {
+      "category": "extension-source",
+      "entries": 8,
+      "state": "unreviewed",
+      "surface": "extensions/debug-auto-launch",
+      "test_named_entries": 0,
+      "tree_anchor": "extensions/debug-auto-launch",
+      "tree_oid": "7e2c24a0667f40a25e9a0b6426a174dd7a4b4666"
+    },
+    {
+      "category": "extension-source",
+      "entries": 8,
+      "state": "unreviewed",
+      "surface": "extensions/debug-server-ready",
+      "test_named_entries": 0,
+      "tree_anchor": "extensions/debug-server-ready",
+      "tree_oid": "c5896a25559d5f2781de083fd6b13df97b8754d8"
+    },
+    {
+      "category": "extension-source",
+      "entries": 6,
+      "state": "unreviewed",
+      "surface": "extensions/diff",
+      "test_named_entries": 0,
+      "tree_anchor": "extensions/diff",
+      "tree_oid": "8ca80c61c7c0a181d0096c52c5b40c9e194c18e3"
+    },
+    {
+      "category": "extension-source",
+      "entries": 6,
+      "state": "unreviewed",
+      "surface": "extensions/docker",
+      "test_named_entries": 0,
+      "tree_anchor": "extensions/docker",
+      "tree_oid": "e86204fbb2e80232ab0c65fe5e4f2d3c8a72c13f"
+    },
+    {
+      "category": "extension-source",
+      "entries": 6,
+      "state": "unreviewed",
+      "surface": "extensions/dotenv",
+      "test_named_entries": 0,
+      "tree_anchor": "extensions/dotenv",
+      "tree_oid": "4f731e87da8f44581ec05ac65a25ff4f7fe01828"
+    },
+    {
+      "category": "extension-source",
+      "entries": 58,
+      "state": "unreviewed",
+      "surface": "extensions/emmet",
+      "test_named_entries": 14,
+      "tree_anchor": "extensions/emmet",
+      "tree_oid": "c75359149b8baa203071f7cbda06c7caa19c9b3e"
+    },
+    {
+      "category": "extension-source",
+      "entries": 16,
+      "state": "unreviewed",
+      "surface": "extensions/extension-editing",
+      "test_named_entries": 0,
+      "tree_anchor": "extensions/extension-editing",
+      "tree_oid": "c5950ac604afc5a2c67493e44e3d3e10911e7658"
+    },
+    {
+      "category": "extension-source",
+      "entries": 7,
+      "state": "unreviewed",
+      "surface": "extensions/fsharp",
+      "test_named_entries": 0,
+      "tree_anchor": "extensions/fsharp",
+      "tree_oid": "e498e5a8c73ddd615442c30eb12645f10d72de57"
+    },
+    {
+      "category": "extension-source",
+      "entries": 112,
+      "state": "unreviewed",
+      "surface": "extensions/git",
+      "test_named_entries": 24,
+      "tree_anchor": "extensions/git",
+      "tree_oid": "563bbe6651a53d3ab1e7a7fe46a76161fff85c02"
+    },
+    {
+      "category": "extension-source",
+      "entries": 28,
+      "state": "unreviewed",
+      "surface": "extensions/git-base",
+      "test_named_entries": 1,
+      "tree_anchor": "extensions/git-base",
+      "tree_oid": "044a30c02e3c879a2e8fb49330620094591150d2"
+    },
+    {
+      "category": "extension-source",
+      "entries": 42,
+      "state": "unreviewed",
+      "surface": "extensions/github",
+      "test_named_entries": 3,
+      "tree_anchor": "extensions/github",
+      "tree_oid": "99d920ad0c260cb8555d9ff076508ba321e057e8"
+    },
+    {
+      "category": "extension-source",
+      "entries": 60,
+      "state": "unreviewed",
+      "surface": "extensions/github-authentication",
+      "test_named_entries": 15,
+      "tree_anchor": "extensions/github-authentication",
+      "tree_oid": "a287e8794c46babf0abea45c5229a24e5e004583"
+    },
+    {
+      "category": "extension-source",
+      "entries": 6,
+      "state": "unreviewed",
+      "surface": "extensions/go",
+      "test_named_entries": 0,
+      "tree_anchor": "extensions/go",
+      "tree_oid": "604b80d176e50d84bf698b250b3a056ff0d3812c"
+    },
+    {
+      "category": "extension-source",
+      "entries": 7,
+      "state": "unreviewed",
+      "surface": "extensions/groovy",
+      "test_named_entries": 0,
+      "tree_anchor": "extensions/groovy",
+      "tree_oid": "782eb5f006e6144a637c4e06420cf3bcbf5858cb"
+    },
+    {
+      "category": "extension-source",
+      "entries": 8,
+      "state": "unreviewed",
+      "surface": "extensions/grunt",
+      "test_named_entries": 0,
+      "tree_anchor": "extensions/grunt",
+      "tree_oid": "dbfd37f6800ea101c903bf03a0b23c911fe17eaf"
+    },
+    {
+      "category": "extension-source",
+      "entries": 8,
+      "state": "unreviewed",
+      "surface": "extensions/gulp",
+      "test_named_entries": 0,
+      "tree_anchor": "extensions/gulp",
+      "tree_oid": "49fb6b93fd418d94ee48c48d0875b021ba8802cb"
+    },
+    {
+      "category": "extension-source",
+      "entries": 6,
+      "state": "unreviewed",
+      "surface": "extensions/handlebars",
+      "test_named_entries": 0,
+      "tree_anchor": "extensions/handlebars",
+      "tree_oid": "aefc5d8c64f72c4546baa674ad22c3bdf0bc3ae3"
+    },
+    {
+      "category": "extension-source",
+      "entries": 6,
+      "state": "unreviewed",
+      "surface": "extensions/hlsl",
+      "test_named_entries": 0,
+      "tree_anchor": "extensions/hlsl",
+      "tree_oid": "4a05e2354c8797966898be70d8fdaaaad9fac3b7"
+    },
+    {
+      "category": "extension-source",
+      "entries": 9,
+      "state": "unreviewed",
+      "surface": "extensions/html",
+      "test_named_entries": 0,
+      "tree_anchor": "extensions/html",
+      "tree_oid": "708cccc81b2656669ceb1e0d4661e42c0d97537e"
+    },
+    {
+      "category": "extension-source",
+      "entries": 82,
+      "state": "unreviewed",
+      "surface": "extensions/html-language-features",
+      "test_named_entries": 25,
+      "tree_anchor": "extensions/html-language-features",
+      "tree_oid": "1e7ee883d64cd59ac25ba7c49aec37929ffab8d3"
+    },
+    {
+      "category": "extension-source",
+      "entries": 7,
+      "state": "unreviewed",
+      "surface": "extensions/ini",
+      "test_named_entries": 0,
+      "tree_anchor": "extensions/ini",
+      "tree_oid": "e2b5c6069bc983382a918d780400e2bce6e458b1"
+    },
+    {
+      "category": "extension-source",
+      "entries": 37,
+      "state": "unreviewed",
+      "surface": "extensions/ipynb",
+      "test_named_entries": 5,
+      "tree_anchor": "extensions/ipynb",
+      "tree_oid": "5a24888eb3611f8b7cba54042e03695f98babde9"
+    },
+    {
+      "category": "extension-source",
+      "entries": 8,
+      "state": "unreviewed",
+      "surface": "extensions/jake",
+      "test_named_entries": 0,
+      "tree_anchor": "extensions/jake",
+      "tree_oid": "e566a43f23c2f488dbe69848d86439ccbdfb889e"
+    },
+    {
+      "category": "extension-source",
+      "entries": 7,
+      "state": "unreviewed",
+      "surface": "extensions/java",
+      "test_named_entries": 0,
+      "tree_anchor": "extensions/java",
+      "tree_oid": "ce6db7d64d5cd2244b9f8c1cf66a0518f4331c4a"
+    },
+    {
+      "category": "extension-source",
+      "entries": 11,
+      "state": "unreviewed",
+      "surface": "extensions/javascript",
+      "test_named_entries": 0,
+      "tree_anchor": "extensions/javascript",
+      "tree_oid": "3e408633839773688703d60e2571618eae5f248a"
+    },
+    {
+      "category": "extension-source",
+      "entries": 10,
+      "state": "unreviewed",
+      "surface": "extensions/json",
+      "test_named_entries": 0,
+      "tree_anchor": "extensions/json",
+      "tree_oid": "71949cd1b28da9b49b87a54f1eb28f848144d675"
+    },
+    {
+      "category": "extension-source",
+      "entries": 41,
+      "state": "unreviewed",
+      "surface": "extensions/json-language-features",
+      "test_named_entries": 3,
+      "tree_anchor": "extensions/json-language-features",
+      "tree_oid": "732382c9ea824c4e60bd2d419ab0cff8d4b946f2"
+    },
+    {
+      "category": "extension-source",
+      "entries": 6,
+      "state": "unreviewed",
+      "surface": "extensions/julia",
+      "test_named_entries": 0,
+      "tree_anchor": "extensions/julia",
+      "tree_oid": "3ac23155a6b6bf7f09ee97190368c54d9efc5ca3"
+    },
+    {
+      "category": "extension-source",
+      "entries": 15,
+      "state": "unreviewed",
+      "surface": "extensions/latex",
+      "test_named_entries": 0,
+      "tree_anchor": "extensions/latex",
+      "tree_oid": "82e53e0dc49a4ae0164ce68f741605e4fe37a111"
+    },
+    {
+      "category": "extension-source",
+      "entries": 7,
+      "state": "unreviewed",
+      "surface": "extensions/less",
+      "test_named_entries": 0,
+      "tree_anchor": "extensions/less",
+      "tree_oid": "b914a7d8c682cdabfbc371aeb257cec801c99ec6"
+    },
+    {
+      "category": "extension-source",
+      "entries": 5,
+      "state": "unreviewed",
+      "surface": "extensions/log",
+      "test_named_entries": 0,
+      "tree_anchor": "extensions/log",
+      "tree_oid": "2d045d34907a938575b652269a66538b7bf6dfd4"
+    },
+    {
+      "category": "extension-source",
+      "entries": 6,
+      "state": "unreviewed",
+      "surface": "extensions/lua",
+      "test_named_entries": 0,
+      "tree_anchor": "extensions/lua",
+      "tree_oid": "43b1772052de44f1c427050ec0f333f321c35dd0"
+    },
+    {
+      "category": "extension-source",
+      "entries": 6,
+      "state": "unreviewed",
+      "surface": "extensions/make",
+      "test_named_entries": 0,
+      "tree_anchor": "extensions/make",
+      "tree_oid": "805e0c8d9a20438af41a314fb8dc346d82ce99c7"
+    },
+    {
+      "category": "extension-source",
+      "entries": 7,
+      "state": "unreviewed",
+      "surface": "extensions/markdown-basics",
+      "test_named_entries": 0,
+      "tree_anchor": "extensions/markdown-basics",
+      "tree_oid": "750eab95313605b5e545868616eff3a1f9f7916b"
+    },
+    {
+      "category": "extension-source",
+      "entries": 205,
+      "state": "unreviewed",
+      "surface": "extensions/markdown-language-features",
+      "test_named_entries": 30,
+      "tree_anchor": "extensions/markdown-language-features",
+      "tree_oid": "55fbb5568e53ad91b2441da76dbb07b322bcc6fd"
+    },
+    {
+      "category": "extension-source",
+      "entries": 20,
+      "state": "unreviewed",
+      "surface": "extensions/markdown-math",
+      "test_named_entries": 0,
+      "tree_anchor": "extensions/markdown-math",
+      "tree_oid": "e37d606045026fefe9e7796c1be00b0f805ab79d"
+    },
+    {
+      "category": "extension-source",
+      "entries": 20,
+      "state": "unreviewed",
+      "surface": "extensions/merge-conflict",
+      "test_named_entries": 0,
+      "tree_anchor": "extensions/merge-conflict",
+      "tree_oid": "128c6cb64b282260eb9b4dbadb911d58a342a116"
+    },
+    {
+      "category": "extension-source",
+      "entries": 51,
+      "state": "unreviewed",
+      "surface": "extensions/mermaid-markdown-features",
+      "test_named_entries": 0,
+      "tree_anchor": "extensions/mermaid-markdown-features",
+      "tree_oid": "2347cc966085f17824ed9a4426ebbed95f512051"
+    },
+    {
+      "category": "extension-source",
+      "entries": 45,
+      "state": "unreviewed",
+      "surface": "extensions/microsoft-authentication",
+      "test_named_entries": 5,
+      "tree_anchor": "extensions/microsoft-authentication",
+      "tree_oid": "15cb932137f70783eeead12ea404ef0ff7f9f79d"
+    },
+    {
+      "category": "extension-source",
+      "entries": 21,
+      "state": "unreviewed",
+      "surface": "extensions/notebook-renderers",
+      "test_named_entries": 4,
+      "tree_anchor": "extensions/notebook-renderers",
+      "tree_oid": "7438628bf6d79ad8699a75e1ac79db8ce8858aa7"
+    },
+    {
+      "category": "extension-source",
+      "entries": 31,
+      "state": "unreviewed",
+      "surface": "extensions/npm",
+      "test_named_entries": 4,
+      "tree_anchor": "extensions/npm",
+      "tree_oid": "8c1b8f2593709f2bcdb3e5c2dce39bfa07a58147"
+    },
+    {
+      "category": "extension-source",
+      "entries": 8,
+      "state": "unreviewed",
+      "surface": "extensions/objective-c",
+      "test_named_entries": 0,
+      "tree_anchor": "extensions/objective-c",
+      "tree_oid": "5cff3d011af10c90750e328fa67294f3f181ed19"
+    },
+    {
+      "category": "extension-source",
+      "entries": 14,
+      "state": "unreviewed",
+      "surface": "extensions/pdf-preview",
+      "test_named_entries": 0,
+      "tree_anchor": "extensions/pdf-preview",
+      "tree_oid": "80164a64dddd035fab1cc8a72f056700b93acccf"
+    },
+    {
+      "category": "extension-source",
+      "entries": 8,
+      "state": "unreviewed",
+      "surface": "extensions/perl",
+      "test_named_entries": 0,
+      "tree_anchor": "extensions/perl",
+      "tree_oid": "0960a9596599477e0bc1b2782f4a1f6dc8c73a1b"
+    },
+    {
+      "category": "extension-source",
+      "entries": 11,
+      "state": "unreviewed",
+      "surface": "extensions/php",
+      "test_named_entries": 0,
+      "tree_anchor": "extensions/php",
+      "tree_oid": "12b32bf256265b3ec83714b2312b262c99426905"
+    },
+    {
+      "category": "extension-source",
+      "entries": 19,
+      "state": "unreviewed",
+      "surface": "extensions/php-language-features",
+      "test_named_entries": 1,
+      "tree_anchor": "extensions/php-language-features",
+      "tree_oid": "0cdf44a8f0f326e920a5c086e855238dc800edfd"
+    },
+    {
+      "category": "extension-source",
+      "entries": 6,
+      "state": "unreviewed",
+      "surface": "extensions/powershell",
+      "test_named_entries": 0,
+      "tree_anchor": "extensions/powershell",
+      "tree_oid": "d40d3b87629028e588c255eb671081f8e8a01e56"
+    },
+    {
+      "category": "extension-source",
+      "entries": 6,
+      "state": "unreviewed",
+      "surface": "extensions/prompt-basics",
+      "test_named_entries": 0,
+      "tree_anchor": "extensions/prompt-basics",
+      "tree_oid": "31ae8aecf84620ae396716ec5856b79a12c3e46c"
+    },
+    {
+      "category": "extension-source",
+      "entries": 6,
+      "state": "unreviewed",
+      "surface": "extensions/pug",
+      "test_named_entries": 0,
+      "tree_anchor": "extensions/pug",
+      "tree_oid": "a1396a047f1d3a4a0108d1fd8c9d75ea8320ff86"
+    },
+    {
+      "category": "extension-source",
+      "entries": 9,
+      "state": "unreviewed",
+      "surface": "extensions/python",
+      "test_named_entries": 0,
+      "tree_anchor": "extensions/python",
+      "tree_oid": "062ca239b3125cac805e668f45bc720cd612ee16"
+    },
+    {
+      "category": "extension-source",
+      "entries": 6,
+      "state": "unreviewed",
+      "surface": "extensions/r",
+      "test_named_entries": 0,
+      "tree_anchor": "extensions/r",
+      "tree_oid": "9ff76c3e0894ab3b69a8b77d84ba370178a36c8c"
+    },
+    {
+      "category": "extension-source",
+      "entries": 7,
+      "state": "unreviewed",
+      "surface": "extensions/razor",
+      "test_named_entries": 0,
+      "tree_anchor": "extensions/razor",
+      "tree_oid": "fac13c588227032d776726eb329906dcc53f8522"
+    },
+    {
+      "category": "extension-source",
+      "entries": 22,
+      "state": "unreviewed",
+      "surface": "extensions/references-view",
+      "test_named_entries": 0,
+      "tree_anchor": "extensions/references-view",
+      "tree_oid": "3288d1ccd2d815996862e9a870ff1a0e27c0fa31"
+    },
+    {
+      "category": "extension-source",
+      "entries": 6,
+      "state": "unreviewed",
+      "surface": "extensions/restructuredtext",
+      "test_named_entries": 0,
+      "tree_anchor": "extensions/restructuredtext",
+      "tree_oid": "12dccc529ec6fb7e411a19aea3b2cf18b0bb79ee"
+    },
+    {
+      "category": "extension-source",
+      "entries": 6,
+      "state": "unreviewed",
+      "surface": "extensions/ruby",
+      "test_named_entries": 0,
+      "tree_anchor": "extensions/ruby",
+      "tree_oid": "ba001736e5a4886c51e036ab28a040ca5b8d05db"
+    },
+    {
+      "category": "extension-source",
+      "entries": 7,
+      "state": "unreviewed",
+      "surface": "extensions/rust",
+      "test_named_entries": 0,
+      "tree_anchor": "extensions/rust",
+      "tree_oid": "bf49932956955ccde4d0d5b448f5cfcdb0b55922"
+    },
+    {
+      "category": "extension-source",
+      "entries": 7,
+      "state": "unreviewed",
+      "surface": "extensions/scss",
+      "test_named_entries": 0,
+      "tree_anchor": "extensions/scss",
+      "tree_oid": "189f5648991d22d09a5603b20abffa407cb5957f"
+    },
+    {
+      "category": "extension-source",
+      "entries": 14,
+      "state": "unreviewed",
+      "surface": "extensions/search-result",
+      "test_named_entries": 0,
+      "tree_anchor": "extensions/search-result",
+      "tree_oid": "bb2b996332afb4a95e260852d47a26a66ba321ba"
+    },
+    {
+      "category": "extension-source",
+      "entries": 6,
+      "state": "unreviewed",
+      "surface": "extensions/shaderlab",
+      "test_named_entries": 0,
+      "tree_anchor": "extensions/shaderlab",
+      "tree_oid": "2fabf982122ad105a6a5d7e8e7e8f06ce5b211c6"
+    },
+    {
+      "category": "extension-source",
+      "entries": 6,
+      "state": "unreviewed",
+      "surface": "extensions/shellscript",
+      "test_named_entries": 0,
+      "tree_anchor": "extensions/shellscript",
+      "tree_oid": "b61de16856ee4701de9923326020480f3c80360a"
+    },
+    {
+      "category": "extension-source",
+      "entries": 22,
+      "state": "unreviewed",
+      "surface": "extensions/simple-browser",
+      "test_named_entries": 0,
+      "tree_anchor": "extensions/simple-browser",
+      "tree_oid": "42aaffb4e8b14c684b49243ef756f64c9d5a6acb"
+    },
+    {
+      "category": "extension-source",
+      "entries": 7,
+      "state": "unreviewed",
+      "surface": "extensions/sql",
+      "test_named_entries": 0,
+      "tree_anchor": "extensions/sql",
+      "tree_oid": "ddee21ea0af4d1fd5fbdcf5bfebffff6678710aa"
+    },
+    {
+      "category": "extension-source",
+      "entries": 7,
+      "state": "unreviewed",
+      "surface": "extensions/swift",
+      "test_named_entries": 0,
+      "tree_anchor": "extensions/swift",
+      "tree_oid": "3f5a29b6c7e75e922e80f0a140cb9b026fe93c2b"
+    },
+    {
+      "category": "extension-source",
+      "entries": 212,
+      "state": "unreviewed",
+      "surface": "extensions/terminal-suggest",
+      "test_named_entries": 22,
+      "tree_anchor": "extensions/terminal-suggest",
+      "tree_oid": "3ee2941a2852d1605cbad1f4cf9a38dea8d9eba8"
+    },
+    {
+      "category": "extension-source",
+      "entries": 5,
+      "state": "unreviewed",
+      "surface": "extensions/theme-abyss",
+      "test_named_entries": 0,
+      "tree_anchor": "extensions/theme-abyss",
+      "tree_oid": "9d55a4c32273b0b54b8d959df6befe2c50f14a6c"
+    },
+    {
+      "category": "extension-source",
+      "entries": 23,
+      "state": "unreviewed",
+      "surface": "extensions/theme-defaults",
+      "test_named_entries": 0,
+      "tree_anchor": "extensions/theme-defaults",
+      "tree_oid": "810f3cae9f51571a148009e109b796b174c7d1dd"
+    },
+    {
+      "category": "extension-source",
+      "entries": 5,
+      "state": "unreviewed",
+      "surface": "extensions/theme-kimbie-dark",
+      "test_named_entries": 0,
+      "tree_anchor": "extensions/theme-kimbie-dark",
+      "tree_oid": "7bc9683e2834b1168dec0d7121c7fa1dc88fa844"
+    },
+    {
+      "category": "extension-source",
+      "entries": 373,
+      "state": "unreviewed",
+      "surface": "extensions/theme-modern-icons",
+      "test_named_entries": 0,
+      "tree_anchor": "extensions/theme-modern-icons",
+      "tree_oid": "ea87447bf82979ec73b269fff3e3e796de7fdcb1"
+    },
+    {
+      "category": "extension-source",
+      "entries": 5,
+      "state": "unreviewed",
+      "surface": "extensions/theme-monokai",
+      "test_named_entries": 0,
+      "tree_anchor": "extensions/theme-monokai",
+      "tree_oid": "f00ca7144da16e4fcaa125733202d2eec5a49237"
+    },
+    {
+      "category": "extension-source",
+      "entries": 5,
+      "state": "unreviewed",
+      "surface": "extensions/theme-monokai-dimmed",
+      "test_named_entries": 0,
+      "tree_anchor": "extensions/theme-monokai-dimmed",
+      "tree_oid": "94830c8981034b7735a8c43fe5266ca825baf091"
+    },
+    {
+      "category": "extension-source",
+      "entries": 5,
+      "state": "unreviewed",
+      "surface": "extensions/theme-quietlight",
+      "test_named_entries": 0,
+      "tree_anchor": "extensions/theme-quietlight",
+      "tree_oid": "5b281ad3fd9d8594a8f9c8c525dcedeaddfbcdf1"
+    },
+    {
+      "category": "extension-source",
+      "entries": 5,
+      "state": "unreviewed",
+      "surface": "extensions/theme-red",
+      "test_named_entries": 0,
+      "tree_anchor": "extensions/theme-red",
+      "tree_oid": "0b5668f4ed52b11a465f7d2c776ca37b1b77d8b8"
+    },
+    {
+      "category": "extension-source",
+      "entries": 12,
+      "state": "unreviewed",
+      "surface": "extensions/theme-seti",
+      "test_named_entries": 0,
+      "tree_anchor": "extensions/theme-seti",
+      "tree_oid": "2e49afcf65961c6861e38777e7b492e83525268f"
+    },
+    {
+      "category": "extension-source",
+      "entries": 5,
+      "state": "unreviewed",
+      "surface": "extensions/theme-solarized-dark",
+      "test_named_entries": 0,
+      "tree_anchor": "extensions/theme-solarized-dark",
+      "tree_oid": "f05f957f200d78a13b94c3e13047705b11987782"
+    },
+    {
+      "category": "extension-source",
+      "entries": 5,
+      "state": "unreviewed",
+      "surface": "extensions/theme-solarized-light",
+      "test_named_entries": 0,
+      "tree_anchor": "extensions/theme-solarized-light",
+      "tree_oid": "d896e93f7ba6a8447ea705c2c5956eb32ba0a378"
+    },
+    {
+      "category": "extension-source",
+      "entries": 5,
+      "state": "unreviewed",
+      "surface": "extensions/theme-tomorrow-night-blue",
+      "test_named_entries": 0,
+      "tree_anchor": "extensions/theme-tomorrow-night-blue",
+      "tree_oid": "0874ba8a0c032e31d608e078cda8aa74c0ae5cbc"
+    },
+    {
+      "category": "extension-source",
+      "entries": 10,
+      "state": "unreviewed",
+      "surface": "extensions/tunnel-forwarding",
+      "test_named_entries": 0,
+      "tree_anchor": "extensions/tunnel-forwarding",
+      "tree_oid": "32b7ca28dad5550d0dbb450358deffa9f893dab8"
+    },
+    {
+      "category": "extension-source",
+      "entries": 2,
+      "state": "unreviewed",
+      "surface": "extensions/types",
+      "test_named_entries": 0,
+      "tree_anchor": "extensions/types",
+      "tree_oid": "26598c411d7cd2b4eb31fa6c78f00644571b6435"
+    },
+    {
+      "category": "extension-source",
+      "entries": 12,
+      "state": "unreviewed",
+      "surface": "extensions/typescript-basics",
+      "test_named_entries": 0,
+      "tree_anchor": "extensions/typescript-basics",
+      "tree_oid": "0b2f14b6834e1c3a50feacff4328b8698246dcc9"
+    },
+    {
+      "category": "extension-source",
+      "entries": 195,
+      "state": "unreviewed",
+      "surface": "extensions/typescript-language-features",
+      "test_named_entries": 24,
+      "tree_anchor": "extensions/typescript-language-features",
+      "tree_oid": "4290688e8f8dc059f583104b25a460a54f973e7f"
+    },
+    {
+      "category": "extension-source",
+      "entries": 7,
+      "state": "unreviewed",
+      "surface": "extensions/vb",
+      "test_named_entries": 0,
+      "tree_anchor": "extensions/vb",
+      "tree_oid": "09b943811942409552431d1855d65d54b47532cf"
+    },
+    {
+      "category": "extension-source",
+      "entries": 74,
+      "state": "unreviewed",
+      "surface": "extensions/vscode-api-tests",
+      "test_named_entries": 41,
+      "tree_anchor": "extensions/vscode-api-tests",
+      "tree_oid": "2395b997b34c51c86453770a2561b9edb4966399"
+    },
+    {
+      "category": "extension-source",
+      "entries": 12,
+      "state": "unreviewed",
+      "surface": "extensions/vscode-colorize-perf-tests",
+      "test_named_entries": 4,
+      "tree_anchor": "extensions/vscode-colorize-perf-tests",
+      "tree_oid": "835ed28e02012084f9103718707f572a14969c52"
+    },
+    {
+      "category": "extension-source",
+      "entries": 342,
+      "state": "unreviewed",
+      "surface": "extensions/vscode-colorize-tests",
+      "test_named_entries": 330,
+      "tree_anchor": "extensions/vscode-colorize-tests",
+      "tree_oid": "0ba88ddccc295a8791502d9523958edaee6bbff7"
+    },
+    {
+      "category": "extension-source",
+      "entries": 14,
+      "state": "unreviewed",
+      "surface": "extensions/vscode-test-resolver",
+      "test_named_entries": 0,
+      "tree_anchor": "extensions/vscode-test-resolver",
+      "tree_oid": "b44157e80a2c4bd6bf9b58e88c9421d08b36f903"
+    },
+    {
+      "category": "extension-source",
+      "entries": 8,
+      "state": "unreviewed",
+      "surface": "extensions/xml",
+      "test_named_entries": 0,
+      "tree_anchor": "extensions/xml",
+      "tree_oid": "572bb2e88434c8afc84d80888579ec980d661584"
+    },
+    {
+      "category": "extension-source",
+      "entries": 12,
+      "state": "unreviewed",
+      "surface": "extensions/yaml",
+      "test_named_entries": 0,
+      "tree_anchor": "extensions/yaml",
+      "tree_oid": "268eb3f74e3e38c27fc0f18cf8b942e08ea9d037"
+    },
+    {
+      "category": "other-tracked-root",
+      "entries": 13,
+      "state": "unreviewed",
+      "surface": ".agents",
+      "test_named_entries": 0,
+      "tree_anchor": ".agents",
+      "tree_oid": "0f755a6c2e2b972d8df2c86080c36dfe69b9103d"
+    },
+    {
+      "category": "other-tracked-root",
+      "entries": 3,
+      "state": "unreviewed",
+      "surface": ".config",
+      "test_named_entries": 0,
+      "tree_anchor": ".config",
+      "tree_oid": "71195ba7af6874c0de88204a44a96cbed35a92d9"
+    },
+    {
+      "category": "other-tracked-root",
+      "entries": 6,
+      "state": "unreviewed",
+      "surface": ".devcontainer",
+      "test_named_entries": 0,
+      "tree_anchor": ".devcontainer",
+      "tree_oid": "8f2b936e611a7c85485549d6f5547cabd5d40022"
+    },
+    {
+      "category": "other-tracked-root",
+      "entries": 110,
+      "state": "unreviewed",
+      "surface": ".eslint-plugin-local",
+      "test_named_entries": 21,
+      "tree_anchor": ".eslint-plugin-local",
+      "tree_oid": "fc1389404c80b020712890a384986513d944f17f"
+    },
+    {
+      "category": "other-tracked-root",
+      "entries": 223,
+      "state": "unreviewed",
+      "surface": ".github",
+      "test_named_entries": 0,
+      "tree_anchor": ".github",
+      "tree_oid": "ed1d6f031d96c74a50d9afca79700d8c180106b5"
+    },
+    {
+      "category": "other-tracked-root",
+      "entries": 49,
+      "state": "unreviewed",
+      "surface": ".vscode",
+      "test_named_entries": 1,
+      "tree_anchor": ".vscode",
+      "tree_oid": "059720f8c3a470509d5cc11d420f8d2499bda2e0"
+    },
+    {
+      "category": "other-tracked-root",
+      "entries": 598,
+      "state": "unreviewed",
+      "surface": "build",
+      "test_named_entries": 119,
+      "tree_anchor": "build",
+      "tree_oid": "86f6c3c7e24dedafd392356702f83180864bf047"
+    },
+    {
+      "category": "other-tracked-root",
+      "entries": 93,
+      "state": "unreviewed",
+      "surface": "cli",
+      "test_named_entries": 2,
+      "tree_anchor": "cli",
+      "tree_oid": "50bb2980ed7e9411144dfcb84606d36c287ca3d5"
+    },
+    {
+      "category": "other-tracked-root",
+      "entries": 37,
+      "state": "unreviewed",
+      "surface": "copilot_shim",
+      "test_named_entries": 10,
+      "tree_anchor": "copilot_shim",
+      "tree_oid": "2e4a513906300b3d81df4df6a0e1c39d152e5f4b"
+    },
+    {
+      "category": "other-tracked-root",
+      "entries": 5,
+      "state": "unreviewed",
+      "surface": "remote",
+      "test_named_entries": 0,
+      "tree_anchor": "remote",
+      "tree_oid": "67e45a384cba76d6475372e6494ffa174bded3f6"
+    },
+    {
+      "category": "other-tracked-root",
+      "entries": 118,
+      "state": "unreviewed",
+      "surface": "resources",
+      "test_named_entries": 0,
+      "tree_anchor": "resources",
+      "tree_oid": "90891510fb7a2a71217bfb548cdb1b0ff6e392f1"
+    },
+    {
+      "category": "other-tracked-root",
+      "entries": 73,
+      "state": "unreviewed",
+      "surface": "scripts",
+      "test_named_entries": 5,
+      "tree_anchor": "scripts",
+      "tree_oid": "cc78988f049f1f8042a1d6e7182b786928c20a0c"
+    },
+    {
+      "category": "other-tracked-root",
+      "entries": 30,
+      "state": "unreviewed",
+      "surface": "src",
+      "test_named_entries": 0,
+      "tree_anchor": "src",
+      "tree_oid": "2569443cb67e3d3eddbdfa55b1c58558f39c0366"
+    },
+    {
+      "category": "other-tracked-root",
+      "entries": 223,
+      "state": "unreviewed",
+      "surface": "test",
+      "test_named_entries": 223,
+      "tree_anchor": "test",
+      "tree_oid": "01b36fce9dd8a7c47de9604317ab7bb6d9aca618"
+    },
+    {
+      "category": "platform-module",
+      "entries": 6,
+      "state": "unreviewed",
+      "surface": "src/vs/platform/accessibility",
+      "test_named_entries": 2,
+      "tree_anchor": "src/vs/platform/accessibility",
+      "tree_oid": "591eebc9d9934d6f933f6c892f2de4aa662a81bf"
+    },
+    {
+      "category": "platform-module",
+      "entries": 34,
+      "state": "unreviewed",
+      "surface": "src/vs/platform/accessibilitySignal",
+      "test_named_entries": 0,
+      "tree_anchor": "src/vs/platform/accessibilitySignal",
+      "tree_oid": "1b257b052e00c845401ca2b29cafe9c3ba5828be"
+    },
+    {
+      "category": "platform-module",
+      "entries": 2,
+      "state": "unreviewed",
+      "surface": "src/vs/platform/action",
+      "test_named_entries": 0,
+      "tree_anchor": "src/vs/platform/action",
+      "tree_oid": "b4bbb6856232284790a1602e1f34aa57ced1fe0b"
+    },
+    {
+      "category": "platform-module",
+      "entries": 16,
+      "state": "unreviewed",
+      "surface": "src/vs/platform/actionWidget",
+      "test_named_entries": 6,
+      "tree_anchor": "src/vs/platform/actionWidget",
+      "tree_oid": "a2828669818d2f892ecddb7c9da8a2f055a7f99f"
+    },
+    {
+      "category": "platform-module",
+      "entries": 22,
+      "state": "unreviewed",
+      "surface": "src/vs/platform/actions",
+      "test_named_entries": 8,
+      "tree_anchor": "src/vs/platform/actions",
+      "tree_oid": "85f0e5120b422f2f13685934b61c90ca86ae53ad"
+    },
+    {
+      "category": "platform-module",
+      "entries": 2688,
+      "state": "unreviewed",
+      "surface": "src/vs/platform/agentHost",
+      "test_named_entries": 1488,
+      "tree_anchor": "src/vs/platform/agentHost",
+      "tree_oid": "7770ebb78eae08009afc55a7c5745e73a6bd4371"
+    },
+    {
+      "category": "platform-module",
+      "entries": 3,
+      "state": "unreviewed",
+      "surface": "src/vs/platform/agentPlugins",
+      "test_named_entries": 1,
+      "tree_anchor": "src/vs/platform/agentPlugins",
+      "tree_oid": "2c6d36878fa22bcb508c32bd3341ba99802cbc90"
+    },
+    {
+      "category": "platform-module",
+      "entries": 24,
+      "state": "unreviewed",
+      "surface": "src/vs/platform/artifactIntegrations",
+      "test_named_entries": 6,
+      "tree_anchor": "src/vs/platform/artifactIntegrations",
+      "tree_oid": "9e2bd1fba7830739ce59815335a957a5dfcc9a2d"
+    },
+    {
+      "category": "platform-module",
+      "entries": 2,
+      "state": "unreviewed",
+      "surface": "src/vs/platform/assignment",
+      "test_named_entries": 1,
+      "tree_anchor": "src/vs/platform/assignment",
+      "tree_oid": "6284adee00f379a81144370ec0be2b95f948849e"
+    },
+    {
+      "category": "platform-module",
+      "entries": 3,
+      "state": "unreviewed",
+      "surface": "src/vs/platform/auxiliaryWindow",
+      "test_named_entries": 0,
+      "tree_anchor": "src/vs/platform/auxiliaryWindow",
+      "tree_oid": "f09b4496385eda973a2b952ed94afa0842cf82d2"
+    },
+    {
+      "category": "platform-module",
+      "entries": 5,
+      "state": "unreviewed",
+      "surface": "src/vs/platform/backup",
+      "test_named_entries": 1,
+      "tree_anchor": "src/vs/platform/backup",
+      "tree_oid": "59b5409c1c7a83c3d6051cde85c01ddb59e39060"
+    },
+    {
+      "category": "platform-module",
+      "entries": 62,
+      "state": "unreviewed",
+      "surface": "src/vs/platform/browserView",
+      "test_named_entries": 25,
+      "tree_anchor": "src/vs/platform/browserView",
+      "tree_oid": "85ed86215c6f35a19b3a70ba7de211f4482401d2"
+    },
+    {
+      "category": "platform-module",
+      "entries": 8,
+      "state": "unreviewed",
+      "surface": "src/vs/platform/chat",
+      "test_named_entries": 2,
+      "tree_anchor": "src/vs/platform/chat",
+      "tree_oid": "f555d8cb6510e29d2b1f319a1bf25b5d9df0eff9"
+    },
+    {
+      "category": "platform-module",
+      "entries": 4,
+      "state": "unreviewed",
+      "surface": "src/vs/platform/checksum",
+      "test_named_entries": 2,
+      "tree_anchor": "src/vs/platform/checksum",
+      "tree_oid": "68b85c6318210b393925557370bd44013d29cb26"
+    },
+    {
+      "category": "platform-module",
+      "entries": 3,
+      "state": "unreviewed",
+      "surface": "src/vs/platform/clipboard",
+      "test_named_entries": 1,
+      "tree_anchor": "src/vs/platform/clipboard",
+      "tree_oid": "a4af2cebe54b758823a96a05d081d94ece034f41"
+    },
+    {
+      "category": "platform-module",
+      "entries": 3,
+      "state": "unreviewed",
+      "surface": "src/vs/platform/commands",
+      "test_named_entries": 2,
+      "tree_anchor": "src/vs/platform/commands",
+      "tree_oid": "ca404ea8bd0c9613496067492baeebcfedfac5e9"
+    },
+    {
+      "category": "platform-module",
+      "entries": 15,
+      "state": "unreviewed",
+      "surface": "src/vs/platform/configuration",
+      "test_named_entries": 9,
+      "tree_anchor": "src/vs/platform/configuration",
+      "tree_oid": "263c2c2ed590ce65d5c379e66a1f03680dd19462"
+    },
+    {
+      "category": "platform-module",
+      "entries": 8,
+      "state": "unreviewed",
+      "surface": "src/vs/platform/contextkey",
+      "test_named_entries": 4,
+      "tree_anchor": "src/vs/platform/contextkey",
+      "tree_oid": "77ad7105b44c30fe55b3b082ebcea7dd6e243917"
+    },
+    {
+      "category": "platform-module",
+      "entries": 6,
+      "state": "unreviewed",
+      "surface": "src/vs/platform/contextview",
+      "test_named_entries": 2,
+      "tree_anchor": "src/vs/platform/contextview",
+      "tree_oid": "45b212e10439e2d4e911cf344f01504fe322bcb8"
+    },
+    {
+      "category": "platform-module",
+      "entries": 1,
+      "state": "unreviewed",
+      "surface": "src/vs/platform/cssDev",
+      "test_named_entries": 0,
+      "tree_anchor": "src/vs/platform/cssDev",
+      "tree_oid": "88ace81188d907bce8ded1cf71e1c080428b2467"
+    },
+    {
+      "category": "platform-module",
+      "entries": 9,
+      "state": "unreviewed",
+      "surface": "src/vs/platform/customizationMarketplace",
+      "test_named_entries": 4,
+      "tree_anchor": "src/vs/platform/customizationMarketplace",
+      "tree_oid": "499ff77019f72f2f13e7d3f3077f16c4da5ae8c1"
+    },
+    {
+      "category": "platform-module",
+      "entries": 2,
+      "state": "unreviewed",
+      "surface": "src/vs/platform/dataChannel",
+      "test_named_entries": 0,
+      "tree_anchor": "src/vs/platform/dataChannel",
+      "tree_oid": "ad6ae9dd5c3841019b248de528d2815ee1a320d0"
+    },
+    {
+      "category": "platform-module",
+      "entries": 5,
+      "state": "unreviewed",
+      "surface": "src/vs/platform/debug",
+      "test_named_entries": 1,
+      "tree_anchor": "src/vs/platform/debug",
+      "tree_oid": "80b59abf7213dedb24756d5ae5b198d80c52c639"
+    },
+    {
+      "category": "platform-module",
+      "entries": 1,
+      "state": "unreviewed",
+      "surface": "src/vs/platform/defaultAccount",
+      "test_named_entries": 0,
+      "tree_anchor": "src/vs/platform/defaultAccount",
+      "tree_oid": "774688e1a8834401698586c47da8b5950056746e"
+    },
+    {
+      "category": "platform-module",
+      "entries": 4,
+      "state": "unreviewed",
+      "surface": "src/vs/platform/diagnostics",
+      "test_named_entries": 0,
+      "tree_anchor": "src/vs/platform/diagnostics",
+      "tree_oid": "b57e6349113e51ec2bfc499be76bf9ef700c0f5e"
+    },
+    {
+      "category": "platform-module",
+      "entries": 8,
+      "state": "unreviewed",
+      "surface": "src/vs/platform/dialogs",
+      "test_named_entries": 4,
+      "tree_anchor": "src/vs/platform/dialogs",
+      "tree_oid": "db573e6aec2c91e239a67f21dc770db693a8729a"
+    },
+    {
+      "category": "platform-module",
+      "entries": 1,
+      "state": "unreviewed",
+      "surface": "src/vs/platform/dnd",
+      "test_named_entries": 0,
+      "tree_anchor": "src/vs/platform/dnd",
+      "tree_oid": "ade37f29cf4f852266de996a50f8aef6cb0323fb"
+    },
+    {
+      "category": "platform-module",
+      "entries": 1,
+      "state": "unreviewed",
+      "surface": "src/vs/platform/domWidget",
+      "test_named_entries": 0,
+      "tree_anchor": "src/vs/platform/domWidget",
+      "tree_oid": "745db16fb6f533c5e5f216ef6931e8c10791caa2"
+    },
+    {
+      "category": "platform-module",
+      "entries": 3,
+      "state": "unreviewed",
+      "surface": "src/vs/platform/download",
+      "test_named_entries": 0,
+      "tree_anchor": "src/vs/platform/download",
+      "tree_oid": "55bb99a9e207a4a215f24923eaf3d25a86ef7a21"
+    },
+    {
+      "category": "platform-module",
+      "entries": 2,
+      "state": "unreviewed",
+      "surface": "src/vs/platform/editor",
+      "test_named_entries": 0,
+      "tree_anchor": "src/vs/platform/editor",
+      "tree_oid": "1cdfa62a6e870bba00111a9fc9e5238ea147e705"
+    },
+    {
+      "category": "platform-module",
+      "entries": 2,
+      "state": "unreviewed",
+      "surface": "src/vs/platform/encryption",
+      "test_named_entries": 0,
+      "tree_anchor": "src/vs/platform/encryption",
+      "tree_oid": "d76ece58f7e50c60c0e5abc9cc90439afaa63e8f"
+    },
+    {
+      "category": "platform-module",
+      "entries": 1,
+      "state": "unreviewed",
+      "surface": "src/vs/platform/endpoint",
+      "test_named_entries": 0,
+      "tree_anchor": "src/vs/platform/endpoint",
+      "tree_oid": "1999de2f914f7e7a9190152f82ad900aabb014e0"
+    },
+    {
+      "category": "platform-module",
+      "entries": 20,
+      "state": "unreviewed",
+      "surface": "src/vs/platform/environment",
+      "test_named_entries": 8,
+      "tree_anchor": "src/vs/platform/environment",
+      "tree_oid": "d73f9725398adddc0669dfdfa21e5a6429036709"
+    },
+    {
+      "category": "platform-module",
+      "entries": 39,
+      "state": "unreviewed",
+      "surface": "src/vs/platform/extensionManagement",
+      "test_named_entries": 9,
+      "tree_anchor": "src/vs/platform/extensionManagement",
+      "tree_oid": "a3482316b118eb12eabc48ecc37d6f83a94c32a2"
+    },
+    {
+      "category": "platform-module",
+      "entries": 2,
+      "state": "unreviewed",
+      "surface": "src/vs/platform/extensionRecommendations",
+      "test_named_entries": 0,
+      "tree_anchor": "src/vs/platform/extensionRecommendations",
+      "tree_oid": "f69bbba49bce01f9b44b0c2e78e586e6d3cbfe58"
+    },
+    {
+      "category": "platform-module",
+      "entries": 4,
+      "state": "unreviewed",
+      "surface": "src/vs/platform/extensionResourceLoader",
+      "test_named_entries": 1,
+      "tree_anchor": "src/vs/platform/extensionResourceLoader",
+      "tree_oid": "7a3ea96f52031607906c6dc40b790ddbed8c395a"
+    },
+    {
+      "category": "platform-module",
+      "entries": 10,
+      "state": "unreviewed",
+      "surface": "src/vs/platform/extensions",
+      "test_named_entries": 3,
+      "tree_anchor": "src/vs/platform/extensions",
+      "tree_oid": "fef6476f5dabc070574f12a2a1415b25dd88e1d3"
+    },
+    {
+      "category": "platform-module",
+      "entries": 2,
+      "state": "unreviewed",
+      "surface": "src/vs/platform/externalServices",
+      "test_named_entries": 0,
+      "tree_anchor": "src/vs/platform/externalServices",
+      "tree_oid": "838ceeede04295b765b2078446ffa86090fe3ead"
+    },
+    {
+      "category": "platform-module",
+      "entries": 5,
+      "state": "unreviewed",
+      "surface": "src/vs/platform/externalTerminal",
+      "test_named_entries": 1,
+      "tree_anchor": "src/vs/platform/externalTerminal",
+      "tree_oid": "37c891bba52d58f721e59a9cd6902700edc0a713"
+    },
+    {
+      "category": "platform-module",
+      "entries": 62,
+      "state": "unreviewed",
+      "surface": "src/vs/platform/files",
+      "test_named_entries": 38,
+      "tree_anchor": "src/vs/platform/files",
+      "tree_oid": "105d5ad565be786de320a1d5d02c66f47a7e86cb"
+    },
+    {
+      "category": "platform-module",
+      "entries": 6,
+      "state": "unreviewed",
+      "surface": "src/vs/platform/git",
+      "test_named_entries": 2,
+      "tree_anchor": "src/vs/platform/git",
+      "tree_oid": "4cd45b04ec07b4d3f6ab6e631ac7bcc34759ae6f"
+    },
+    {
+      "category": "platform-module",
+      "entries": 139,
+      "state": "unreviewed",
+      "surface": "src/vs/platform/github",
+      "test_named_entries": 47,
+      "tree_anchor": "src/vs/platform/github",
+      "tree_oid": "91be93a0027acd94ba16b6407b7813cdd9c4431f"
+    },
+    {
+      "category": "platform-module",
+      "entries": 2,
+      "state": "unreviewed",
+      "surface": "src/vs/platform/globalKeybindings",
+      "test_named_entries": 1,
+      "tree_anchor": "src/vs/platform/globalKeybindings",
+      "tree_oid": "5b7548011fb46eeee26f1a5b54bdcc7560a29069"
+    },
+    {
+      "category": "platform-module",
+      "entries": 5,
+      "state": "unreviewed",
+      "surface": "src/vs/platform/gpu",
+      "test_named_entries": 3,
+      "tree_anchor": "src/vs/platform/gpu",
+      "tree_oid": "ada1992bbfdb299f3ec61f64b9450acf077b3b78"
+    },
+    {
+      "category": "platform-module",
+      "entries": 2,
+      "state": "unreviewed",
+      "surface": "src/vs/platform/history",
+      "test_named_entries": 0,
+      "tree_anchor": "src/vs/platform/history",
+      "tree_oid": "c3ca0fddc408c6becb349eb498d9858600db01bd"
+    },
+    {
+      "category": "platform-module",
+      "entries": 7,
+      "state": "unreviewed",
+      "surface": "src/vs/platform/hover",
+      "test_named_entries": 2,
+      "tree_anchor": "src/vs/platform/hover",
+      "tree_oid": "fbed9e2de751c77c02f1797f96b2f4cfd41e6f74"
+    },
+    {
+      "category": "platform-module",
+      "entries": 2,
+      "state": "unreviewed",
+      "surface": "src/vs/platform/imageResize",
+      "test_named_entries": 0,
+      "tree_anchor": "src/vs/platform/imageResize",
+      "tree_oid": "311c06b84002b1e1b4a88d8ebeac1e86cfb5ee0f"
+    },
+    {
+      "category": "platform-module",
+      "entries": 10,
+      "state": "unreviewed",
+      "surface": "src/vs/platform/instantiation",
+      "test_named_entries": 3,
+      "tree_anchor": "src/vs/platform/instantiation",
+      "tree_oid": "6cc811773ea3ede11e9421a0714aefd03a8421c5"
+    },
+    {
+      "category": "platform-module",
+      "entries": 4,
+      "state": "unreviewed",
+      "surface": "src/vs/platform/ipc",
+      "test_named_entries": 0,
+      "tree_anchor": "src/vs/platform/ipc",
+      "tree_oid": "7693848ea1b2acd466353c2d46762ba24727e8b5"
+    },
+    {
+      "category": "platform-module",
+      "entries": 1,
+      "state": "unreviewed",
+      "surface": "src/vs/platform/jsonschemas",
+      "test_named_entries": 0,
+      "tree_anchor": "src/vs/platform/jsonschemas",
+      "tree_oid": "a0d53dce602a2f492f61a0e4dc586d9fb9d4a788"
+    },
+    {
+      "category": "platform-module",
+      "entries": 12,
+      "state": "unreviewed",
+      "surface": "src/vs/platform/keybinding",
+      "test_named_entries": 5,
+      "tree_anchor": "src/vs/platform/keybinding",
+      "tree_oid": "bc10cca4a0375681d239912e0cab0a3679ba3901"
+    },
+    {
+      "category": "platform-module",
+      "entries": 5,
+      "state": "unreviewed",
+      "surface": "src/vs/platform/keyboardLayout",
+      "test_named_entries": 0,
+      "tree_anchor": "src/vs/platform/keyboardLayout",
+      "tree_oid": "d6ca583942c26b3e3c8473f9b790bf7d446c7b61"
+    },
+    {
+      "category": "platform-module",
+      "entries": 1,
+      "state": "unreviewed",
+      "surface": "src/vs/platform/label",
+      "test_named_entries": 0,
+      "tree_anchor": "src/vs/platform/label",
+      "tree_oid": "f78ba85ff33ef4c16724e11c1a9df1deb58c5e1a"
+    },
+    {
+      "category": "platform-module",
+      "entries": 4,
+      "state": "unreviewed",
+      "surface": "src/vs/platform/languagePacks",
+      "test_named_entries": 0,
+      "tree_anchor": "src/vs/platform/languagePacks",
+      "tree_oid": "11405030efef185b95f87737f35e8a9e255d99e0"
+    },
+    {
+      "category": "platform-module",
+      "entries": 1,
+      "state": "unreviewed",
+      "surface": "src/vs/platform/launch",
+      "test_named_entries": 0,
+      "tree_anchor": "src/vs/platform/launch",
+      "tree_oid": "0fa3f1eaeb1735c3fe9928079312fc12347a2a42"
+    },
+    {
+      "category": "platform-module",
+      "entries": 2,
+      "state": "unreviewed",
+      "surface": "src/vs/platform/layout",
+      "test_named_entries": 0,
+      "tree_anchor": "src/vs/platform/layout",
+      "tree_oid": "7b2cefaec9f5b2dc03a822954811fdcdbbfc8b5d"
+    },
+    {
+      "category": "platform-module",
+      "entries": 4,
+      "state": "unreviewed",
+      "surface": "src/vs/platform/lifecycle",
+      "test_named_entries": 0,
+      "tree_anchor": "src/vs/platform/lifecycle",
+      "tree_oid": "07e51e8b722d6909407f044ca0c52da9db7aecfe"
+    },
+    {
+      "category": "platform-module",
+      "entries": 1,
+      "state": "unreviewed",
+      "surface": "src/vs/platform/list",
+      "test_named_entries": 0,
+      "tree_anchor": "src/vs/platform/list",
+      "tree_oid": "e16d9303399b14bf9773ad4b066d282784f0c549"
+    },
+    {
+      "category": "platform-module",
+      "entries": 8,
+      "state": "unreviewed",
+      "surface": "src/vs/platform/localTranscription",
+      "test_named_entries": 3,
+      "tree_anchor": "src/vs/platform/localTranscription",
+      "tree_oid": "99dd574941e13019492db6994d3fcc12088996b9"
+    },
+    {
+      "category": "platform-module",
+      "entries": 12,
+      "state": "unreviewed",
+      "surface": "src/vs/platform/log",
+      "test_named_entries": 2,
+      "tree_anchor": "src/vs/platform/log",
+      "tree_oid": "3fc067b0da159615f6424be652679e357db00ac3"
+    },
+    {
+      "category": "platform-module",
+      "entries": 1,
+      "state": "unreviewed",
+      "surface": "src/vs/platform/markdown",
+      "test_named_entries": 0,
+      "tree_anchor": "src/vs/platform/markdown",
+      "tree_oid": "9684fe205ef87c3453fd5719491cac7833d178a7"
+    },
+    {
+      "category": "platform-module",
+      "entries": 3,
+      "state": "unreviewed",
+      "surface": "src/vs/platform/markers",
+      "test_named_entries": 1,
+      "tree_anchor": "src/vs/platform/markers",
+      "tree_oid": "35b64d2ab6683f84e1e81b338d6f5578a57d669f"
+    },
+    {
+      "category": "platform-module",
+      "entries": 31,
+      "state": "unreviewed",
+      "surface": "src/vs/platform/mcp",
+      "test_named_entries": 9,
+      "tree_anchor": "src/vs/platform/mcp",
+      "tree_oid": "a08d09a09ea9061616e2d1664d84f5731fce81a2"
+    },
+    {
+      "category": "platform-module",
+      "entries": 4,
+      "state": "unreviewed",
+      "surface": "src/vs/platform/menubar",
+      "test_named_entries": 0,
+      "tree_anchor": "src/vs/platform/menubar",
+      "tree_oid": "aaa5996eabcdc891fc35aca7ea74f87900429d37"
+    },
+    {
+      "category": "platform-module",
+      "entries": 10,
+      "state": "unreviewed",
+      "surface": "src/vs/platform/meteredConnection",
+      "test_named_entries": 3,
+      "tree_anchor": "src/vs/platform/meteredConnection",
+      "tree_oid": "cbae3754b279ffa1a68b46f9bf1ccfa2ff8f0ed9"
+    },
+    {
+      "category": "platform-module",
+      "entries": 10,
+      "state": "unreviewed",
+      "surface": "src/vs/platform/native",
+      "test_named_entries": 1,
+      "tree_anchor": "src/vs/platform/native",
+      "tree_oid": "3ee9d0f8c79ec4cc56509d1fa6fccbe618e1b6d1"
+    },
+    {
+      "category": "platform-module",
+      "entries": 5,
+      "state": "unreviewed",
+      "surface": "src/vs/platform/networkFilter",
+      "test_named_entries": 2,
+      "tree_anchor": "src/vs/platform/networkFilter",
+      "tree_oid": "609e7b32e4cbe63819f4ccaff2430a04c186e772"
+    },
+    {
+      "category": "platform-module",
+      "entries": 6,
+      "state": "unreviewed",
+      "surface": "src/vs/platform/notification",
+      "test_named_entries": 2,
+      "tree_anchor": "src/vs/platform/notification",
+      "tree_oid": "1d85ffd3232a546222762e3ad648cafe1e4b1173"
+    },
+    {
+      "category": "platform-module",
+      "entries": 4,
+      "state": "unreviewed",
+      "surface": "src/vs/platform/observable",
+      "test_named_entries": 0,
+      "tree_anchor": "src/vs/platform/observable",
+      "tree_oid": "2449627dffda417368dd0c7e13e9b8727345bf96"
+    },
+    {
+      "category": "platform-module",
+      "entries": 3,
+      "state": "unreviewed",
+      "surface": "src/vs/platform/onboarding",
+      "test_named_entries": 1,
+      "tree_anchor": "src/vs/platform/onboarding",
+      "tree_oid": "ee12c934e1c5f0748895c2ace838f7882a3fd77e"
+    },
+    {
+      "category": "platform-module",
+      "entries": 5,
+      "state": "unreviewed",
+      "surface": "src/vs/platform/opener",
+      "test_named_entries": 2,
+      "tree_anchor": "src/vs/platform/opener",
+      "tree_oid": "01db2bb726f10931655fe1a2da38efc356c91184"
+    },
+    {
+      "category": "platform-module",
+      "entries": 11,
+      "state": "unreviewed",
+      "surface": "src/vs/platform/otel",
+      "test_named_entries": 3,
+      "tree_anchor": "src/vs/platform/otel",
+      "tree_oid": "91d07761854e7198a3d7f2ad3235504f8221bb68"
+    },
+    {
+      "category": "platform-module",
+      "entries": 1,
+      "state": "unreviewed",
+      "surface": "src/vs/platform/path",
+      "test_named_entries": 0,
+      "tree_anchor": "src/vs/platform/path",
+      "tree_oid": "da9f11e7be4e0fde28fa48bfa771abec792316ea"
+    },
+    {
+      "category": "platform-module",
+      "entries": 16,
+      "state": "unreviewed",
+      "surface": "src/vs/platform/policy",
+      "test_named_entries": 5,
+      "tree_anchor": "src/vs/platform/policy",
+      "tree_oid": "4fe433ea79dd6a95569abce78ea11651d1416a5e"
+    },
+    {
+      "category": "platform-module",
+      "entries": 2,
+      "state": "unreviewed",
+      "surface": "src/vs/platform/process",
+      "test_named_entries": 0,
+      "tree_anchor": "src/vs/platform/process",
+      "tree_oid": "954e94031f2480f15929842f30affb53bb0c0544"
+    },
+    {
+      "category": "platform-module",
+      "entries": 2,
+      "state": "unreviewed",
+      "surface": "src/vs/platform/product",
+      "test_named_entries": 0,
+      "tree_anchor": "src/vs/platform/product",
+      "tree_oid": "1358528cb1adffd16dfc7b00195ce696a019cbe3"
+    },
+    {
+      "category": "platform-module",
+      "entries": 9,
+      "state": "unreviewed",
+      "surface": "src/vs/platform/profiling",
+      "test_named_entries": 0,
+      "tree_anchor": "src/vs/platform/profiling",
+      "tree_oid": "29fc310b78f0f3bfcaf483d8ee758ed3c3584b23"
+    },
+    {
+      "category": "platform-module",
+      "entries": 1,
+      "state": "unreviewed",
+      "surface": "src/vs/platform/progress",
+      "test_named_entries": 0,
+      "tree_anchor": "src/vs/platform/progress",
+      "tree_oid": "7d989a2c377ffb043f309053ab99e31879a8a3d1"
+    },
+    {
+      "category": "platform-module",
+      "entries": 5,
+      "state": "unreviewed",
+      "surface": "src/vs/platform/protocol",
+      "test_named_entries": 1,
+      "tree_anchor": "src/vs/platform/protocol",
+      "tree_oid": "b6d7e3c5db12d374577b06dd9a3829670dec2a4c"
+    },
+    {
+      "category": "platform-module",
+      "entries": 28,
+      "state": "unreviewed",
+      "surface": "src/vs/platform/quickinput",
+      "test_named_entries": 5,
+      "tree_anchor": "src/vs/platform/quickinput",
+      "tree_oid": "1b1a0329fea58a2da0844f20aefe57532079242d"
+    },
+    {
+      "category": "platform-module",
+      "entries": 2,
+      "state": "unreviewed",
+      "surface": "src/vs/platform/registry",
+      "test_named_entries": 1,
+      "tree_anchor": "src/vs/platform/registry",
+      "tree_oid": "ced179c79324945dd71e78660da7a4e2b445ad38"
+    },
+    {
+      "category": "platform-module",
+      "entries": 21,
+      "state": "unreviewed",
+      "surface": "src/vs/platform/remote",
+      "test_named_entries": 4,
+      "tree_anchor": "src/vs/platform/remote",
+      "tree_oid": "0d665983bcbdeead78e84cb2752190bc9a97eb0e"
+    },
+    {
+      "category": "platform-module",
+      "entries": 15,
+      "state": "unreviewed",
+      "surface": "src/vs/platform/remoteTunnel",
+      "test_named_entries": 7,
+      "tree_anchor": "src/vs/platform/remoteTunnel",
+      "tree_oid": "551b2db46299eb0fd195335d94769a24c249a533"
+    },
+    {
+      "category": "platform-module",
+      "entries": 13,
+      "state": "unreviewed",
+      "surface": "src/vs/platform/request",
+      "test_named_entries": 5,
+      "tree_anchor": "src/vs/platform/request",
+      "tree_oid": "83c34e054b9784faa8498e480af8b9520b06b8e1"
+    },
+    {
+      "category": "platform-module",
+      "entries": 18,
+      "state": "unreviewed",
+      "surface": "src/vs/platform/sandbox",
+      "test_named_entries": 3,
+      "tree_anchor": "src/vs/platform/sandbox",
+      "tree_oid": "d2f5d126d11bddc661299bc5f327e7e5e126c65b"
+    },
+    {
+      "category": "platform-module",
+      "entries": 3,
+      "state": "unreviewed",
+      "surface": "src/vs/platform/secrets",
+      "test_named_entries": 2,
+      "tree_anchor": "src/vs/platform/secrets",
+      "tree_oid": "305765b09d989fa350d6a95508e8816554856d2c"
+    },
+    {
+      "category": "platform-module",
+      "entries": 3,
+      "state": "unreviewed",
+      "surface": "src/vs/platform/sharedProcess",
+      "test_named_entries": 0,
+      "tree_anchor": "src/vs/platform/sharedProcess",
+      "tree_oid": "77b2b2ac6432a01add684e89f30a9ca64b526781"
+    },
+    {
+      "category": "platform-module",
+      "entries": 1,
+      "state": "unreviewed",
+      "surface": "src/vs/platform/shell",
+      "test_named_entries": 0,
+      "tree_anchor": "src/vs/platform/shell",
+      "tree_oid": "dc39715aafb56b14561cba3c0178b5380155841b"
+    },
+    {
+      "category": "platform-module",
+      "entries": 4,
+      "state": "unreviewed",
+      "surface": "src/vs/platform/sign",
+      "test_named_entries": 0,
+      "tree_anchor": "src/vs/platform/sign",
+      "tree_oid": "73069b780ad0006d7ea25d3165b6f655f71b9155"
+    },
+    {
+      "category": "platform-module",
+      "entries": 3,
+      "state": "unreviewed",
+      "surface": "src/vs/platform/state",
+      "test_named_entries": 1,
+      "tree_anchor": "src/vs/platform/state",
+      "tree_oid": "9f510bc75dfbccedb98a467910f20cc6f89bb8cd"
+    },
+    {
+      "category": "platform-module",
+      "entries": 8,
+      "state": "unreviewed",
+      "surface": "src/vs/platform/storage",
+      "test_named_entries": 2,
+      "tree_anchor": "src/vs/platform/storage",
+      "tree_oid": "3e1768d159caf238eba1f6c701454a45c521d761"
+    },
+    {
+      "category": "platform-module",
+      "entries": 34,
+      "state": "unreviewed",
+      "surface": "src/vs/platform/telemetry",
+      "test_named_entries": 8,
+      "tree_anchor": "src/vs/platform/telemetry",
+      "tree_oid": "a8b0f56a71eea3b50be7faa6cae815c0bf9d0cdf"
+    },
+    {
+      "category": "platform-module",
+      "entries": 68,
+      "state": "unreviewed",
+      "surface": "src/vs/platform/terminal",
+      "test_named_entries": 18,
+      "tree_anchor": "src/vs/platform/terminal",
+      "tree_oid": "05dc5083a9e1ea866a07fe4e440da4e32e0f49e6"
+    },
+    {
+      "category": "platform-module",
+      "entries": 1,
+      "state": "unreviewed",
+      "surface": "src/vs/platform/test",
+      "test_named_entries": 1,
+      "tree_anchor": "src/vs/platform/test",
+      "tree_oid": "20b5cdb5a3e71ac4cf9c3c8bb4341bd30f0c9d84"
+    },
+    {
+      "category": "platform-module",
+      "entries": 34,
+      "state": "unreviewed",
+      "surface": "src/vs/platform/theme",
+      "test_named_entries": 8,
+      "tree_anchor": "src/vs/platform/theme",
+      "tree_oid": "921eec3893ac1d51b3a61febb292109c80e2cbc5"
+    },
+    {
+      "category": "platform-module",
+      "entries": 12,
+      "state": "unreviewed",
+      "surface": "src/vs/platform/tunnel",
+      "test_named_entries": 5,
+      "tree_anchor": "src/vs/platform/tunnel",
+      "tree_oid": "41dd452f30cbe1bb8c7e155eb8293a75673e2b0b"
+    },
+    {
+      "category": "platform-module",
+      "entries": 3,
+      "state": "unreviewed",
+      "surface": "src/vs/platform/undoRedo",
+      "test_named_entries": 1,
+      "tree_anchor": "src/vs/platform/undoRedo",
+      "tree_oid": "081cb0c284e8c83133a680bdbd745e117de298e6"
+    },
+    {
+      "category": "platform-module",
+      "entries": 16,
+      "state": "unreviewed",
+      "surface": "src/vs/platform/update",
+      "test_named_entries": 4,
+      "tree_anchor": "src/vs/platform/update",
+      "tree_oid": "b2942b7944c405759a814a03d0ede8416ffa5101"
+    },
+    {
+      "category": "platform-module",
+      "entries": 3,
+      "state": "unreviewed",
+      "surface": "src/vs/platform/uriIdentity",
+      "test_named_entries": 1,
+      "tree_anchor": "src/vs/platform/uriIdentity",
+      "tree_oid": "e099a60cc7deb801df7e0b573d56843073ab54cc"
+    },
+    {
+      "category": "platform-module",
+      "entries": 13,
+      "state": "unreviewed",
+      "surface": "src/vs/platform/url",
+      "test_named_entries": 5,
+      "tree_anchor": "src/vs/platform/url",
+      "tree_oid": "572e840dd1ff359c378af6976a4eb7f237f1e148"
+    },
+    {
+      "category": "platform-module",
+      "entries": 2,
+      "state": "unreviewed",
+      "surface": "src/vs/platform/userData",
+      "test_named_entries": 1,
+      "tree_anchor": "src/vs/platform/userData",
+      "tree_oid": "2e23d77eaab4216739d8ba5ac37abaa05c15e0d9"
+    },
+    {
+      "category": "platform-module",
+      "entries": 13,
+      "state": "unreviewed",
+      "surface": "src/vs/platform/userDataProfile",
+      "test_named_entries": 3,
+      "tree_anchor": "src/vs/platform/userDataProfile",
+      "tree_oid": "fe3e732637c65b584cae24e7992c789eef47e800"
+    },
+    {
+      "category": "platform-module",
+      "entries": 52,
+      "state": "unreviewed",
+      "surface": "src/vs/platform/userDataSync",
+      "test_named_entries": 19,
+      "tree_anchor": "src/vs/platform/userDataSync",
+      "tree_oid": "7b9aed366279d0e58ddd4d5aebe9cf3b43f97bda"
+    },
+    {
+      "category": "platform-module",
+      "entries": 2,
+      "state": "unreviewed",
+      "surface": "src/vs/platform/userInteraction",
+      "test_named_entries": 0,
+      "tree_anchor": "src/vs/platform/userInteraction",
+      "tree_oid": "8c5f7634d397ad689eccb3bd0f15735b0a114264"
+    },
+    {
+      "category": "platform-module",
+      "entries": 3,
+      "state": "unreviewed",
+      "surface": "src/vs/platform/utilityProcess",
+      "test_named_entries": 0,
+      "tree_anchor": "src/vs/platform/utilityProcess",
+      "tree_oid": "cd13664feb801386fa8499810d7d979a3417270c"
+    },
+    {
+      "category": "platform-module",
+      "entries": 11,
+      "state": "unreviewed",
+      "surface": "src/vs/platform/webContentExtractor",
+      "test_named_entries": 4,
+      "tree_anchor": "src/vs/platform/webContentExtractor",
+      "tree_oid": "161e9d4a9819551045ac72ae0bba35826addae43"
+    },
+    {
+      "category": "platform-module",
+      "entries": 3,
+      "state": "unreviewed",
+      "surface": "src/vs/platform/webWorker",
+      "test_named_entries": 0,
+      "tree_anchor": "src/vs/platform/webWorker",
+      "tree_oid": "55cfb1f4b80f137e7783ed2dd824fd9701582202"
+    },
+    {
+      "category": "platform-module",
+      "entries": 7,
+      "state": "unreviewed",
+      "surface": "src/vs/platform/webview",
+      "test_named_entries": 1,
+      "tree_anchor": "src/vs/platform/webview",
+      "tree_oid": "32d488f2dba5150844046685bc643dd61ba912ed"
+    },
+    {
+      "category": "platform-module",
+      "entries": 4,
+      "state": "unreviewed",
+      "surface": "src/vs/platform/window",
+      "test_named_entries": 1,
+      "tree_anchor": "src/vs/platform/window",
+      "tree_oid": "ad55b1cd013ccca25ff82b8e4e86d8cac903c9f9"
+    },
+    {
+      "category": "platform-module",
+      "entries": 13,
+      "state": "unreviewed",
+      "surface": "src/vs/platform/windows",
+      "test_named_entries": 5,
+      "tree_anchor": "src/vs/platform/windows",
+      "tree_oid": "4d82ac353cd23587ec2195806d845427e63e2dca"
+    },
+    {
+      "category": "platform-module",
+      "entries": 8,
+      "state": "unreviewed",
+      "surface": "src/vs/platform/workspace",
+      "test_named_entries": 2,
+      "tree_anchor": "src/vs/platform/workspace",
+      "tree_oid": "20e39740b319ba30e317f959b73e4a64f55e0edd"
+    },
+    {
+      "category": "platform-module",
+      "entries": 11,
+      "state": "unreviewed",
+      "surface": "src/vs/platform/workspaces",
+      "test_named_entries": 5,
+      "tree_anchor": "src/vs/platform/workspaces",
+      "tree_oid": "fbabf458f27397d1044d46d740d248ad0e8084ef"
+    },
+    {
+      "category": "root-files",
+      "entries": 30,
+      "state": "unreviewed",
+      "surface": "[repository root files]",
+      "test_named_entries": 0,
+      "tree_anchor": ".",
+      "tree_oid": "e0f755e2aee336196145225f756bd031fcbe97b7"
+    },
+    {
+      "category": "server-infrastructure",
+      "entries": 23,
+      "state": "unreviewed",
+      "surface": "src/vs/server/node",
+      "test_named_entries": 0,
+      "tree_anchor": "src/vs/server/node",
+      "tree_oid": "c7d17886d70caa9a7821c9dc274208cdebedfb53"
+    },
+    {
+      "category": "server-infrastructure",
+      "entries": 10,
+      "state": "unreviewed",
+      "surface": "src/vs/server/test",
+      "test_named_entries": 10,
+      "tree_anchor": "src/vs/server/test",
+      "tree_oid": "97203c8dc0909fda337c8fd4e2d7335b01e9ae4a"
+    },
+    {
+      "category": "sessions-contribution",
+      "entries": 8,
+      "state": "unreviewed",
+      "surface": "src/vs/sessions/contrib/accountMenu",
+      "test_named_entries": 3,
+      "tree_anchor": "src/vs/sessions/contrib/accountMenu",
+      "tree_oid": "34ebf9b601cc9a5bc8dc2697731667761950129e"
+    },
+    {
+      "category": "sessions-contribution",
+      "entries": 2,
+      "state": "unreviewed",
+      "surface": "src/vs/sessions/contrib/agentFeedback",
+      "test_named_entries": 0,
+      "tree_anchor": "src/vs/sessions/contrib/agentFeedback",
+      "tree_oid": "83f63c338fe9bbc71a7142605263371ea4e9dfae"
+    },
+    {
+      "category": "sessions-contribution",
+      "entries": 4,
+      "state": "unreviewed",
+      "surface": "src/vs/sessions/contrib/agentsLauncher",
+      "test_named_entries": 1,
+      "tree_anchor": "src/vs/sessions/contrib/agentsLauncher",
+      "tree_oid": "bcb330bd7cf938a27bcc536788cafc5d77ae7cda"
+    },
+    {
+      "category": "sessions-contribution",
+      "entries": 4,
+      "state": "unreviewed",
+      "surface": "src/vs/sessions/contrib/aiCustomizationTreeView",
+      "test_named_entries": 0,
+      "tree_anchor": "src/vs/sessions/contrib/aiCustomizationTreeView",
+      "tree_oid": "de19221828b01bf1b95b9ec7ce3782b5e2baa4b1"
+    },
+    {
+      "category": "sessions-contribution",
+      "entries": 1,
+      "state": "unreviewed",
+      "surface": "src/vs/sessions/contrib/applyCommitsToParentRepo",
+      "test_named_entries": 0,
+      "tree_anchor": "src/vs/sessions/contrib/applyCommitsToParentRepo",
+      "tree_oid": "efdba97d53aee69644cc888e72524522c1118e25"
+    },
+    {
+      "category": "sessions-contribution",
+      "entries": 8,
+      "state": "unreviewed",
+      "surface": "src/vs/sessions/contrib/aquarium",
+      "test_named_entries": 2,
+      "tree_anchor": "src/vs/sessions/contrib/aquarium",
+      "tree_oid": "1f27c524d18b24ce7ed9643caed3a150b81d7c6b"
+    },
+    {
+      "category": "sessions-contribution",
+      "entries": 43,
+      "state": "unreviewed",
+      "surface": "src/vs/sessions/contrib/automations",
+      "test_named_entries": 18,
+      "tree_anchor": "src/vs/sessions/contrib/automations",
+      "tree_oid": "99e7b1e162b64e6e9fdc190530d82b4595fdcaed"
+    },
+    {
+      "category": "sessions-contribution",
+      "entries": 5,
+      "state": "unreviewed",
+      "surface": "src/vs/sessions/contrib/browserView",
+      "test_named_entries": 2,
+      "tree_anchor": "src/vs/sessions/contrib/browserView",
+      "tree_oid": "0eeb513e64d83c6e05c60049272158ee62070053"
+    },
+    {
+      "category": "sessions-contribution",
+      "entries": 26,
+      "state": "unreviewed",
+      "surface": "src/vs/sessions/contrib/canvases",
+      "test_named_entries": 11,
+      "tree_anchor": "src/vs/sessions/contrib/canvases",
+      "tree_oid": "5df616037291dc26d07423583661722a1345b2ba"
+    },
+    {
+      "category": "sessions-contribution",
+      "entries": 25,
+      "state": "unreviewed",
+      "surface": "src/vs/sessions/contrib/changes",
+      "test_named_entries": 15,
+      "tree_anchor": "src/vs/sessions/contrib/changes",
+      "tree_oid": "54cdd5076693b6af5a5ece0e3837ddb938bd607b"
+    },
+    {
+      "category": "sessions-contribution",
+      "entries": 117,
+      "state": "unreviewed",
+      "surface": "src/vs/sessions/contrib/chat",
+      "test_named_entries": 63,
+      "tree_anchor": "src/vs/sessions/contrib/chat",
+      "tree_oid": "9b0c4c4ba8934f0e2382b4b9d1c396b622e9c0d2"
+    },
+    {
+      "category": "sessions-contribution",
+      "entries": 1,
+      "state": "unreviewed",
+      "surface": "src/vs/sessions/contrib/chatDebug",
+      "test_named_entries": 0,
+      "tree_anchor": "src/vs/sessions/contrib/chatDebug",
+      "tree_oid": "a209cf6e94d669a7d5fb8ff3af1af98775febb0f"
+    },
+    {
+      "category": "sessions-contribution",
+      "entries": 17,
+      "state": "unreviewed",
+      "surface": "src/vs/sessions/contrib/chatWindow",
+      "test_named_entries": 8,
+      "tree_anchor": "src/vs/sessions/contrib/chatWindow",
+      "tree_oid": "2fa976fcd09cb5a1dd0e5041db408d336a23a591"
+    },
+    {
+      "category": "sessions-contribution",
+      "entries": 3,
+      "state": "unreviewed",
+      "surface": "src/vs/sessions/contrib/codeReview",
+      "test_named_entries": 1,
+      "tree_anchor": "src/vs/sessions/contrib/codeReview",
+      "tree_oid": "b21b25e1bf69ce3ec7b29f151bb19d9652a11018"
+    },
+    {
+      "category": "sessions-contribution",
+      "entries": 1,
+      "state": "unreviewed",
+      "surface": "src/vs/sessions/contrib/configuration",
+      "test_named_entries": 0,
+      "tree_anchor": "src/vs/sessions/contrib/configuration",
+      "tree_oid": "4732510c984a60b2c7625495e3a4161d32d13a2e"
+    },
+    {
+      "category": "sessions-contribution",
+      "entries": 2,
+      "state": "unreviewed",
+      "surface": "src/vs/sessions/contrib/customViewTest",
+      "test_named_entries": 0,
+      "tree_anchor": "src/vs/sessions/contrib/customViewTest",
+      "tree_oid": "572eb10d8d6116a1d1822dbb71f983929f7d1ec9"
+    },
+    {
+      "category": "sessions-contribution",
+      "entries": 14,
+      "state": "unreviewed",
+      "surface": "src/vs/sessions/contrib/customizationsPanel",
+      "test_named_entries": 5,
+      "tree_anchor": "src/vs/sessions/contrib/customizationsPanel",
+      "tree_oid": "943e4f1ce63c32c0a1c961227ac94df9e4abc0a0"
+    },
+    {
+      "category": "sessions-contribution",
+      "entries": 19,
+      "state": "unreviewed",
+      "surface": "src/vs/sessions/contrib/editor",
+      "test_named_entries": 7,
+      "tree_anchor": "src/vs/sessions/contrib/editor",
+      "tree_oid": "d23fdf123219e626776cd5d716e1fb59091bcd32"
+    },
+    {
+      "category": "sessions-contribution",
+      "entries": 16,
+      "state": "unreviewed",
+      "surface": "src/vs/sessions/contrib/extensions",
+      "test_named_entries": 7,
+      "tree_anchor": "src/vs/sessions/contrib/extensions",
+      "tree_oid": "c707fb683dff334e875c631f67abd36eb52cdd76"
+    },
+    {
+      "category": "sessions-contribution",
+      "entries": 3,
+      "state": "unreviewed",
+      "surface": "src/vs/sessions/contrib/fileTreeView",
+      "test_named_entries": 1,
+      "tree_anchor": "src/vs/sessions/contrib/fileTreeView",
+      "tree_oid": "87b195f949dd7efd765951a8d9c5e08792c755bc"
+    },
+    {
+      "category": "sessions-contribution",
+      "entries": 5,
+      "state": "unreviewed",
+      "surface": "src/vs/sessions/contrib/files",
+      "test_named_entries": 2,
+      "tree_anchor": "src/vs/sessions/contrib/files",
+      "tree_oid": "1610d276cef94a931ef3fdba187f9d2c5490b9f4"
+    },
+    {
+      "category": "sessions-contribution",
+      "entries": 13,
+      "state": "unreviewed",
+      "surface": "src/vs/sessions/contrib/getStarted",
+      "test_named_entries": 6,
+      "tree_anchor": "src/vs/sessions/contrib/getStarted",
+      "tree_oid": "5289e695300f673b48ee7f11467c4d11cfde1a6b"
+    },
+    {
+      "category": "sessions-contribution",
+      "entries": 14,
+      "state": "unreviewed",
+      "surface": "src/vs/sessions/contrib/github",
+      "test_named_entries": 5,
+      "tree_anchor": "src/vs/sessions/contrib/github",
+      "tree_oid": "f8fa392e00d550ed47b5e7926d5a8910b8c7d7d3"
+    },
+    {
+      "category": "sessions-contribution",
+      "entries": 28,
+      "state": "unreviewed",
+      "surface": "src/vs/sessions/contrib/layout",
+      "test_named_entries": 9,
+      "tree_anchor": "src/vs/sessions/contrib/layout",
+      "tree_oid": "bb6923e134b4e804f5a2f260c4a47341fbf0839e"
+    },
+    {
+      "category": "sessions-contribution",
+      "entries": 40,
+      "state": "unreviewed",
+      "surface": "src/vs/sessions/contrib/mobile",
+      "test_named_entries": 13,
+      "tree_anchor": "src/vs/sessions/contrib/mobile",
+      "tree_oid": "53f9e2b7cd53854518614174623ec4cd8c0a4e4d"
+    },
+    {
+      "category": "sessions-contribution",
+      "entries": 1,
+      "state": "unreviewed",
+      "surface": "src/vs/sessions/contrib/modernUI",
+      "test_named_entries": 1,
+      "tree_anchor": "src/vs/sessions/contrib/modernUI",
+      "tree_oid": "b3677eec78278f97d063c6a3e628af591e67e827"
+    },
+    {
+      "category": "sessions-contribution",
+      "entries": 31,
+      "state": "unreviewed",
+      "surface": "src/vs/sessions/contrib/onboardingTours",
+      "test_named_entries": 11,
+      "tree_anchor": "src/vs/sessions/contrib/onboardingTours",
+      "tree_oid": "b891cfad78ff9c206338db956078784c25cb330b"
+    },
+    {
+      "category": "sessions-contribution",
+      "entries": 5,
+      "state": "unreviewed",
+      "surface": "src/vs/sessions/contrib/openAgentsWindow",
+      "test_named_entries": 2,
+      "tree_anchor": "src/vs/sessions/contrib/openAgentsWindow",
+      "tree_oid": "98785fcc88876b63d332e3c8ab53ed8c9a6c02ad"
+    },
+    {
+      "category": "sessions-contribution",
+      "entries": 5,
+      "state": "unreviewed",
+      "surface": "src/vs/sessions/contrib/policyBlocked",
+      "test_named_entries": 2,
+      "tree_anchor": "src/vs/sessions/contrib/policyBlocked",
+      "tree_oid": "8888834ef47e3d86005e22c16c410520ec3f04bf"
+    },
+    {
+      "category": "sessions-contribution",
+      "entries": 99,
+      "state": "unreviewed",
+      "surface": "src/vs/sessions/contrib/providers",
+      "test_named_entries": 46,
+      "tree_anchor": "src/vs/sessions/contrib/providers",
+      "tree_oid": "a81ab0fc957cb4dc789460a5a7e208106032d2bf"
+    },
+    {
+      "category": "sessions-contribution",
+      "entries": 20,
+      "state": "unreviewed",
+      "surface": "src/vs/sessions/contrib/remoteSessions",
+      "test_named_entries": 9,
+      "tree_anchor": "src/vs/sessions/contrib/remoteSessions",
+      "tree_oid": "a9da9d5c4a2b3e55ee5e167a923a6a5b7e7cb948"
+    },
+    {
+      "category": "sessions-contribution",
+      "entries": 5,
+      "state": "unreviewed",
+      "surface": "src/vs/sessions/contrib/search",
+      "test_named_entries": 2,
+      "tree_anchor": "src/vs/sessions/contrib/search",
+      "tree_oid": "dc442d59b5a09a5053f7296cd673983b80b399b1"
+    },
+    {
+      "category": "sessions-contribution",
+      "entries": 9,
+      "state": "unreviewed",
+      "surface": "src/vs/sessions/contrib/sessionComparison",
+      "test_named_entries": 4,
+      "tree_anchor": "src/vs/sessions/contrib/sessionComparison",
+      "tree_oid": "6cd19433354abc7ca91275b4583e90a6e481db7a"
+    },
+    {
+      "category": "sessions-contribution",
+      "entries": 1,
+      "state": "unreviewed",
+      "surface": "src/vs/sessions/contrib/sessionInputBanners",
+      "test_named_entries": 1,
+      "tree_anchor": "src/vs/sessions/contrib/sessionInputBanners",
+      "tree_oid": "fc5b16c1d5f1fc8d015aabded0de4e6e50e086a3"
+    },
+    {
+      "category": "sessions-contribution",
+      "entries": 2,
+      "state": "unreviewed",
+      "surface": "src/vs/sessions/contrib/sessionObserver",
+      "test_named_entries": 1,
+      "tree_anchor": "src/vs/sessions/contrib/sessionObserver",
+      "tree_oid": "734a2a4d4b29f072defee0e0f60b1c4c3974224c"
+    },
+    {
+      "category": "sessions-contribution",
+      "entries": 4,
+      "state": "unreviewed",
+      "surface": "src/vs/sessions/contrib/sessionPorts",
+      "test_named_entries": 2,
+      "tree_anchor": "src/vs/sessions/contrib/sessionPorts",
+      "tree_oid": "ab8d10a24848d90823d238882613468167d925a5"
+    },
+    {
+      "category": "sessions-contribution",
+      "entries": 88,
+      "state": "unreviewed",
+      "surface": "src/vs/sessions/contrib/sessions",
+      "test_named_entries": 51,
+      "tree_anchor": "src/vs/sessions/contrib/sessions",
+      "tree_oid": "2c8bfd4f18ddd11d6f30bb47cec80f71a8fdea05"
+    },
+    {
+      "category": "sessions-contribution",
+      "entries": 9,
+      "state": "unreviewed",
+      "surface": "src/vs/sessions/contrib/terminal",
+      "test_named_entries": 5,
+      "tree_anchor": "src/vs/sessions/contrib/terminal",
+      "tree_oid": "13ab891386b286248026cee79849ca1d4d23e94d"
+    },
+    {
+      "category": "sessions-contribution",
+      "entries": 3,
+      "state": "unreviewed",
+      "surface": "src/vs/sessions/contrib/tunnelHost",
+      "test_named_entries": 2,
+      "tree_anchor": "src/vs/sessions/contrib/tunnelHost",
+      "tree_oid": "380b42e91da63853f97bcf4dd82300d4224c1083"
+    },
+    {
+      "category": "sessions-contribution",
+      "entries": 1,
+      "state": "unreviewed",
+      "surface": "src/vs/sessions/contrib/workspace",
+      "test_named_entries": 0,
+      "tree_anchor": "src/vs/sessions/contrib/workspace",
+      "tree_oid": "14252ee7a235e02fc9ccad9c59acb5ef66bb408e"
+    },
+    {
+      "category": "sessions-contribution",
+      "entries": 2,
+      "state": "unreviewed",
+      "surface": "src/vs/sessions/contrib/worktreeSuggestion",
+      "test_named_entries": 1,
+      "tree_anchor": "src/vs/sessions/contrib/worktreeSuggestion",
+      "tree_oid": "ae1e2ace412e3e715d88f678cbad5afad1498ea8"
+    },
+    {
+      "category": "sessions-infrastructure",
+      "entries": 21,
+      "state": "unreviewed",
+      "surface": "src/vs/sessions [direct files]",
+      "test_named_entries": 0,
+      "tree_anchor": "src/vs/sessions",
+      "tree_oid": "e9dfe931b8e1c6fbc153356eacbfd78e1d8bf9f7"
+    },
+    {
+      "category": "sessions-infrastructure",
+      "entries": 86,
+      "state": "unreviewed",
+      "surface": "src/vs/sessions/browser",
+      "test_named_entries": 0,
+      "tree_anchor": "src/vs/sessions/browser",
+      "tree_oid": "99199884acfb15ddfc0a78c4816584f5a5034719"
+    },
+    {
+      "category": "sessions-infrastructure",
+      "entries": 5,
+      "state": "unreviewed",
+      "surface": "src/vs/sessions/common",
+      "test_named_entries": 0,
+      "tree_anchor": "src/vs/sessions/common",
+      "tree_oid": "7493f00dfd650a4cd8ea4ac0107dc74ab20469b6"
+    },
+    {
+      "category": "sessions-infrastructure",
+      "entries": 7,
+      "state": "unreviewed",
+      "surface": "src/vs/sessions/electron-browser",
+      "test_named_entries": 0,
+      "tree_anchor": "src/vs/sessions/electron-browser",
+      "tree_oid": "20771e1ec614852661504d971d0159a53a22c755"
+    },
+    {
+      "category": "sessions-infrastructure",
+      "entries": 18,
+      "state": "unreviewed",
+      "surface": "src/vs/sessions/skills",
+      "test_named_entries": 0,
+      "tree_anchor": "src/vs/sessions/skills",
+      "tree_oid": "694198790156411dcfab4639db4020744fee5885"
+    },
+    {
+      "category": "sessions-infrastructure",
+      "entries": 78,
+      "state": "unreviewed",
+      "surface": "src/vs/sessions/test",
+      "test_named_entries": 78,
+      "tree_anchor": "src/vs/sessions/test",
+      "tree_oid": "0c95c470c87983e78ebac15e767ebda264dee333"
+    },
+    {
+      "category": "sessions-service",
+      "entries": 1,
+      "state": "unreviewed",
+      "surface": "src/vs/sessions/services/activity",
+      "test_named_entries": 0,
+      "tree_anchor": "src/vs/sessions/services/activity",
+      "tree_oid": "7ac0a5de6b4e50e0eecdd5758c6a46767c8c8775"
+    },
+    {
+      "category": "sessions-service",
+      "entries": 1,
+      "state": "unreviewed",
+      "surface": "src/vs/sessions/services/canvas",
+      "test_named_entries": 1,
+      "tree_anchor": "src/vs/sessions/services/canvas",
+      "tree_oid": "46364c5bb31c46ca246cdcdeaee6a98a0b7974a2"
+    },
+    {
+      "category": "sessions-service",
+      "entries": 5,
+      "state": "unreviewed",
+      "surface": "src/vs/sessions/services/chatBackground",
+      "test_named_entries": 1,
+      "tree_anchor": "src/vs/sessions/services/chatBackground",
+      "tree_oid": "e83fe64ef44093fb134fafd979c7ea38ccd6828a"
+    },
+    {
+      "category": "sessions-service",
+      "entries": 4,
+      "state": "unreviewed",
+      "surface": "src/vs/sessions/services/customView",
+      "test_named_entries": 1,
+      "tree_anchor": "src/vs/sessions/services/customView",
+      "tree_oid": "10d9b8f8afaa273b91099e82dce5a1c2f619d37d"
+    },
+    {
+      "category": "sessions-service",
+      "entries": 2,
+      "state": "unreviewed",
+      "surface": "src/vs/sessions/services/extensionRecommendations",
+      "test_named_entries": 0,
+      "tree_anchor": "src/vs/sessions/services/extensionRecommendations",
+      "tree_oid": "4f6ec26fb1d15167f292c005eadbe555ec923f1b"
+    },
+    {
+      "category": "sessions-service",
+      "entries": 2,
+      "state": "unreviewed",
+      "surface": "src/vs/sessions/services/mcp",
+      "test_named_entries": 1,
+      "tree_anchor": "src/vs/sessions/services/mcp",
+      "tree_oid": "b48caf1bd25696804139a271f640b1e811d368dd"
+    },
+    {
+      "category": "sessions-service",
+      "entries": 6,
+      "state": "unreviewed",
+      "surface": "src/vs/sessions/services/sessions",
+      "test_named_entries": 3,
+      "tree_anchor": "src/vs/sessions/services/sessions",
+      "tree_oid": "9a4b601ac39925d37666d6fc004e78367f379973"
+    },
+    {
+      "category": "sessions-service",
+      "entries": 2,
+      "state": "unreviewed",
+      "surface": "src/vs/sessions/services/title",
+      "test_named_entries": 0,
+      "tree_anchor": "src/vs/sessions/services/title",
+      "tree_oid": "cd8dc918d66c3203161b3ac8c47b02edc23f07f5"
+    },
+    {
+      "category": "sessions-service",
+      "entries": 1,
+      "state": "unreviewed",
+      "surface": "src/vs/sessions/services/workspaceFolderLabel",
+      "test_named_entries": 0,
+      "tree_anchor": "src/vs/sessions/services/workspaceFolderLabel",
+      "tree_oid": "8d5a80ff65e7498923e5f322437daeaef58353c9"
+    },
+    {
+      "category": "unclassified-vs-source",
+      "entries": 3,
+      "state": "unreviewed",
+      "surface": "src/vs [other]",
+      "test_named_entries": 0,
+      "tree_anchor": "src/vs",
+      "tree_oid": "cc6a0faaa8a8358797c05e59e4998e3102ad5be0"
+    },
+    {
+      "category": "workbench-contribution",
+      "entries": 13,
+      "state": "unreviewed",
+      "surface": "src/vs/workbench/contrib/accessibility",
+      "test_named_entries": 2,
+      "tree_anchor": "src/vs/workbench/contrib/accessibility",
+      "tree_oid": "2c824058c0d5b78f193215fed0725405550bb66b"
+    },
+    {
+      "category": "workbench-contribution",
+      "entries": 6,
+      "state": "unreviewed",
+      "surface": "src/vs/workbench/contrib/accessibilitySignals",
+      "test_named_entries": 0,
+      "tree_anchor": "src/vs/workbench/contrib/accessibilitySignals",
+      "tree_oid": "24b176086fc89ba9196c86ea7dc755b4e646c2f2"
+    },
+    {
+      "category": "workbench-contribution",
+      "entries": 22,
+      "state": "unreviewed",
+      "surface": "src/vs/workbench/contrib/agentsVoice",
+      "test_named_entries": 2,
+      "tree_anchor": "src/vs/workbench/contrib/agentsVoice",
+      "tree_oid": "5ea4fb303860ee009071cb90822c6ad77d8f25cc"
+    },
+    {
+      "category": "workbench-contribution",
+      "entries": 14,
+      "state": "unreviewed",
+      "surface": "src/vs/workbench/contrib/aiToolUsage",
+      "test_named_entries": 3,
+      "tree_anchor": "src/vs/workbench/contrib/aiToolUsage",
+      "tree_oid": "d3aa6401679e38c0505cec421b6b13c5d45e035b"
+    },
+    {
+      "category": "workbench-contribution",
+      "entries": 10,
+      "state": "unreviewed",
+      "surface": "src/vs/workbench/contrib/authentication",
+      "test_named_entries": 2,
+      "tree_anchor": "src/vs/workbench/contrib/authentication",
+      "tree_oid": "2d9f147ea863302c7627cb55a47b146e950e7070"
+    },
+    {
+      "category": "workbench-contribution",
+      "entries": 1,
+      "state": "unreviewed",
+      "surface": "src/vs/workbench/contrib/bracketPairColorizer2Telemetry",
+      "test_named_entries": 0,
+      "tree_anchor": "src/vs/workbench/contrib/bracketPairColorizer2Telemetry",
+      "tree_oid": "d14ba34b826ab412b8dd34b815b087cfaedfc135"
+    },
+    {
+      "category": "workbench-contribution",
+      "entries": 67,
+      "state": "unreviewed",
+      "surface": "src/vs/workbench/contrib/browserView",
+      "test_named_entries": 20,
+      "tree_anchor": "src/vs/workbench/contrib/browserView",
+      "tree_oid": "bf64f5d8f8df7f4c09876bd62f398f615433efe3"
+    },
+    {
+      "category": "workbench-contribution",
+      "entries": 14,
+      "state": "unreviewed",
+      "surface": "src/vs/workbench/contrib/bulkEdit",
+      "test_named_entries": 3,
+      "tree_anchor": "src/vs/workbench/contrib/bulkEdit",
+      "tree_oid": "cece5b279cf6970ab125ed2aa793e1d25772756d"
+    },
+    {
+      "category": "workbench-contribution",
+      "entries": 5,
+      "state": "unreviewed",
+      "surface": "src/vs/workbench/contrib/callHierarchy",
+      "test_named_entries": 0,
+      "tree_anchor": "src/vs/workbench/contrib/callHierarchy",
+      "tree_oid": "2116253b434512f98665ef935bc3490d5eed380c"
+    },
+    {
+      "category": "workbench-contribution",
+      "entries": 29,
+      "state": "unreviewed",
+      "surface": "src/vs/workbench/contrib/canvases",
+      "test_named_entries": 13,
+      "tree_anchor": "src/vs/workbench/contrib/canvases",
+      "tree_oid": "57884a9a25a3991e2eeaa88b34c681a9be862efb"
+    },
+    {
+      "category": "workbench-contribution",
+      "entries": 2122,
+      "state": "unreviewed",
+      "surface": "src/vs/workbench/contrib/chat",
+      "test_named_entries": 714,
+      "tree_anchor": "src/vs/workbench/contrib/chat",
+      "tree_oid": "eac722b250b5efaccf03a5da2082546ff07d5723"
+    },
+    {
+      "category": "workbench-contribution",
+      "entries": 26,
+      "state": "unreviewed",
+      "surface": "src/vs/workbench/contrib/chatWindow",
+      "test_named_entries": 10,
+      "tree_anchor": "src/vs/workbench/contrib/chatWindow",
+      "tree_oid": "645656d64a5b5e891afd1f4f9bcd18ab8f7cce3e"
+    },
+    {
+      "category": "workbench-contribution",
+      "entries": 2,
+      "state": "unreviewed",
+      "surface": "src/vs/workbench/contrib/codeActions",
+      "test_named_entries": 0,
+      "tree_anchor": "src/vs/workbench/contrib/codeActions",
+      "tree_oid": "8ebf0a0ab0b61cbc26deb96c9201e048248a0cc4"
+    },
+    {
+      "category": "workbench-contribution",
+      "entries": 65,
+      "state": "unreviewed",
+      "surface": "src/vs/workbench/contrib/codeEditor",
+      "test_named_entries": 11,
+      "tree_anchor": "src/vs/workbench/contrib/codeEditor",
+      "tree_oid": "4812d569bf11509dfe475bab937b80dc142b22da"
+    },
+    {
+      "category": "workbench-contribution",
+      "entries": 1,
+      "state": "unreviewed",
+      "surface": "src/vs/workbench/contrib/commands",
+      "test_named_entries": 0,
+      "tree_anchor": "src/vs/workbench/contrib/commands",
+      "tree_oid": "70b7bb53d64f608fb3fd0991156eb41e491cb8ab"
+    },
+    {
+      "category": "workbench-contribution",
+      "entries": 56,
+      "state": "unreviewed",
+      "surface": "src/vs/workbench/contrib/comments",
+      "test_named_entries": 13,
+      "tree_anchor": "src/vs/workbench/contrib/comments",
+      "tree_oid": "ea8123031f79100db00ca2d4fd1447f1d75dee40"
+    },
+    {
+      "category": "workbench-contribution",
+      "entries": 18,
+      "state": "unreviewed",
+      "surface": "src/vs/workbench/contrib/customEditor",
+      "test_named_entries": 5,
+      "tree_anchor": "src/vs/workbench/contrib/customEditor",
+      "tree_oid": "11956b591d366792409d6df3d7feccdf9aeb31f3"
+    },
+    {
+      "category": "workbench-contribution",
+      "entries": 129,
+      "state": "unreviewed",
+      "surface": "src/vs/workbench/contrib/debug",
+      "test_named_entries": 34,
+      "tree_anchor": "src/vs/workbench/contrib/debug",
+      "tree_oid": "3f809b8da531f5446247fa19327453e8c0e0fb11"
+    },
+    {
+      "category": "workbench-contribution",
+      "entries": 3,
+      "state": "unreviewed",
+      "surface": "src/vs/workbench/contrib/dropOrPasteInto",
+      "test_named_entries": 0,
+      "tree_anchor": "src/vs/workbench/contrib/dropOrPasteInto",
+      "tree_oid": "fa87d5d127a0aa6fe4c8f0bf89537a9aa13d1bb5"
+    },
+    {
+      "category": "workbench-contribution",
+      "entries": 9,
+      "state": "unreviewed",
+      "surface": "src/vs/workbench/contrib/editSessions",
+      "test_named_entries": 1,
+      "tree_anchor": "src/vs/workbench/contrib/editSessions",
+      "tree_oid": "23f94197d516498d7279388b74984405a22baccc"
+    },
+    {
+      "category": "workbench-contribution",
+      "entries": 35,
+      "state": "unreviewed",
+      "surface": "src/vs/workbench/contrib/editTelemetry",
+      "test_named_entries": 13,
+      "tree_anchor": "src/vs/workbench/contrib/editTelemetry",
+      "tree_oid": "2f2ad86d902a28af290b46875fc2e2d02ef3b78b"
+    },
+    {
+      "category": "workbench-contribution",
+      "entries": 1,
+      "state": "unreviewed",
+      "surface": "src/vs/workbench/contrib/emergencyAlert",
+      "test_named_entries": 0,
+      "tree_anchor": "src/vs/workbench/contrib/emergencyAlert",
+      "tree_oid": "9b06dbe81d42983fe2ff10b6ecaa7c2cf2f1e9af"
+    },
+    {
+      "category": "workbench-contribution",
+      "entries": 4,
+      "state": "unreviewed",
+      "surface": "src/vs/workbench/contrib/emmet",
+      "test_named_entries": 1,
+      "tree_anchor": "src/vs/workbench/contrib/emmet",
+      "tree_oid": "f97581983cc04e912ea1a487ff6940f4ff8d42ad"
+    },
+    {
+      "category": "workbench-contribution",
+      "entries": 1,
+      "state": "unreviewed",
+      "surface": "src/vs/workbench/contrib/encryption",
+      "test_named_entries": 0,
+      "tree_anchor": "src/vs/workbench/contrib/encryption",
+      "tree_oid": "5f732ecc8314107864a49a5637ffe19339b86a6e"
+    },
+    {
+      "category": "workbench-contribution",
+      "entries": 77,
+      "state": "unreviewed",
+      "surface": "src/vs/workbench/contrib/extensions",
+      "test_named_entries": 14,
+      "tree_anchor": "src/vs/workbench/contrib/extensions",
+      "tree_oid": "0f8d0958acb02e56ead3be86d5267c3a524e6a40"
+    },
+    {
+      "category": "workbench-contribution",
+      "entries": 5,
+      "state": "unreviewed",
+      "surface": "src/vs/workbench/contrib/externalTerminal",
+      "test_named_entries": 1,
+      "tree_anchor": "src/vs/workbench/contrib/externalTerminal",
+      "tree_oid": "e0c24a27d074d0cf62e10ce7763de9d530d4242a"
+    },
+    {
+      "category": "workbench-contribution",
+      "entries": 6,
+      "state": "unreviewed",
+      "surface": "src/vs/workbench/contrib/externalUriOpener",
+      "test_named_entries": 2,
+      "tree_anchor": "src/vs/workbench/contrib/externalUriOpener",
+      "tree_oid": "b119604f3cdba9b1f63c0d6085bb173ec1ee99d1"
+    },
+    {
+      "category": "workbench-contribution",
+      "entries": 52,
+      "state": "unreviewed",
+      "surface": "src/vs/workbench/contrib/files",
+      "test_named_entries": 19,
+      "tree_anchor": "src/vs/workbench/contrib/files",
+      "tree_oid": "85a15cad6967571333861a8c3e847b1533ade4c1"
+    },
+    {
+      "category": "workbench-contribution",
+      "entries": 1,
+      "state": "unreviewed",
+      "surface": "src/vs/workbench/contrib/folding",
+      "test_named_entries": 0,
+      "tree_anchor": "src/vs/workbench/contrib/folding",
+      "tree_oid": "ac523020e1d265cb9dd79199dcc8a5afa8b65e2a"
+    },
+    {
+      "category": "workbench-contribution",
+      "entries": 5,
+      "state": "unreviewed",
+      "surface": "src/vs/workbench/contrib/format",
+      "test_named_entries": 1,
+      "tree_anchor": "src/vs/workbench/contrib/format",
+      "tree_oid": "a726868d63cb39a9a76271d7563ae407b3dad03e"
+    },
+    {
+      "category": "workbench-contribution",
+      "entries": 1,
+      "state": "unreviewed",
+      "surface": "src/vs/workbench/contrib/git",
+      "test_named_entries": 0,
+      "tree_anchor": "src/vs/workbench/contrib/git",
+      "tree_oid": "967182f29249a41392380a2dc452396df070fd0f"
+    },
+    {
+      "category": "workbench-contribution",
+      "entries": 8,
+      "state": "unreviewed",
+      "surface": "src/vs/workbench/contrib/github",
+      "test_named_entries": 3,
+      "tree_anchor": "src/vs/workbench/contrib/github",
+      "tree_oid": "3da36c81e51f0aa033d5c48a478e69d1df2f9cb4"
+    },
+    {
+      "category": "workbench-contribution",
+      "entries": 10,
+      "state": "unreviewed",
+      "surface": "src/vs/workbench/contrib/imageCarousel",
+      "test_named_entries": 2,
+      "tree_anchor": "src/vs/workbench/contrib/imageCarousel",
+      "tree_oid": "ac8e7d75055011494c8146c4c4f095c6e543231c"
+    },
+    {
+      "category": "workbench-contribution",
+      "entries": 1,
+      "state": "unreviewed",
+      "surface": "src/vs/workbench/contrib/inlayHints",
+      "test_named_entries": 0,
+      "tree_anchor": "src/vs/workbench/contrib/inlayHints",
+      "tree_oid": "b0a5dfc1f01faab644b45dfef1351a8034bf7201"
+    },
+    {
+      "category": "workbench-contribution",
+      "entries": 24,
+      "state": "unreviewed",
+      "surface": "src/vs/workbench/contrib/inlineChat",
+      "test_named_entries": 7,
+      "tree_anchor": "src/vs/workbench/contrib/inlineChat",
+      "tree_oid": "367970fda9db31a6974c9192aee469d34430feb3"
+    },
+    {
+      "category": "workbench-contribution",
+      "entries": 3,
+      "state": "unreviewed",
+      "surface": "src/vs/workbench/contrib/inlineCompletions",
+      "test_named_entries": 0,
+      "tree_anchor": "src/vs/workbench/contrib/inlineCompletions",
+      "tree_oid": "04c11ece11e8cebf8f1211483b95bf6b67b82fca"
+    },
+    {
+      "category": "workbench-contribution",
+      "entries": 9,
+      "state": "unreviewed",
+      "surface": "src/vs/workbench/contrib/interactive",
+      "test_named_entries": 0,
+      "tree_anchor": "src/vs/workbench/contrib/interactive",
+      "tree_oid": "0a0d3145eaac01b32ee572d20ed619c0fa8d913c"
+    },
+    {
+      "category": "workbench-contribution",
+      "entries": 45,
+      "state": "unreviewed",
+      "surface": "src/vs/workbench/contrib/issue",
+      "test_named_entries": 14,
+      "tree_anchor": "src/vs/workbench/contrib/issue",
+      "tree_oid": "1db05973dd840cf22c1e8a2d137de2cff031a8c2"
+    },
+    {
+      "category": "workbench-contribution",
+      "entries": 6,
+      "state": "unreviewed",
+      "surface": "src/vs/workbench/contrib/keybindings",
+      "test_named_entries": 1,
+      "tree_anchor": "src/vs/workbench/contrib/keybindings",
+      "tree_oid": "2448ad865172c922e94e8c90e7afaa4bbaf2d08a"
+    },
+    {
+      "category": "workbench-contribution",
+      "entries": 1,
+      "state": "unreviewed",
+      "surface": "src/vs/workbench/contrib/keybindingsExport",
+      "test_named_entries": 0,
+      "tree_anchor": "src/vs/workbench/contrib/keybindingsExport",
+      "tree_oid": "e8fd37e4ea83842ec98267ea2cbb3f081ef52350"
+    },
+    {
+      "category": "workbench-contribution",
+      "entries": 1,
+      "state": "unreviewed",
+      "surface": "src/vs/workbench/contrib/languageDetection",
+      "test_named_entries": 0,
+      "tree_anchor": "src/vs/workbench/contrib/languageDetection",
+      "tree_oid": "2fe117fa16b9f849aac3525bc000dd7a78fbee3b"
+    },
+    {
+      "category": "workbench-contribution",
+      "entries": 5,
+      "state": "unreviewed",
+      "surface": "src/vs/workbench/contrib/languageStatus",
+      "test_named_entries": 2,
+      "tree_anchor": "src/vs/workbench/contrib/languageStatus",
+      "tree_oid": "11df2ff65f963f1ffa7cfd91483746017e071a55"
+    },
+    {
+      "category": "workbench-contribution",
+      "entries": 2,
+      "state": "unreviewed",
+      "surface": "src/vs/workbench/contrib/limitIndicator",
+      "test_named_entries": 1,
+      "tree_anchor": "src/vs/workbench/contrib/limitIndicator",
+      "tree_oid": "df359613b03d03f9bc01c2e4b5e5e5339d1ef35e"
+    },
+    {
+      "category": "workbench-contribution",
+      "entries": 3,
+      "state": "unreviewed",
+      "surface": "src/vs/workbench/contrib/list",
+      "test_named_entries": 0,
+      "tree_anchor": "src/vs/workbench/contrib/list",
+      "tree_oid": "44a510931f4e356b0b73dbfa0206f04006840c03"
+    },
+    {
+      "category": "workbench-contribution",
+      "entries": 7,
+      "state": "unreviewed",
+      "surface": "src/vs/workbench/contrib/localHistory",
+      "test_named_entries": 0,
+      "tree_anchor": "src/vs/workbench/contrib/localHistory",
+      "tree_oid": "b6d2d40425d7c17cc96fdc495a78f794b3a9eea2"
+    },
+    {
+      "category": "workbench-contribution",
+      "entries": 5,
+      "state": "unreviewed",
+      "surface": "src/vs/workbench/contrib/localization",
+      "test_named_entries": 0,
+      "tree_anchor": "src/vs/workbench/contrib/localization",
+      "tree_oid": "aeb4c979dcd1a5ac5d7c14c134a311344ad12f06"
+    },
+    {
+      "category": "workbench-contribution",
+      "entries": 6,
+      "state": "unreviewed",
+      "surface": "src/vs/workbench/contrib/logs",
+      "test_named_entries": 0,
+      "tree_anchor": "src/vs/workbench/contrib/logs",
+      "tree_oid": "f5935813969f364758851e12c1205fe26ecda056"
+    },
+    {
+      "category": "workbench-contribution",
+      "entries": 19,
+      "state": "unreviewed",
+      "surface": "src/vs/workbench/contrib/markdown",
+      "test_named_entries": 11,
+      "tree_anchor": "src/vs/workbench/contrib/markdown",
+      "tree_oid": "43f483264acb0ab54bf9c969192031dd924f1409"
+    },
+    {
+      "category": "workbench-contribution",
+      "entries": 19,
+      "state": "unreviewed",
+      "surface": "src/vs/workbench/contrib/markers",
+      "test_named_entries": 4,
+      "tree_anchor": "src/vs/workbench/contrib/markers",
+      "tree_oid": "110658707e5aa231d4916e690816e5f5e4eb89e3"
+    },
+    {
+      "category": "workbench-contribution",
+      "entries": 102,
+      "state": "unreviewed",
+      "surface": "src/vs/workbench/contrib/mcp",
+      "test_named_entries": 33,
+      "tree_anchor": "src/vs/workbench/contrib/mcp",
+      "tree_oid": "a5da0431642f14ecb09dd9bc123439dfe99dac29"
+    },
+    {
+      "category": "workbench-contribution",
+      "entries": 26,
+      "state": "unreviewed",
+      "surface": "src/vs/workbench/contrib/mediaPreview",
+      "test_named_entries": 8,
+      "tree_anchor": "src/vs/workbench/contrib/mediaPreview",
+      "tree_oid": "00f5115d33a4c9e718c5b28df2103ec8de924946"
+    },
+    {
+      "category": "workbench-contribution",
+      "entries": 37,
+      "state": "unreviewed",
+      "surface": "src/vs/workbench/contrib/mergeEditor",
+      "test_named_entries": 2,
+      "tree_anchor": "src/vs/workbench/contrib/mergeEditor",
+      "tree_oid": "2f6afaca1b6265152cbb10f192d1e63c5ff9d3d6"
+    },
+    {
+      "category": "workbench-contribution",
+      "entries": 2,
+      "state": "unreviewed",
+      "surface": "src/vs/workbench/contrib/meteredConnection",
+      "test_named_entries": 0,
+      "tree_anchor": "src/vs/workbench/contrib/meteredConnection",
+      "tree_oid": "a27866b3d5e84f4577881964de5915695e257211"
+    },
+    {
+      "category": "workbench-contribution",
+      "entries": 33,
+      "state": "unreviewed",
+      "surface": "src/vs/workbench/contrib/modernUI",
+      "test_named_entries": 7,
+      "tree_anchor": "src/vs/workbench/contrib/modernUI",
+      "tree_oid": "1d194e5422f8569cf02f312c3576a6ed7d15a9ad"
+    },
+    {
+      "category": "workbench-contribution",
+      "entries": 22,
+      "state": "unreviewed",
+      "surface": "src/vs/workbench/contrib/multiDiffEditor",
+      "test_named_entries": 7,
+      "tree_anchor": "src/vs/workbench/contrib/multiDiffEditor",
+      "tree_oid": "3ef4863a460b01db992cc9d0c3ff75dba0eb402f"
+    },
+    {
+      "category": "workbench-contribution",
+      "entries": 9,
+      "state": "unreviewed",
+      "surface": "src/vs/workbench/contrib/namedLayouts",
+      "test_named_entries": 4,
+      "tree_anchor": "src/vs/workbench/contrib/namedLayouts",
+      "tree_oid": "0aa2ed50c39c29d8061ce76774c3a2254e34a340"
+    },
+    {
+      "category": "workbench-contribution",
+      "entries": 283,
+      "state": "unreviewed",
+      "surface": "src/vs/workbench/contrib/notebook",
+      "test_named_entries": 60,
+      "tree_anchor": "src/vs/workbench/contrib/notebook",
+      "tree_oid": "1249e736c0fee43f7a26abd7c4939f6ecc8e7801"
+    },
+    {
+      "category": "workbench-contribution",
+      "entries": 47,
+      "state": "unreviewed",
+      "surface": "src/vs/workbench/contrib/onboarding",
+      "test_named_entries": 16,
+      "tree_anchor": "src/vs/workbench/contrib/onboarding",
+      "tree_oid": "80d5754cfcfe1b90223e005a16b3d74abee841f0"
+    },
+    {
+      "category": "workbench-contribution",
+      "entries": 2,
+      "state": "unreviewed",
+      "surface": "src/vs/workbench/contrib/opener",
+      "test_named_entries": 1,
+      "tree_anchor": "src/vs/workbench/contrib/opener",
+      "tree_oid": "ee8d816908360a5dbe10d77e35b981b7e098e567"
+    },
+    {
+      "category": "workbench-contribution",
+      "entries": 6,
+      "state": "unreviewed",
+      "surface": "src/vs/workbench/contrib/outline",
+      "test_named_entries": 0,
+      "tree_anchor": "src/vs/workbench/contrib/outline",
+      "tree_oid": "918a60907ad3f4252050d84885e42ba7a8122975"
+    },
+    {
+      "category": "workbench-contribution",
+      "entries": 12,
+      "state": "unreviewed",
+      "surface": "src/vs/workbench/contrib/output",
+      "test_named_entries": 3,
+      "tree_anchor": "src/vs/workbench/contrib/output",
+      "tree_oid": "f57c6a3c41a4d7f4ed4d24eeca16719d0edfc28d"
+    },
+    {
+      "category": "workbench-contribution",
+      "entries": 10,
+      "state": "unreviewed",
+      "surface": "src/vs/workbench/contrib/performance",
+      "test_named_entries": 1,
+      "tree_anchor": "src/vs/workbench/contrib/performance",
+      "tree_oid": "5c49536d10428230cde943a3c50543803e34ca9e"
+    },
+    {
+      "category": "workbench-contribution",
+      "entries": 6,
+      "state": "unreviewed",
+      "surface": "src/vs/workbench/contrib/policyExport",
+      "test_named_entries": 3,
+      "tree_anchor": "src/vs/workbench/contrib/policyExport",
+      "tree_oid": "292e0caffccedaf098b4c8156afca14496b645fb"
+    },
+    {
+      "category": "workbench-contribution",
+      "entries": 42,
+      "state": "unreviewed",
+      "surface": "src/vs/workbench/contrib/preferences",
+      "test_named_entries": 11,
+      "tree_anchor": "src/vs/workbench/contrib/preferences",
+      "tree_oid": "c751db3bc0fca8a43c7d650fb07aa9518f50ea04"
+    },
+    {
+      "category": "workbench-contribution",
+      "entries": 9,
+      "state": "unreviewed",
+      "surface": "src/vs/workbench/contrib/processExplorer",
+      "test_named_entries": 0,
+      "tree_anchor": "src/vs/workbench/contrib/processExplorer",
+      "tree_oid": "b4cdc9a4db3acbc8dcb7b11680df6e4e634ba9b8"
+    },
+    {
+      "category": "workbench-contribution",
+      "entries": 3,
+      "state": "unreviewed",
+      "surface": "src/vs/workbench/contrib/quickaccess",
+      "test_named_entries": 0,
+      "tree_anchor": "src/vs/workbench/contrib/quickaccess",
+      "tree_oid": "7d69edee83b65d358f9eb80bfe819e43bcc8a38c"
+    },
+    {
+      "category": "workbench-contribution",
+      "entries": 2,
+      "state": "unreviewed",
+      "surface": "src/vs/workbench/contrib/relauncher",
+      "test_named_entries": 1,
+      "tree_anchor": "src/vs/workbench/contrib/relauncher",
+      "tree_oid": "829e04a166debd43178d1092a7c437b80c708c87"
+    },
+    {
+      "category": "workbench-contribution",
+      "entries": 21,
+      "state": "unreviewed",
+      "surface": "src/vs/workbench/contrib/remote",
+      "test_named_entries": 3,
+      "tree_anchor": "src/vs/workbench/contrib/remote",
+      "tree_oid": "93a0c4ad808444d4f4fa1dd9dcab6b9dddd3b94a"
+    },
+    {
+      "category": "workbench-contribution",
+      "entries": 2,
+      "state": "unreviewed",
+      "surface": "src/vs/workbench/contrib/remoteCodingAgents",
+      "test_named_entries": 0,
+      "tree_anchor": "src/vs/workbench/contrib/remoteCodingAgents",
+      "tree_oid": "97d44b1ffcea7582b2c151847afb834c4288a742"
+    },
+    {
+      "category": "workbench-contribution",
+      "entries": 2,
+      "state": "unreviewed",
+      "surface": "src/vs/workbench/contrib/remoteTunnel",
+      "test_named_entries": 1,
+      "tree_anchor": "src/vs/workbench/contrib/remoteTunnel",
+      "tree_oid": "e99faf42b645598b42edf79af4db519dd1dfef25"
+    },
+    {
+      "category": "workbench-contribution",
+      "entries": 6,
+      "state": "unreviewed",
+      "surface": "src/vs/workbench/contrib/replNotebook",
+      "test_named_entries": 0,
+      "tree_anchor": "src/vs/workbench/contrib/replNotebook",
+      "tree_oid": "e9f0cf9c47c9993f349ef9141db42ef6e725cd5e"
+    },
+    {
+      "category": "workbench-contribution",
+      "entries": 3,
+      "state": "unreviewed",
+      "surface": "src/vs/workbench/contrib/sash",
+      "test_named_entries": 1,
+      "tree_anchor": "src/vs/workbench/contrib/sash",
+      "tree_oid": "2b99dd72a2610bfeb28dece541f74ded0a337311"
+    },
+    {
+      "category": "workbench-contribution",
+      "entries": 47,
+      "state": "unreviewed",
+      "surface": "src/vs/workbench/contrib/scm",
+      "test_named_entries": 16,
+      "tree_anchor": "src/vs/workbench/contrib/scm",
+      "tree_oid": "67c1f7fb7f74f4c959d035914c0dea57e02c6578"
+    },
+    {
+      "category": "workbench-contribution",
+      "entries": 11,
+      "state": "unreviewed",
+      "surface": "src/vs/workbench/contrib/screenshotTool",
+      "test_named_entries": 2,
+      "tree_anchor": "src/vs/workbench/contrib/screenshotTool",
+      "tree_oid": "c9847c18e055509fe93681c0bf36ac17c74ec3ee"
+    },
+    {
+      "category": "workbench-contribution",
+      "entries": 2,
+      "state": "unreviewed",
+      "surface": "src/vs/workbench/contrib/scrollLocking",
+      "test_named_entries": 0,
+      "tree_anchor": "src/vs/workbench/contrib/scrollLocking",
+      "tree_oid": "c046c7678b9a8d249fa168a5eda6ebea6de41663"
+    },
+    {
+      "category": "workbench-contribution",
+      "entries": 67,
+      "state": "unreviewed",
+      "surface": "src/vs/workbench/contrib/search",
+      "test_named_entries": 15,
+      "tree_anchor": "src/vs/workbench/contrib/search",
+      "tree_oid": "967098c5c95f4343bfd5265367b51e8bf7d7a5b0"
+    },
+    {
+      "category": "workbench-contribution",
+      "entries": 10,
+      "state": "unreviewed",
+      "surface": "src/vs/workbench/contrib/searchEditor",
+      "test_named_entries": 2,
+      "tree_anchor": "src/vs/workbench/contrib/searchEditor",
+      "tree_oid": "6c42348ee7dc8f14635fa50c261c4be3e385ce8f"
+    },
+    {
+      "category": "workbench-contribution",
+      "entries": 41,
+      "state": "unreviewed",
+      "surface": "src/vs/workbench/contrib/sessionChanges",
+      "test_named_entries": 10,
+      "tree_anchor": "src/vs/workbench/contrib/sessionChanges",
+      "tree_oid": "51a295cd6db47c128eda086375160d7bf556b0a0"
+    },
+    {
+      "category": "workbench-contribution",
+      "entries": 736,
+      "state": "unreviewed",
+      "surface": "src/vs/workbench/contrib/sessions",
+      "test_named_entries": 213,
+      "tree_anchor": "src/vs/workbench/contrib/sessions",
+      "tree_oid": "22d71720f2931a87d0a791cd5a923913fdb8487a"
+    },
+    {
+      "category": "workbench-contribution",
+      "entries": 4,
+      "state": "unreviewed",
+      "surface": "src/vs/workbench/contrib/share",
+      "test_named_entries": 0,
+      "tree_anchor": "src/vs/workbench/contrib/share",
+      "tree_oid": "fd00459059ff126911d71619636ca90284d0ef3b"
+    },
+    {
+      "category": "workbench-contribution",
+      "entries": 20,
+      "state": "unreviewed",
+      "surface": "src/vs/workbench/contrib/snippets",
+      "test_named_entries": 6,
+      "tree_anchor": "src/vs/workbench/contrib/snippets",
+      "tree_oid": "5e344a7c7a563a176add0bb60d3eaedb72541ae0"
+    },
+    {
+      "category": "workbench-contribution",
+      "entries": 6,
+      "state": "unreviewed",
+      "surface": "src/vs/workbench/contrib/speech",
+      "test_named_entries": 2,
+      "tree_anchor": "src/vs/workbench/contrib/speech",
+      "tree_oid": "41645018744d9b156a1b163e2c209fa944a2ecf7"
+    },
+    {
+      "category": "workbench-contribution",
+      "entries": 5,
+      "state": "unreviewed",
+      "surface": "src/vs/workbench/contrib/splash",
+      "test_named_entries": 1,
+      "tree_anchor": "src/vs/workbench/contrib/splash",
+      "tree_oid": "846b0373c27682b6e853eceb32e4a0dc70055b48"
+    },
+    {
+      "category": "workbench-contribution",
+      "entries": 7,
+      "state": "unreviewed",
+      "surface": "src/vs/workbench/contrib/surveys",
+      "test_named_entries": 0,
+      "tree_anchor": "src/vs/workbench/contrib/surveys",
+      "tree_oid": "5e845013cfc9651c1de4b13816da40b98443c69f"
+    },
+    {
+      "category": "workbench-contribution",
+      "entries": 8,
+      "state": "unreviewed",
+      "surface": "src/vs/workbench/contrib/tags",
+      "test_named_entries": 2,
+      "tree_anchor": "src/vs/workbench/contrib/tags",
+      "tree_oid": "de6630b95b122c1e7ad3c07d277ca5b9dfc9c7fe"
+    },
+    {
+      "category": "workbench-contribution",
+      "entries": 29,
+      "state": "unreviewed",
+      "surface": "src/vs/workbench/contrib/tasks",
+      "test_named_entries": 8,
+      "tree_anchor": "src/vs/workbench/contrib/tasks",
+      "tree_oid": "038622addce11f86eda89b070e02e8f473bbb628"
+    },
+    {
+      "category": "workbench-contribution",
+      "entries": 3,
+      "state": "unreviewed",
+      "surface": "src/vs/workbench/contrib/telemetry",
+      "test_named_entries": 1,
+      "tree_anchor": "src/vs/workbench/contrib/telemetry",
+      "tree_oid": "8f434478db4d2386152a743795fbeacc93e8965e"
+    },
+    {
+      "category": "workbench-contribution",
+      "entries": 159,
+      "state": "unreviewed",
+      "surface": "src/vs/workbench/contrib/terminal",
+      "test_named_entries": 52,
+      "tree_anchor": "src/vs/workbench/contrib/terminal",
+      "tree_oid": "96cdff9635b50cf6f647288fb4b15e97d922666e"
+    },
+    {
+      "category": "workbench-contribution",
+      "entries": 259,
+      "state": "unreviewed",
+      "surface": "src/vs/workbench/contrib/terminalContrib",
+      "test_named_entries": 84,
+      "tree_anchor": "src/vs/workbench/contrib/terminalContrib",
+      "tree_oid": "9c6ab8d1ed1244e7a5454e50dcb0619c1c5e6f3d"
+    },
+    {
+      "category": "workbench-contribution",
+      "entries": 85,
+      "state": "unreviewed",
+      "surface": "src/vs/workbench/contrib/testing",
+      "test_named_entries": 23,
+      "tree_anchor": "src/vs/workbench/contrib/testing",
+      "tree_oid": "fa97f638929b16035556c1b8f72f854929b772ff"
+    },
+    {
+      "category": "workbench-contribution",
+      "entries": 5,
+      "state": "unreviewed",
+      "surface": "src/vs/workbench/contrib/themes",
+      "test_named_entries": 3,
+      "tree_anchor": "src/vs/workbench/contrib/themes",
+      "tree_oid": "628eef8d49fca3b2530c0d209566749d5bae501c"
+    },
+    {
+      "category": "workbench-contribution",
+      "entries": 9,
+      "state": "unreviewed",
+      "surface": "src/vs/workbench/contrib/timeline",
+      "test_named_entries": 3,
+      "tree_anchor": "src/vs/workbench/contrib/timeline",
+      "tree_oid": "0e826e71c05b0c29a89e636329201a79ee07df97"
+    },
+    {
+      "category": "workbench-contribution",
+      "entries": 5,
+      "state": "unreviewed",
+      "surface": "src/vs/workbench/contrib/typeHierarchy",
+      "test_named_entries": 0,
+      "tree_anchor": "src/vs/workbench/contrib/typeHierarchy",
+      "tree_oid": "23e388c13e182ecc0aaacba14fbfbf70714ffe28"
+    },
+    {
+      "category": "workbench-contribution",
+      "entries": 33,
+      "state": "unreviewed",
+      "surface": "src/vs/workbench/contrib/update",
+      "test_named_entries": 15,
+      "tree_anchor": "src/vs/workbench/contrib/update",
+      "tree_oid": "d9622affc2dd47a04ac6a34ef0b73e98e8b3ae84"
+    },
+    {
+      "category": "workbench-contribution",
+      "entries": 11,
+      "state": "unreviewed",
+      "surface": "src/vs/workbench/contrib/url",
+      "test_named_entries": 4,
+      "tree_anchor": "src/vs/workbench/contrib/url",
+      "tree_oid": "76b6c51d10bc606a9a21a9196339fdddab24391f"
+    },
+    {
+      "category": "workbench-contribution",
+      "entries": 7,
+      "state": "unreviewed",
+      "surface": "src/vs/workbench/contrib/userDataProfile",
+      "test_named_entries": 0,
+      "tree_anchor": "src/vs/workbench/contrib/userDataProfile",
+      "tree_oid": "6e355ec5febd19ea2a641840736b679d2c4a6ec5"
+    },
+    {
+      "category": "workbench-contribution",
+      "entries": 8,
+      "state": "unreviewed",
+      "surface": "src/vs/workbench/contrib/userDataSync",
+      "test_named_entries": 1,
+      "tree_anchor": "src/vs/workbench/contrib/userDataSync",
+      "tree_oid": "5a22b2d3a4427ad84c92808176e8a6601baede3a"
+    },
+    {
+      "category": "workbench-contribution",
+      "entries": 30,
+      "state": "unreviewed",
+      "surface": "src/vs/workbench/contrib/webview",
+      "test_named_entries": 8,
+      "tree_anchor": "src/vs/workbench/contrib/webview",
+      "tree_oid": "76cf49efdfddf661daf4576d147fd49d538d5233"
+    },
+    {
+      "category": "workbench-contribution",
+      "entries": 9,
+      "state": "unreviewed",
+      "surface": "src/vs/workbench/contrib/webviewPanel",
+      "test_named_entries": 3,
+      "tree_anchor": "src/vs/workbench/contrib/webviewPanel",
+      "tree_oid": "daafbdf6cc57c26aa16a7d3596129c49a84d8e53"
+    },
+    {
+      "category": "workbench-contribution",
+      "entries": 4,
+      "state": "unreviewed",
+      "surface": "src/vs/workbench/contrib/webviewView",
+      "test_named_entries": 1,
+      "tree_anchor": "src/vs/workbench/contrib/webviewView",
+      "tree_oid": "e59c6862c2ececd3cc59905801fe4e04899de97a"
+    },
+    {
+      "category": "workbench-contribution",
+      "entries": 1,
+      "state": "unreviewed",
+      "surface": "src/vs/workbench/contrib/welcomeBanner",
+      "test_named_entries": 0,
+      "tree_anchor": "src/vs/workbench/contrib/welcomeBanner",
+      "tree_oid": "d59eb0ef347ea8ba692a366c9e2510bce5b52a7e"
+    },
+    {
+      "category": "workbench-contribution",
+      "entries": 48,
+      "state": "unreviewed",
+      "surface": "src/vs/workbench/contrib/welcomeGettingStarted",
+      "test_named_entries": 3,
+      "tree_anchor": "src/vs/workbench/contrib/welcomeGettingStarted",
+      "tree_oid": "d9b410a62355d7a4a57544b65677220e36bf8af5"
+    },
+    {
+      "category": "workbench-contribution",
+      "entries": 12,
+      "state": "unreviewed",
+      "surface": "src/vs/workbench/contrib/welcomeOnboarding",
+      "test_named_entries": 1,
+      "tree_anchor": "src/vs/workbench/contrib/welcomeOnboarding",
+      "tree_oid": "fba3bdc1e327443e9970d46c0d1d7f416f2f2486"
+    },
+    {
+      "category": "workbench-contribution",
+      "entries": 4,
+      "state": "unreviewed",
+      "surface": "src/vs/workbench/contrib/welcomeViews",
+      "test_named_entries": 0,
+      "tree_anchor": "src/vs/workbench/contrib/welcomeViews",
+      "tree_oid": "4e3ed767986b207b20aab989c6c774babc939cbd"
+    },
+    {
+      "category": "workbench-contribution",
+      "entries": 9,
+      "state": "unreviewed",
+      "surface": "src/vs/workbench/contrib/welcomeWalkthrough",
+      "test_named_entries": 0,
+      "tree_anchor": "src/vs/workbench/contrib/welcomeWalkthrough",
+      "tree_oid": "5751d3f45fac9701c36eed9bfef0ecf60982f443"
+    },
+    {
+      "category": "workbench-contribution",
+      "entries": 8,
+      "state": "unreviewed",
+      "surface": "src/vs/workbench/contrib/workspace",
+      "test_named_entries": 4,
+      "tree_anchor": "src/vs/workbench/contrib/workspace",
+      "tree_oid": "039a1579109f737e0f43bd0c0119a15b7446659b"
+    },
+    {
+      "category": "workbench-contribution",
+      "entries": 14,
+      "state": "unreviewed",
+      "surface": "src/vs/workbench/contrib/workspaces",
+      "test_named_entries": 6,
+      "tree_anchor": "src/vs/workbench/contrib/workspaces",
+      "tree_oid": "4e438d4fab9053800f0cd6fc7d6ee63ee5cabc6c"
+    },
+    {
+      "category": "workbench-infrastructure",
+      "entries": 4,
+      "state": "unreviewed",
+      "surface": "src/vs/workbench [direct files]",
+      "test_named_entries": 0,
+      "tree_anchor": "src/vs/workbench",
+      "tree_oid": "c7b819da9a9cf2842403000ce1b4536aa73836fd"
+    },
+    {
+      "category": "workbench-infrastructure",
+      "entries": 239,
+      "state": "unreviewed",
+      "surface": "src/vs/workbench/browser",
+      "test_named_entries": 0,
+      "tree_anchor": "src/vs/workbench/browser",
+      "tree_oid": "4b95baa946b404ba321fb245dd22b09067032738"
+    },
+    {
+      "category": "workbench-infrastructure",
+      "entries": 43,
+      "state": "unreviewed",
+      "surface": "src/vs/workbench/common",
+      "test_named_entries": 0,
+      "tree_anchor": "src/vs/workbench/common",
+      "tree_oid": "8c3d7a7a7860df061334867edd392ad1ae742105"
+    },
+    {
+      "category": "workbench-infrastructure",
+      "entries": 12,
+      "state": "unreviewed",
+      "surface": "src/vs/workbench/electron-browser",
+      "test_named_entries": 0,
+      "tree_anchor": "src/vs/workbench/electron-browser",
+      "tree_oid": "b966cd6f471f562a874d2186e7f9aecdc07eac59"
+    },
+    {
+      "category": "workbench-infrastructure",
+      "entries": 252,
+      "state": "unreviewed",
+      "surface": "src/vs/workbench/test",
+      "test_named_entries": 252,
+      "tree_anchor": "src/vs/workbench/test",
+      "tree_oid": "5e5e55146db5df998f4ea9d1fad50992cfdb2def"
+    },
+    {
+      "category": "workbench-service",
+      "entries": 2,
+      "state": "unreviewed",
+      "surface": "src/vs/workbench/services/accessibility",
+      "test_named_entries": 0,
+      "tree_anchor": "src/vs/workbench/services/accessibility",
+      "tree_oid": "dc14fe0d94cc84498649632017cb5ba8d1b0c610"
+    },
+    {
+      "category": "workbench-service",
+      "entries": 7,
+      "state": "unreviewed",
+      "surface": "src/vs/workbench/services/accounts",
+      "test_named_entries": 4,
+      "tree_anchor": "src/vs/workbench/services/accounts",
+      "tree_oid": "aef735d1f160f8486bfa21329dc587714cea5567"
+    },
+    {
+      "category": "workbench-service",
+      "entries": 1,
+      "state": "unreviewed",
+      "surface": "src/vs/workbench/services/actions",
+      "test_named_entries": 0,
+      "tree_anchor": "src/vs/workbench/services/actions",
+      "tree_oid": "fbce9575b891e69b2c60320f11b24394957e2443"
+    },
+    {
+      "category": "workbench-service",
+      "entries": 2,
+      "state": "unreviewed",
+      "surface": "src/vs/workbench/services/activity",
+      "test_named_entries": 0,
+      "tree_anchor": "src/vs/workbench/services/activity",
+      "tree_oid": "12c1b894a124ec1d20439d81d3c72de2e01fdcab"
+    },
+    {
+      "category": "workbench-service",
+      "entries": 3,
+      "state": "unreviewed",
+      "surface": "src/vs/workbench/services/agentEditorComments",
+      "test_named_entries": 0,
+      "tree_anchor": "src/vs/workbench/services/agentEditorComments",
+      "tree_oid": "ec2c2eac6c70faf9b5a67cca2df429e886112485"
+    },
+    {
+      "category": "workbench-service",
+      "entries": 22,
+      "state": "unreviewed",
+      "surface": "src/vs/workbench/services/agentHost",
+      "test_named_entries": 10,
+      "tree_anchor": "src/vs/workbench/services/agentHost",
+      "tree_oid": "8628c7c356418740e555c83a5c03970ec7290cb2"
+    },
+    {
+      "category": "workbench-service",
+      "entries": 9,
+      "state": "unreviewed",
+      "surface": "src/vs/workbench/services/agentsMode",
+      "test_named_entries": 3,
+      "tree_anchor": "src/vs/workbench/services/agentsMode",
+      "tree_oid": "a5fa9d77a98e05549ab9fd24cbe4927cc8350787"
+    },
+    {
+      "category": "workbench-service",
+      "entries": 1,
+      "state": "unreviewed",
+      "surface": "src/vs/workbench/services/aiEmbeddingVector",
+      "test_named_entries": 0,
+      "tree_anchor": "src/vs/workbench/services/aiEmbeddingVector",
+      "tree_oid": "22c27d270cbb6033e472cf044c9b313172a9c505"
+    },
+    {
+      "category": "workbench-service",
+      "entries": 3,
+      "state": "unreviewed",
+      "surface": "src/vs/workbench/services/aiRelatedInformation",
+      "test_named_entries": 1,
+      "tree_anchor": "src/vs/workbench/services/aiRelatedInformation",
+      "tree_oid": "3473ade88db17117433a8b482a959e006f6a6610"
+    },
+    {
+      "category": "workbench-service",
+      "entries": 2,
+      "state": "unreviewed",
+      "surface": "src/vs/workbench/services/aiSettingsSearch",
+      "test_named_entries": 0,
+      "tree_anchor": "src/vs/workbench/services/aiSettingsSearch",
+      "tree_oid": "fb715b094949504516e5ec2bef24e5ae0bdca259"
+    },
+    {
+      "category": "workbench-service",
+      "entries": 10,
+      "state": "unreviewed",
+      "surface": "src/vs/workbench/services/assignment",
+      "test_named_entries": 6,
+      "tree_anchor": "src/vs/workbench/services/assignment",
+      "tree_oid": "da51e02ec68d41280a755c8d8f8cecfb6e3a699e"
+    },
+    {
+      "category": "workbench-service",
+      "entries": 18,
+      "state": "unreviewed",
+      "surface": "src/vs/workbench/services/authentication",
+      "test_named_entries": 6,
+      "tree_anchor": "src/vs/workbench/services/authentication",
+      "tree_oid": "d0a737d85c72f2ad164f9b08f1f8699083049d0a"
+    },
+    {
+      "category": "workbench-service",
+      "entries": 3,
+      "state": "unreviewed",
+      "surface": "src/vs/workbench/services/auxiliaryWindow",
+      "test_named_entries": 1,
+      "tree_anchor": "src/vs/workbench/services/auxiliaryWindow",
+      "tree_oid": "641f5ebf1d4c656f777ebab0183c46a46dd9cfcb"
+    },
+    {
+      "category": "workbench-service",
+      "entries": 1,
+      "state": "unreviewed",
+      "surface": "src/vs/workbench/services/banner",
+      "test_named_entries": 0,
+      "tree_anchor": "src/vs/workbench/services/banner",
+      "tree_oid": "7f8f0bc4ac9252fd122eee73d51802e679e94f40"
+    },
+    {
+      "category": "workbench-service",
+      "entries": 1,
+      "state": "unreviewed",
+      "surface": "src/vs/workbench/services/browserView",
+      "test_named_entries": 0,
+      "tree_anchor": "src/vs/workbench/services/browserView",
+      "tree_oid": "77739585dec37af8744091cbd899895538e01e32"
+    },
+    {
+      "category": "workbench-service",
+      "entries": 3,
+      "state": "unreviewed",
+      "surface": "src/vs/workbench/services/chat",
+      "test_named_entries": 2,
+      "tree_anchor": "src/vs/workbench/services/chat",
+      "tree_oid": "5df4a8d352ea112ee5e543a6d02c073a18cb00ad"
+    },
+    {
+      "category": "workbench-service",
+      "entries": 1,
+      "state": "unreviewed",
+      "surface": "src/vs/workbench/services/checksum",
+      "test_named_entries": 0,
+      "tree_anchor": "src/vs/workbench/services/checksum",
+      "tree_oid": "c21873f34c9390857f21260b0260075406c1b758"
+    },
+    {
+      "category": "workbench-service",
+      "entries": 2,
+      "state": "unreviewed",
+      "surface": "src/vs/workbench/services/clipboard",
+      "test_named_entries": 0,
+      "tree_anchor": "src/vs/workbench/services/clipboard",
+      "tree_oid": "d4d2bf7a6216e7cb4f2b55bf6ecb4766a828bec2"
+    },
+    {
+      "category": "workbench-service",
+      "entries": 2,
+      "state": "unreviewed",
+      "surface": "src/vs/workbench/services/commands",
+      "test_named_entries": 1,
+      "tree_anchor": "src/vs/workbench/services/commands",
+      "tree_oid": "8eaf6993d3244a4c7a1f05cfb2ea403ecf737cf8"
+    },
+    {
+      "category": "workbench-service",
+      "entries": 21,
+      "state": "unreviewed",
+      "surface": "src/vs/workbench/services/configuration",
+      "test_named_entries": 8,
+      "tree_anchor": "src/vs/workbench/services/configuration",
+      "tree_oid": "9426392999c23decd9c1ae1360a67e510ce3847a"
+    },
+    {
+      "category": "workbench-service",
+      "entries": 9,
+      "state": "unreviewed",
+      "surface": "src/vs/workbench/services/configurationResolver",
+      "test_named_entries": 1,
+      "tree_anchor": "src/vs/workbench/services/configurationResolver",
+      "tree_oid": "e766d55cc3b9f648690d15b6408ae78480254d00"
+    },
+    {
+      "category": "workbench-service",
+      "entries": 2,
+      "state": "unreviewed",
+      "surface": "src/vs/workbench/services/contextmenu",
+      "test_named_entries": 1,
+      "tree_anchor": "src/vs/workbench/services/contextmenu",
+      "tree_oid": "783c53be925b5e655b94b9929675347a1adb54b0"
+    },
+    {
+      "category": "workbench-service",
+      "entries": 2,
+      "state": "unreviewed",
+      "surface": "src/vs/workbench/services/dataChannel",
+      "test_named_entries": 1,
+      "tree_anchor": "src/vs/workbench/services/dataChannel",
+      "tree_oid": "3474d00bfd87aae8e2cd21bb414cb01ce51aa4d7"
+    },
+    {
+      "category": "workbench-service",
+      "entries": 3,
+      "state": "unreviewed",
+      "surface": "src/vs/workbench/services/decorations",
+      "test_named_entries": 1,
+      "tree_anchor": "src/vs/workbench/services/decorations",
+      "tree_oid": "a553b3da37fe944e5a810be3dd1e8ebb9638b3d1"
+    },
+    {
+      "category": "workbench-service",
+      "entries": 8,
+      "state": "unreviewed",
+      "surface": "src/vs/workbench/services/dialogs",
+      "test_named_entries": 3,
+      "tree_anchor": "src/vs/workbench/services/dialogs",
+      "tree_oid": "2a7c4135b11ece679fb7a733161f6038123a0390"
+    },
+    {
+      "category": "workbench-service",
+      "entries": 2,
+      "state": "unreviewed",
+      "surface": "src/vs/workbench/services/driver",
+      "test_named_entries": 0,
+      "tree_anchor": "src/vs/workbench/services/driver",
+      "tree_oid": "fe5ab18d9ea6eb5eb826d8fc1da4c494033180b9"
+    },
+    {
+      "category": "workbench-service",
+      "entries": 28,
+      "state": "unreviewed",
+      "surface": "src/vs/workbench/services/editor",
+      "test_named_entries": 13,
+      "tree_anchor": "src/vs/workbench/services/editor",
+      "tree_oid": "ca0a150c546a2939cb6193b22009f815f9539f09"
+    },
+    {
+      "category": "workbench-service",
+      "entries": 2,
+      "state": "unreviewed",
+      "surface": "src/vs/workbench/services/encryption",
+      "test_named_entries": 0,
+      "tree_anchor": "src/vs/workbench/services/encryption",
+      "tree_oid": "3e358cbf7b01713369d5129e70f5beafabd105d5"
+    },
+    {
+      "category": "workbench-service",
+      "entries": 7,
+      "state": "unreviewed",
+      "surface": "src/vs/workbench/services/environment",
+      "test_named_entries": 2,
+      "tree_anchor": "src/vs/workbench/services/environment",
+      "tree_oid": "ec13fad3b97cac53eab71a6e6e9e5f6c1e3a2059"
+    },
+    {
+      "category": "workbench-service",
+      "entries": 28,
+      "state": "unreviewed",
+      "surface": "src/vs/workbench/services/extensionManagement",
+      "test_named_entries": 4,
+      "tree_anchor": "src/vs/workbench/services/extensionManagement",
+      "tree_oid": "a297cb9738671d46bd3ffe28e7a57148d5ef0d46"
+    },
+    {
+      "category": "workbench-service",
+      "entries": 3,
+      "state": "unreviewed",
+      "surface": "src/vs/workbench/services/extensionRecommendations",
+      "test_named_entries": 0,
+      "tree_anchor": "src/vs/workbench/services/extensionRecommendations",
+      "tree_oid": "cff2edd629038d7671eaed315a391870bb724ea1"
+    },
+    {
+      "category": "workbench-service",
+      "entries": 54,
+      "state": "unreviewed",
+      "surface": "src/vs/workbench/services/extensions",
+      "test_named_entries": 11,
+      "tree_anchor": "src/vs/workbench/services/extensions",
+      "tree_oid": "e4f9029b205702da1d7734b81583525ca6d42b9f"
+    },
+    {
+      "category": "workbench-service",
+      "entries": 5,
+      "state": "unreviewed",
+      "surface": "src/vs/workbench/services/files",
+      "test_named_entries": 0,
+      "tree_anchor": "src/vs/workbench/services/files",
+      "tree_oid": "dd158959c05351b84af34eccc92805a7d548134b"
+    },
+    {
+      "category": "workbench-service",
+      "entries": 2,
+      "state": "unreviewed",
+      "surface": "src/vs/workbench/services/filesConfiguration",
+      "test_named_entries": 1,
+      "tree_anchor": "src/vs/workbench/services/filesConfiguration",
+      "tree_oid": "3ce6a616025cde07d018b3e0a9c376bc9e662390"
+    },
+    {
+      "category": "workbench-service",
+      "entries": 9,
+      "state": "unreviewed",
+      "surface": "src/vs/workbench/services/github",
+      "test_named_entries": 4,
+      "tree_anchor": "src/vs/workbench/services/github",
+      "tree_oid": "c349cf5cddc54aea98624761561a4bc598dfda7c"
+    },
+    {
+      "category": "workbench-service",
+      "entries": 3,
+      "state": "unreviewed",
+      "surface": "src/vs/workbench/services/history",
+      "test_named_entries": 1,
+      "tree_anchor": "src/vs/workbench/services/history",
+      "tree_oid": "b3e7f7ae26eb1eccccc4f9a1dc37c5017b933ac2"
+    },
+    {
+      "category": "workbench-service",
+      "entries": 5,
+      "state": "unreviewed",
+      "surface": "src/vs/workbench/services/host",
+      "test_named_entries": 1,
+      "tree_anchor": "src/vs/workbench/services/host",
+      "tree_oid": "bbadcfafce94f49851f673067fe4753f01a438c4"
+    },
+    {
+      "category": "workbench-service",
+      "entries": 2,
+      "state": "unreviewed",
+      "surface": "src/vs/workbench/services/imageResize",
+      "test_named_entries": 0,
+      "tree_anchor": "src/vs/workbench/services/imageResize",
+      "tree_oid": "806dc2ff12642fe8e4d3e630dcc398ba3a0a8109"
+    },
+    {
+      "category": "workbench-service",
+      "entries": 1,
+      "state": "unreviewed",
+      "surface": "src/vs/workbench/services/inlineCompletions",
+      "test_named_entries": 0,
+      "tree_anchor": "src/vs/workbench/services/inlineCompletions",
+      "tree_oid": "4cb6f8ac763ca16f0a357b6270fb91fb6f20f3dd"
+    },
+    {
+      "category": "workbench-service",
+      "entries": 3,
+      "state": "unreviewed",
+      "surface": "src/vs/workbench/services/integrity",
+      "test_named_entries": 0,
+      "tree_anchor": "src/vs/workbench/services/integrity",
+      "tree_oid": "107c645268439cf80ef30fe8901ca09564829de9"
+    },
+    {
+      "category": "workbench-service",
+      "entries": 96,
+      "state": "unreviewed",
+      "surface": "src/vs/workbench/services/keybinding",
+      "test_named_entries": 35,
+      "tree_anchor": "src/vs/workbench/services/keybinding",
+      "tree_oid": "72519c7ee4c1da4d5c39968f2dd4ffb5ba3e0c52"
+    },
+    {
+      "category": "workbench-service",
+      "entries": 4,
+      "state": "unreviewed",
+      "surface": "src/vs/workbench/services/label",
+      "test_named_entries": 2,
+      "tree_anchor": "src/vs/workbench/services/label",
+      "tree_oid": "4516e3f1f12ccccb61716a1e3c8780b5b8732263"
+    },
+    {
+      "category": "workbench-service",
+      "entries": 1,
+      "state": "unreviewed",
+      "surface": "src/vs/workbench/services/language",
+      "test_named_entries": 0,
+      "tree_anchor": "src/vs/workbench/services/language",
+      "tree_oid": "677c10ee1520dbbc4a03c1dc2aa9dfdbfe494ab0"
+    },
+    {
+      "category": "workbench-service",
+      "entries": 5,
+      "state": "unreviewed",
+      "surface": "src/vs/workbench/services/languageDetection",
+      "test_named_entries": 0,
+      "tree_anchor": "src/vs/workbench/services/languageDetection",
+      "tree_oid": "d275d6f10693f2c9719827aa85964a5986687aff"
+    },
+    {
+      "category": "workbench-service",
+      "entries": 1,
+      "state": "unreviewed",
+      "surface": "src/vs/workbench/services/languageStatus",
+      "test_named_entries": 0,
+      "tree_anchor": "src/vs/workbench/services/languageStatus",
+      "tree_oid": "eee2143733e660b89eab6f947a51da91a87a5b3e"
+    },
+    {
+      "category": "workbench-service",
+      "entries": 2,
+      "state": "unreviewed",
+      "surface": "src/vs/workbench/services/layout",
+      "test_named_entries": 1,
+      "tree_anchor": "src/vs/workbench/services/layout",
+      "tree_oid": "6c2b8a992b2b69be362ebdb4c5ca01f63ccfadc9"
+    },
+    {
+      "category": "workbench-service",
+      "entries": 7,
+      "state": "unreviewed",
+      "surface": "src/vs/workbench/services/lifecycle",
+      "test_named_entries": 2,
+      "tree_anchor": "src/vs/workbench/services/lifecycle",
+      "tree_oid": "8bf8eabcf919637bee2594d3a5bb1eda6db8ad73"
+    },
+    {
+      "category": "workbench-service",
+      "entries": 2,
+      "state": "unreviewed",
+      "surface": "src/vs/workbench/services/localTranscription",
+      "test_named_entries": 0,
+      "tree_anchor": "src/vs/workbench/services/localTranscription",
+      "tree_oid": "8bfd2af34115cba9a1ee2fb6f2546b5a62423bf3"
+    },
+    {
+      "category": "workbench-service",
+      "entries": 4,
+      "state": "unreviewed",
+      "surface": "src/vs/workbench/services/localization",
+      "test_named_entries": 0,
+      "tree_anchor": "src/vs/workbench/services/localization",
+      "tree_oid": "b9d056df1272777b84e8642b4eebe840762cf98b"
+    },
+    {
+      "category": "workbench-service",
+      "entries": 3,
+      "state": "unreviewed",
+      "surface": "src/vs/workbench/services/log",
+      "test_named_entries": 0,
+      "tree_anchor": "src/vs/workbench/services/log",
+      "tree_oid": "a8a35a1c922ac75a1a4467c2fb018dac8d9a781a"
+    },
+    {
+      "category": "workbench-service",
+      "entries": 9,
+      "state": "unreviewed",
+      "surface": "src/vs/workbench/services/mcp",
+      "test_named_entries": 3,
+      "tree_anchor": "src/vs/workbench/services/mcp",
+      "tree_oid": "6590006351efb772b2faea11e299d82f4b8d7dd2"
+    },
+    {
+      "category": "workbench-service",
+      "entries": 1,
+      "state": "unreviewed",
+      "surface": "src/vs/workbench/services/menubar",
+      "test_named_entries": 0,
+      "tree_anchor": "src/vs/workbench/services/menubar",
+      "tree_oid": "45ff64581a6fcb17cf1f5dddd88e82b73763e515"
+    },
+    {
+      "category": "workbench-service",
+      "entries": 1,
+      "state": "unreviewed",
+      "surface": "src/vs/workbench/services/model",
+      "test_named_entries": 0,
+      "tree_anchor": "src/vs/workbench/services/model",
+      "tree_oid": "10a10be781550dd8b0a89892ae60b4d334dcc474"
+    },
+    {
+      "category": "workbench-service",
+      "entries": 1,
+      "state": "unreviewed",
+      "surface": "src/vs/workbench/services/notebook",
+      "test_named_entries": 0,
+      "tree_anchor": "src/vs/workbench/services/notebook",
+      "tree_oid": "ddf71568f1b62496437db81db9ab8bd8f3a82de1"
+    },
+    {
+      "category": "workbench-service",
+      "entries": 1,
+      "state": "unreviewed",
+      "surface": "src/vs/workbench/services/notification",
+      "test_named_entries": 0,
+      "tree_anchor": "src/vs/workbench/services/notification",
+      "tree_oid": "368f397733430d09322fc82821ae873e9499ef2a"
+    },
+    {
+      "category": "workbench-service",
+      "entries": 2,
+      "state": "unreviewed",
+      "surface": "src/vs/workbench/services/outline",
+      "test_named_entries": 0,
+      "tree_anchor": "src/vs/workbench/services/outline",
+      "tree_oid": "5f0c693027ec887827a6244f20affb40e3b622cd"
+    },
+    {
+      "category": "workbench-service",
+      "entries": 2,
+      "state": "unreviewed",
+      "surface": "src/vs/workbench/services/output",
+      "test_named_entries": 0,
+      "tree_anchor": "src/vs/workbench/services/output",
+      "tree_oid": "670d95287cd0323b4708c31d3885c4b8253ec693"
+    },
+    {
+      "category": "workbench-service",
+      "entries": 1,
+      "state": "unreviewed",
+      "surface": "src/vs/workbench/services/panecomposite",
+      "test_named_entries": 0,
+      "tree_anchor": "src/vs/workbench/services/panecomposite",
+      "tree_oid": "1c551f1dd9f05068182ab626ebbaa698c5a643d0"
+    },
+    {
+      "category": "workbench-service",
+      "entries": 4,
+      "state": "unreviewed",
+      "surface": "src/vs/workbench/services/path",
+      "test_named_entries": 1,
+      "tree_anchor": "src/vs/workbench/services/path",
+      "tree_oid": "a396bf826c272028351c9d01eaa7d65c99098aad"
+    },
+    {
+      "category": "workbench-service",
+      "entries": 14,
+      "state": "unreviewed",
+      "surface": "src/vs/workbench/services/policies",
+      "test_named_entries": 5,
+      "tree_anchor": "src/vs/workbench/services/policies",
+      "tree_oid": "4a33369698afdebaf2ec507da98b00ef84ef3566"
+    },
+    {
+      "category": "workbench-service",
+      "entries": 3,
+      "state": "unreviewed",
+      "surface": "src/vs/workbench/services/power",
+      "test_named_entries": 0,
+      "tree_anchor": "src/vs/workbench/services/power",
+      "tree_oid": "61196308627aa6d94a8a494c1e679a72ccf39dfd"
+    },
+    {
+      "category": "workbench-service",
+      "entries": 12,
+      "state": "unreviewed",
+      "surface": "src/vs/workbench/services/preferences",
+      "test_named_entries": 5,
+      "tree_anchor": "src/vs/workbench/services/preferences",
+      "tree_oid": "d7cf621f38dd22ffef0f06ac067827b6cb4f2dc8"
+    },
+    {
+      "category": "workbench-service",
+      "entries": 1,
+      "state": "unreviewed",
+      "surface": "src/vs/workbench/services/process",
+      "test_named_entries": 0,
+      "tree_anchor": "src/vs/workbench/services/process",
+      "tree_oid": "65800e12242c5452847338ae776eb76ca9ef9067"
+    },
+    {
+      "category": "workbench-service",
+      "entries": 5,
+      "state": "unreviewed",
+      "surface": "src/vs/workbench/services/progress",
+      "test_named_entries": 2,
+      "tree_anchor": "src/vs/workbench/services/progress",
+      "tree_oid": "2c63f056ecd2cb69f1e5d724c546baf7ade04200"
+    },
+    {
+      "category": "workbench-service",
+      "entries": 1,
+      "state": "unreviewed",
+      "surface": "src/vs/workbench/services/quickinput",
+      "test_named_entries": 0,
+      "tree_anchor": "src/vs/workbench/services/quickinput",
+      "tree_oid": "aea7d758fb9a09327c8e80ef49e01d8f18727167"
+    },
+    {
+      "category": "workbench-service",
+      "entries": 12,
+      "state": "unreviewed",
+      "surface": "src/vs/workbench/services/remote",
+      "test_named_entries": 2,
+      "tree_anchor": "src/vs/workbench/services/remote",
+      "tree_oid": "162568806d672bee71098850edc56e91628ce456"
+    },
+    {
+      "category": "workbench-service",
+      "entries": 2,
+      "state": "unreviewed",
+      "surface": "src/vs/workbench/services/request",
+      "test_named_entries": 0,
+      "tree_anchor": "src/vs/workbench/services/request",
+      "tree_oid": "7ba222610cb50d715c15f4025be750cb2b0742b0"
+    },
+    {
+      "category": "workbench-service",
+      "entries": 62,
+      "state": "unreviewed",
+      "surface": "src/vs/workbench/services/search",
+      "test_named_entries": 35,
+      "tree_anchor": "src/vs/workbench/services/search",
+      "tree_oid": "f1eeaa727a32567df47997e14eeebc5ffbd15007"
+    },
+    {
+      "category": "workbench-service",
+      "entries": 2,
+      "state": "unreviewed",
+      "surface": "src/vs/workbench/services/secrets",
+      "test_named_entries": 0,
+      "tree_anchor": "src/vs/workbench/services/secrets",
+      "tree_oid": "de8055c7ce584d049c7ca1c41f6ab9c5762eae14"
+    },
+    {
+      "category": "workbench-service",
+      "entries": 31,
+      "state": "unreviewed",
+      "surface": "src/vs/workbench/services/sessions",
+      "test_named_entries": 8,
+      "tree_anchor": "src/vs/workbench/services/sessions",
+      "tree_oid": "6c935c9709e132e1a993166180947b414f1c62f7"
+    },
+    {
+      "category": "workbench-service",
+      "entries": 1,
+      "state": "unreviewed",
+      "surface": "src/vs/workbench/services/sharedProcess",
+      "test_named_entries": 0,
+      "tree_anchor": "src/vs/workbench/services/sharedProcess",
+      "tree_oid": "ee102cb45caaf69e35f7b0073575f58f258be6d2"
+    },
+    {
+      "category": "workbench-service",
+      "entries": 1,
+      "state": "unreviewed",
+      "surface": "src/vs/workbench/services/statusbar",
+      "test_named_entries": 0,
+      "tree_anchor": "src/vs/workbench/services/statusbar",
+      "tree_oid": "5d16ba738e0694c26cd61b616ff1b72a82ec4c1b"
+    },
+    {
+      "category": "workbench-service",
+      "entries": 3,
+      "state": "unreviewed",
+      "surface": "src/vs/workbench/services/storage",
+      "test_named_entries": 1,
+      "tree_anchor": "src/vs/workbench/services/storage",
+      "tree_oid": "01ec5305609d15dc2b338115df73641d79ce15e7"
+    },
+    {
+      "category": "workbench-service",
+      "entries": 6,
+      "state": "unreviewed",
+      "surface": "src/vs/workbench/services/suggest",
+      "test_named_entries": 0,
+      "tree_anchor": "src/vs/workbench/services/suggest",
+      "tree_oid": "5c56fb2362ecbe51bee1966a1a8a398725572c3a"
+    },
+    {
+      "category": "workbench-service",
+      "entries": 7,
+      "state": "unreviewed",
+      "surface": "src/vs/workbench/services/telemetry",
+      "test_named_entries": 2,
+      "tree_anchor": "src/vs/workbench/services/telemetry",
+      "tree_oid": "387ef1404b47da748c5cade0ac82d9bf9d526b1d"
+    },
+    {
+      "category": "workbench-service",
+      "entries": 1,
+      "state": "unreviewed",
+      "surface": "src/vs/workbench/services/terminal",
+      "test_named_entries": 0,
+      "tree_anchor": "src/vs/workbench/services/terminal",
+      "tree_oid": "6d8e506ef567766c676067f6972389ab21888b6b"
+    },
+    {
+      "category": "workbench-service",
+      "entries": 19,
+      "state": "unreviewed",
+      "surface": "src/vs/workbench/services/textMate",
+      "test_named_entries": 1,
+      "tree_anchor": "src/vs/workbench/services/textMate",
+      "tree_oid": "57171189eac548326e76cbf8a8d72af6c0ae054a"
+    },
+    {
+      "category": "workbench-service",
+      "entries": 40,
+      "state": "unreviewed",
+      "surface": "src/vs/workbench/services/textfile",
+      "test_named_entries": 31,
+      "tree_anchor": "src/vs/workbench/services/textfile",
+      "tree_oid": "643d760a3621fe645426aa0b259c331c0fce6542"
+    },
+    {
+      "category": "workbench-service",
+      "entries": 2,
+      "state": "unreviewed",
+      "surface": "src/vs/workbench/services/textmodelResolver",
+      "test_named_entries": 1,
+      "tree_anchor": "src/vs/workbench/services/textmodelResolver",
+      "tree_oid": "93930c28372e0497d40e6f02594a5453d8b45c06"
+    },
+    {
+      "category": "workbench-service",
+      "entries": 1,
+      "state": "unreviewed",
+      "surface": "src/vs/workbench/services/textresourceProperties",
+      "test_named_entries": 0,
+      "tree_anchor": "src/vs/workbench/services/textresourceProperties",
+      "tree_oid": "b2966979e1479991867148bc2498adf063025888"
+    },
+    {
+      "category": "workbench-service",
+      "entries": 34,
+      "state": "unreviewed",
+      "surface": "src/vs/workbench/services/themes",
+      "test_named_entries": 8,
+      "tree_anchor": "src/vs/workbench/services/themes",
+      "tree_oid": "119ded402db1a1035c5abb2b19d0d2c4cad14a5d"
+    },
+    {
+      "category": "workbench-service",
+      "entries": 2,
+      "state": "unreviewed",
+      "surface": "src/vs/workbench/services/timer",
+      "test_named_entries": 0,
+      "tree_anchor": "src/vs/workbench/services/timer",
+      "tree_oid": "6ecad13e24968af66e10e873e8dc38d9b8f558d8"
+    },
+    {
+      "category": "workbench-service",
+      "entries": 2,
+      "state": "unreviewed",
+      "surface": "src/vs/workbench/services/title",
+      "test_named_entries": 0,
+      "tree_anchor": "src/vs/workbench/services/title",
+      "tree_oid": "77ca340af7882896f2679d7c89b18fcb804f4c29"
+    },
+    {
+      "category": "workbench-service",
+      "entries": 3,
+      "state": "unreviewed",
+      "surface": "src/vs/workbench/services/treeSitter",
+      "test_named_entries": 0,
+      "tree_anchor": "src/vs/workbench/services/treeSitter",
+      "tree_oid": "20e4b18f70bda05bbb036736518d6206647c377a"
+    },
+    {
+      "category": "workbench-service",
+      "entries": 2,
+      "state": "unreviewed",
+      "surface": "src/vs/workbench/services/tunnel",
+      "test_named_entries": 0,
+      "tree_anchor": "src/vs/workbench/services/tunnel",
+      "tree_oid": "839c22e96542ad5ed3cc02147a8eca468569aa75"
+    },
+    {
+      "category": "workbench-service",
+      "entries": 7,
+      "state": "unreviewed",
+      "surface": "src/vs/workbench/services/untitled",
+      "test_named_entries": 2,
+      "tree_anchor": "src/vs/workbench/services/untitled",
+      "tree_oid": "3c38a2ba67bac1481933562692fe9ed4322aa308"
+    },
+    {
+      "category": "workbench-service",
+      "entries": 2,
+      "state": "unreviewed",
+      "surface": "src/vs/workbench/services/update",
+      "test_named_entries": 0,
+      "tree_anchor": "src/vs/workbench/services/update",
+      "tree_oid": "7c2c85d900f4fa9dbf93d6a7739c3e9ff546e36c"
+    },
+    {
+      "category": "workbench-service",
+      "entries": 3,
+      "state": "unreviewed",
+      "surface": "src/vs/workbench/services/url",
+      "test_named_entries": 1,
+      "tree_anchor": "src/vs/workbench/services/url",
+      "tree_oid": "ba44d865fe5d3757e8b21824541f7fae042ec240"
+    },
+    {
+      "category": "workbench-service",
+      "entries": 6,
+      "state": "unreviewed",
+      "surface": "src/vs/workbench/services/userActivity",
+      "test_named_entries": 2,
+      "tree_anchor": "src/vs/workbench/services/userActivity",
+      "tree_oid": "b6db82772883725f6d5de70d1905229ec2bb0c4e"
+    },
+    {
+      "category": "workbench-service",
+      "entries": 3,
+      "state": "unreviewed",
+      "surface": "src/vs/workbench/services/userAttention",
+      "test_named_entries": 1,
+      "tree_anchor": "src/vs/workbench/services/userAttention",
+      "tree_oid": "b47d4f5e7b7a0eb1ab15749a269984a2da3dff63"
+    },
+    {
+      "category": "workbench-service",
+      "entries": 1,
+      "state": "unreviewed",
+      "surface": "src/vs/workbench/services/userData",
+      "test_named_entries": 0,
+      "tree_anchor": "src/vs/workbench/services/userData",
+      "tree_oid": "b71c92e41ecbbc4f5b79ac01c47128e90f656fb6"
+    },
+    {
+      "category": "workbench-service",
+      "entries": 23,
+      "state": "unreviewed",
+      "surface": "src/vs/workbench/services/userDataProfile",
+      "test_named_entries": 3,
+      "tree_anchor": "src/vs/workbench/services/userDataProfile",
+      "tree_oid": "59c2d30b090d9d44d9e0b670db0573df83767e1b"
+    },
+    {
+      "category": "workbench-service",
+      "entries": 8,
+      "state": "unreviewed",
+      "surface": "src/vs/workbench/services/userDataSync",
+      "test_named_entries": 0,
+      "tree_anchor": "src/vs/workbench/services/userDataSync",
+      "tree_oid": "c287b8443abaca4d4537edfb51db828256876f07"
+    },
+    {
+      "category": "workbench-service",
+      "entries": 1,
+      "state": "unreviewed",
+      "surface": "src/vs/workbench/services/utilityProcess",
+      "test_named_entries": 0,
+      "tree_anchor": "src/vs/workbench/services/utilityProcess",
+      "tree_oid": "c1ac38e2936aaf06825d7a75cffbff2687d20ac0"
+    },
+    {
+      "category": "workbench-service",
+      "entries": 7,
+      "state": "unreviewed",
+      "surface": "src/vs/workbench/services/views",
+      "test_named_entries": 3,
+      "tree_anchor": "src/vs/workbench/services/views",
+      "tree_oid": "366d2bdd34714bbe2e01f7ba4a9c5475df1fbf34"
+    },
+    {
+      "category": "workbench-service",
+      "entries": 42,
+      "state": "unreviewed",
+      "surface": "src/vs/workbench/services/workingCopy",
+      "test_named_entries": 16,
+      "tree_anchor": "src/vs/workbench/services/workingCopy",
+      "tree_oid": "2e2f35f14922ccada9e5ddcfcb178a79279498b2"
+    },
+    {
+      "category": "workbench-service",
+      "entries": 20,
+      "state": "unreviewed",
+      "surface": "src/vs/workbench/services/workspaces",
+      "test_named_entries": 5,
+      "tree_anchor": "src/vs/workbench/services/workspaces",
+      "tree_oid": "e7bf1152bf398df967fda13e231d1474ce064ded"
+    }
+  ],
+  "notes": [
+    "Counts are tracked Git entries, not features, test totals or implementation coverage.",
+    "Every non-tree entry has exactly one source group, including unknown roots, test infrastructure and docs.",
+    "Each group requires triage against runtime behavior and inventories; proprietary distribution differences are not silently excluded."
+  ],
+  "schema": 1,
+  "status": "discovery-only-unreviewed",
+  "tracked_non_tree_entries": 21763,
+  "tree": "e0f755e2aee336196145225f756bd031fcbe97b7"
+}

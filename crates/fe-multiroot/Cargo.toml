@@ -1,0 +1,16 @@
+[package]
+name = "fe-multiroot"
+version = "0.1.0"
+edition = "2021"
+publish = false
+description = "Explicit selection and local multi-root workspace routing for Fe Code"
+
+[dependencies]
+fe-settings = { path = "../fe-settings" }
+serde_json = "1"
+
+[target.'cfg(unix)'.dependencies]
+rustix = { version = "1.1", features = ["fs"] }
+
+[dev-dependencies]
+tempfile = "3"

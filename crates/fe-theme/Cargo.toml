@@ -1,0 +1,10 @@
+[package]
+name = "fe-theme"
+version = "0.1.0"
+edition = "2021"
+publish = false
+description = "Fe Code's bundled Code OSS theme inheritance and palette resolver"
+
+[dependencies]
+fe-settings = { path = "../fe-settings" }
+serde_json = { version = "1", features = ["preserve_order"] }

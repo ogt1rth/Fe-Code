@@ -1,0 +1,171 @@
+{
+  "schema": 1,
+  "pin": "37fc5ba5256bac94e4b5be1c9a0d8c2d7d1e9d6d",
+  "cases": [
+    {
+      "caseId": "quick-open-basic",
+      "source": {
+        "path": "src/vs/workbench/browser/actions/quickAccessActions.ts",
+        "blob": "92258bdd1c8613e1eb5800298313b4e0e0edba55",
+        "kind": "command",
+        "id": "workbench.action.quickOpen",
+        "line": 127,
+        "via": "registerAction2"
+      },
+      "status": "partial",
+      "feRef": "85d868c",
+      "acceptance": "Open a seeded workspace, invoke Quick Open, type a unique basename, select it, then cancel another invocation; compare opened URI, selected row, focus and empty-state behavior.",
+      "assessment": "Native bounded fuzzy Quick Open and >/: provider switching were tested. Full upstream ranking, history, provider resolution and command identity have not been compared."
+    },
+    {
+      "caseId": "git-stage-selection",
+      "source": {
+        "path": "extensions/git/package.json",
+        "blob": "8c43e249f1e79bcab2f4927b25c841a934fc0d4d",
+        "kind": "command",
+        "id": "git.stage",
+        "line": 179,
+        "via": "contributes.commands"
+      },
+      "status": "partial",
+      "feRef": "165d9a2",
+      "acceptance": "Stage exactly one modified file from Source Control; compare index diff, neighboring file status, focus and failure when repository ownership changes.",
+      "assessment": "Fe has scoped Git status/diff/stage/unstage with identity checks. This does not establish the built-in Git extension command surface or matching all SCM UI behaviors."
+    },
+    {
+      "caseId": "git-switch-branch",
+      "source": {
+        "path": "extensions/git/package.json",
+        "blob": "8c43e249f1e79bcab2f4927b25c841a934fc0d4d",
+        "kind": "command",
+        "id": "git.checkout",
+        "line": 482,
+        "via": "contributes.commands"
+      },
+      "status": "known-gap",
+      "feRef": "165d9a2",
+      "acceptance": "In a disposable synthetic repo, explicitly choose another existing local branch; compare picker state, resulting HEAD and refusal on conflicts.",
+      "assessment": "Verified Fe SCM scope explicitly omitted checkout/branch operations at this checkpoint."
+    },
+    {
+      "caseId": "action-start-debug-session",
+      "source": {
+        "path": "src/vs/workbench/contrib/debug/browser/debugCommands.ts",
+        "blob": "acbab63cd176f0b62fc5e47786a4e58d7e7339d3",
+        "kind": "command",
+        "id": "debug.startFromConfig",
+        "line": 708,
+        "via": "CommandsRegistry.registerCommand"
+      },
+      "status": "known-gap",
+      "feRef": "85d868c",
+      "acceptance": "For an explicitly trusted synthetic project, compare adapter launch, stopped event, stack, continue/exit and termination. No user workspace or implicit executable is part of this test.",
+      "assessment": "A controlled protocol fixture passed. Starting and stopping a real user-approved target through an actual selected adapter had not been demonstrated."
+    },
+    {
+      "caseId": "execute-selected-task",
+      "source": {
+        "path": "src/vs/workbench/contrib/tasks/browser/abstractTaskService.ts",
+        "blob": "3731c8fc6f3d29f5de1adb4c89e133f9717bf4d6",
+        "kind": "command",
+        "id": "workbench.action.tasks.runTask",
+        "line": 591,
+        "via": "CommandsRegistry.registerCommand"
+      },
+      "status": "known-gap",
+      "feRef": "85d868c",
+      "acceptance": "Select a harmless fixture task explicitly, observe its terminal output and exit, and cancel a second task; never run unapproved project tasks.",
+      "assessment": "The last verified Fe baseline did not have an end-to-end task runner; the real interactive terminal is insufficient evidence."
+    },
+    {
+      "caseId": "install-local-extension",
+      "source": {
+        "path": "src/vs/workbench/contrib/extensions/browser/extensions.contribution.ts",
+        "blob": "318a83fa7073bca869b363bd19fd56611bfdde88",
+        "kind": "command",
+        "id": "workbench.extensions.installExtension",
+        "line": 417,
+        "via": "CommandsRegistry.registerCommand"
+      },
+      "status": "known-gap",
+      "feRef": "85d868c",
+      "acceptance": "Install a local, controlled test extension with permission, confirm a contributed command activates and runs, then uninstall; compare trust and error paths.",
+      "assessment": "Selected-package manifest inventory existed, not an installed, activating extension host. Marketplace licensing and vendor-only services remain separate."
+    },
+    {
+      "caseId": "explorer-collapse-all",
+      "source": {
+        "path": "src/vs/workbench/contrib/files/browser/views/explorerView.ts",
+        "blob": "26ce89909d09d2873fb232fb1e0fe73435c88b3e",
+        "kind": "command",
+        "id": "workbench.files.action.collapseExplorerFolders",
+        "line": 1259,
+        "via": "registerAction2"
+      },
+      "status": "untested",
+      "feRef": "85d868c",
+      "acceptance": "Expand multiple nested folders and select a child, invoke Collapse Folders in Explorer, compare tree expansion, selection, focus and restoration.",
+      "assessment": "Per-node keyboard collapse/expand passed in Fe. The upstream whole-tree toolbar/command action has not been established by that test."
+    },
+    {
+      "caseId": "autosave-setting-after-delay",
+      "source": {
+        "path": "src/vs/workbench/contrib/files/browser/files.contribution.ts",
+        "blob": "703b96e3e5b2f41cf1f2b8d6eca8cb23d38070e3",
+        "kind": "setting",
+        "id": "files.autoSave",
+        "line": 283,
+        "via": "*.registerConfiguration"
+      },
+      "status": "untested",
+      "feRef": "85d868c",
+      "acceptance": "In a disposable scoped workspace, set afterDelay with a controlled delay and compare dirty state and persisted bytes after edits, disable and compare again.",
+      "assessment": "Explicit dirty/save/conflict handling passed. It is not a test of configurable delayed autosave."
+    },
+    {
+      "caseId": "notebook-find",
+      "source": {
+        "path": "src/vs/workbench/contrib/notebook/browser/contrib/find/notebookFind.ts",
+        "blob": "badde4df76b8646a723e68939c43d92c098d4d9c",
+        "kind": "command",
+        "id": "notebook.find",
+        "line": 63,
+        "via": "registerAction2"
+      },
+      "status": "untested",
+      "feRef": "85d868c",
+      "acceptance": "Open an explicitly authorized synthetic notebook and compare query across code/markdown cells, active match, selection and Escape behavior.",
+      "assessment": "No notebook find behavior test in the supplied Fe evidence; ordinary text find does not count."
+    },
+    {
+      "caseId": "switch-profile",
+      "source": {
+        "path": "src/vs/workbench/contrib/userDataProfile/browser/userDataProfile.ts",
+        "blob": "4f071ed670b23c544b46df3b5dfe2dbcd2c449ed",
+        "kind": "command",
+        "id": "workbench.profiles.actions.switchProfile",
+        "line": 327,
+        "via": "registerAction2"
+      },
+      "status": "untested",
+      "feRef": "85d868c",
+      "acceptance": "Switch between two disposable isolated profiles with distinguishable settings and verify the active profile, preserved workspace and scoped settings.",
+      "assessment": "Per-file settings are not evidence of VS Code profile switching."
+    },
+    {
+      "caseId": "open-settings-json",
+      "source": {
+        "path": "src/vs/workbench/contrib/preferences/browser/preferences.contribution.ts",
+        "blob": "7ccc7e5ba6e04dde2b8802fc9c68e9db1520245f",
+        "kind": "command",
+        "id": "workbench.action.openSettingsJson",
+        "line": 274,
+        "via": "registerAction2"
+      },
+      "status": "untested",
+      "feRef": "85d868c",
+      "acceptance": "Run the user Settings JSON command for an isolated temporary profile; verify editor URI, keyboard focus, edit/save behavior and effective configuration.",
+      "assessment": "Fe applies some settings (for example line height); no matched command-to-settings-document test is recorded."
+    }
+  ]
+}

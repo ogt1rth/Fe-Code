@@ -1,0 +1,69 @@
+[package]
+name = "fe-code"
+version = "0.1.0"
+edition = "2021"
+publish = false
+
+[dependencies]
+unicode-normalization="=0.1.26"
+fe-textmate = {path = "../fe-textmate"}
+fe-multiroot = { path = "../fe-multiroot" }
+eframe = { version = "=0.29.1", default-features = false, features = ["default_fonts", "glow", "x11", "wayland"] }
+rfd = "=0.15.4"
+tempfile = "3"
+fe-buffer = { path = "../fe-buffer" }
+fe-workspace = { path = "../fe-workspace" }
+
+fe-syntax = { path = "../fe-syntax" }
+fe-scm = { path = "../fe-scm" }
+fe-scm-write={path="../fe-scm-write"}
+fe-files = { path = "../fe-files" }
+fe-quickopen = { path = "../fe-quickopen" }
+fe-settings = { path = "../fe-settings" }
+ttf-parser = "=0.25.1"
+fe-keybindings = { path = "../fe-keybindings" }
+fe-ui-layout = { path = "../fe-ui-layout" }
+fe-viewport = { path = "../fe-viewport" }
+
+fe-session = { path = "../fe-session" }
+fe-lsp = { path = "../fe-lsp" }
+
+fe-terminal = { path = "../fe-terminal" }
+fe-dap = { path = "../fe-dap" }
+fe-agent = { path = "../fe-agent" }
+
+fe-extensions = { path = "../fe-extensions" }
+fe-marketplace = { path = "../fe-marketplace" }
+
+fe-watch = { path = "../fe-watch" }
+
+fe-find = { path = "../fe-find" }
+
+fe-editing = { path = "../fe-editing" }
+
+fe-theme = { path = "../fe-theme" }
+
+fe-problems = { path = "../fe-problems" }
+fe-snippets={path="../fe-snippets"}
+fe-selection={path="../fe-selection"}
+fe-navigation={path="../fe-navigation"}
+fe-outline={path="../fe-outline"}
+
+fe-editor-groups={path="../fe-editor-groups"}
+
+[dev-dependencies]
+git2 = { version = "=0.22.0", default-features = false }
+
+[features]
+native-grammar-static = ["fe-textmate/native-onig-static"]
+gui-smoke = []
+debug-fixture = []
+
+[[example]]
+name = "engine-sample"
+path = "../../tools/bench/engine_sample.rs"
+
+[target.'cfg(target_os = "macos")'.dependencies]
+objc2 = "=0.5.3"
+objc2-app-kit = { version = "=0.2.2", default-features = false, features = ["NSApplication", "NSMenu", "NSMenuItem", "NSEvent", "NSResponder"] }
+objc2-foundation = { version = "=0.2.2", default-features = false, features = ["NSObject", "NSString"] }

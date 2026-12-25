@@ -1,0 +1,114 @@
+name: Native Rust CI
+
+"on":
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+env:
+  CARGO_TERM_COLOR: always
+  CARGO_BUILD_JOBS: "2"
+  CARGO_INCREMENTAL: "0"
+  CARGO_PROFILE_DEV_DEBUG: "0"
+  CARGO_PROFILE_TEST_DEBUG: "0"
+
+jobs:
+  macos-native:
+    name: ${{ matrix.label }}
+    runs-on: ${{ matrix.runner }}
+    timeout-minutes: 60
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - label: macOS Intel (x86_64)
+            runner: macos-15-intel
+          - label: macOS Apple Silicon (experimental)
+            runner: macos-15
+    steps:
+      - name: Preserve committed file bytes on checkout
+        run: git config --global core.autocrlf false
+
+      - name: Checkout
+        # Official actions/checkout v7.0.1, immutable release commit.
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+          fetch-depth: 1
+          submodules: false
+          lfs: false
+
+      - name: Install pinned Rust and Clippy
+        run: rustup toolchain install 1.94.0 --profile minimal --component clippy
+
+      - name: Record toolchain and architecture
+        run: rustup run 1.94.0 rustc -Vv
+
+      # No native-grammar-static, GUI smoke or real-provider features:
+      # this exercises the default portable tokenizer and native application.
+      - name: Build actual editor binary
+        run: cargo +1.94.0 build --locked -p fe-code --bin fe-code
+
+      - name: Workspace tests
+        run: cargo +1.94.0 test --locked --workspace
+
+      - name: Headless viewport contracts
+        run: cargo +1.94.0 test --locked -p fe-code --example engine-sample headless_contract
+
+      # The feature-gated lifecycle fixtures launch only self-authored test
+      # executables. Keep them explicit on macOS, not an ignored-test sweep.
+      - name: macOS synthetic LSP child fixtures
+        if: runner.os == 'macOS'
+        run: cargo +1.94.0 test --locked -p fe-lsp --features fixture-server
+
+      - name: macOS synthetic DAP child fixtures
+        if: runner.os == 'macOS'
+        run: cargo +1.94.0 test --locked -p fe-dap --features fixture-adapter -- --test-threads=1
+
+      - name: Strict Clippy
+        run: cargo +1.94.0 clippy --locked --workspace --all-targets -- -D warnings
+
+  windows-core:
+    name: Windows x64 (experimental core only)
+    runs-on: windows-2025
+    timeout-minutes: 45
+    steps:
+      - name: Preserve committed file bytes on checkout
+        run: git config --global core.autocrlf false
+
+      - name: Checkout
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+          fetch-depth: 1
+          submodules: false
+          lfs: false
+
+      - name: Install pinned Rust and Clippy
+        run: rustup toolchain install 1.94.0 --profile minimal --component clippy
+
+      - name: Record toolchain and architecture
+        run: rustup run 1.94.0 rustc -Vv
+
+      # The complete app is not Windows-ready (Unix-only storage, watcher,
+      # terminal and other platform bindings). Test selected engine crates
+      # without building fe-code or fe-settings or implying a Windows IDE.
+      - name: Core engine compilation and tests
+        run: >-
+          cargo +1.94.0 test --locked
+          -p fe-buffer -p fe-editing -p fe-find -p fe-viewport
+          -p fe-ui-layout -p fe-selection -p fe-navigation
+          -p fe-keybindings -p fe-syntax
+
+      - name: Strict core Clippy
+        run: >-
+          cargo +1.94.0 clippy --locked --all-targets
+          -p fe-buffer -p fe-editing -p fe-find -p fe-viewport
+          -p fe-ui-layout -p fe-selection -p fe-navigation
+          -p fe-keybindings -p fe-syntax
+          -- -D warnings

@@ -1,0 +1,10 @@
+[package]
+name = "fe-selection"
+version = "0.1.0"
+edition = "2021"
+publish = false
+description = "Checked multi-cursor state and grouped native edits"
+
+[dependencies]
+fe-buffer = { path = "../fe-buffer" }
+fe-find = { path = "../fe-find" }

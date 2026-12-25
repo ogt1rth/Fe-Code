@@ -1,0 +1,15 @@
+[package]
+name = "fe-settings"
+version = "0.1.0"
+edition = "2021"
+publish = false
+description = "Fe Code's typed local JSONC settings registry"
+
+[dependencies]
+serde_json = { version = "1", features = ["preserve_order"] }
+
+[target.'cfg(unix)'.dependencies]
+rustix = { version = "1.1", features = ["fs"] }
+
+[dev-dependencies]
+tempfile = "3"

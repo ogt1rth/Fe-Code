@@ -1,0 +1,11 @@
+[workspace]
+members = ["crates/fe-app","crates/fe-agent","crates/fe-buffer","crates/fe-workspace","crates/fe-lsp","crates/fe-scm","crates/fe-syntax","crates/fe-viewport","crates/fe-ui-layout","crates/fe-keybindings","crates/fe-settings","crates/fe-files","crates/fe-quickopen","crates/fe-session","crates/fe-terminal","crates/fe-extensions","crates/fe-watch","crates/fe-find","crates/fe-editing","crates/fe-theme","crates/fe-problems","crates/fe-snippets","crates/fe-selection","crates/fe-outline","crates/fe-scm-write","crates/fe-marketplace","crates/fe-navigation","crates/fe-editor-groups","crates/fe-multiroot","crates/fe-textmate","crates/fe-dap"]
+exclude = ["crates/fe-epaint-port"]
+resolver = "2"
+
+[patch.crates-io]
+epaint = { path = "crates/fe-epaint-port" }
+
+[profile.release]
+lto = "thin"
+strip = "debuginfo"

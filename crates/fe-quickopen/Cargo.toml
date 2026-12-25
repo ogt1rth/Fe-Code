@@ -1,0 +1,9 @@
+[package]
+name = "fe-quickopen"
+version = "0.1.0"
+edition = "2021"
+publish = false
+description = "Bounded Code - OSS-derived quick open and command filtering"
+
+[dependencies]
+unicode-normalization = "0.1"

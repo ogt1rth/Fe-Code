@@ -1,0 +1,46 @@
+epaint 0.29.1: native text tab-advance adaptation for Fe Code
+
+Upstream crate license: MIT OR Apache-2.0 (exact published Cargo.toml)
+Upstream source commit from published .cargo_vcs_info.json:
+fe368bacc4a15697e347607e73a56c0299b3d42d (crates/epaint)
+Crates.io published source archive: epaint-0.29.1.crate
+SHA-256 a32af8da821bd4f43f2c137e295459ee2e1661d87ca8779dfa0eaf45d870e20f
+Matches exact Fe Code lockfile registry checksum before the patch.
+
+The published archive does not include the two repository license files.
+Exact corresponding repository licenses retained from the pinned source commit:
+https://raw.githubusercontent.com/emilk/egui/fe368bacc4a15697e347607e73a56c0299b3d42d/LICENSE-MIT
+SHA-256 95ca92f5f8ea5231f1580b3a2a799e8260af3114b900e1def5355a7f44bcf60c
+https://raw.githubusercontent.com/emilk/egui/fe368bacc4a15697e347607e73a56c0299b3d42d/LICENSE-APACHE
+SHA-256 8173d5c29b4f956d532781d2b86e4e30f83e6b7878dce18c919451d6ba707c90
+
+Fe Code modified these two upstream files only:
+* src/text/text_layout_types.rs: optional default-empty byte-offset tab cell overrides,
+  included in LayoutJob equality/hash and serde defaults.
+* src/text/text_layout.rs: consume the override during native layout before wrapping,
+  using the active font's native rounded space advance. Preserve glyph character,
+  byte offsets, section ID, style, UV, y metrics and the remaining native path.
+No font data, global font setting, native graphics backend, or crate feature changed.
+Diff SHA-256 906c41c9679ceffcfebbfe881016532e49cae1cc7e26a4c4b5ddbfb16e8a94f2
+
+Fe source helper and native layout/interaction tests:
+crates/fe-app/src/tab_geometry.rs
+SHA-256 310f9886cac8314f05913b79c3f578ae94022f3be33292c035e1111c57a995ac
+Code-OSS pinned viewLineRenderer.ts and strings.ts logic, MIT attribution in source.
+
+Prototype validated in a private, isolated egui 0.29.1 test workspace, native
+x86_64 Darwin rustc 1.94.0 (commit 4a4ef493e3a1488c6e321570238084b38948f6db),
+Cargo 1.94.0 (85eff7c80). Host dependencies match exact Fe lock except the local
+patched epaint; harness-only wasm-target entries differ (not compiled).
+Seven tests passed; strict harness all-target Clippy passed. Test log SHA-256
+30db01a649085fdd0a2a67ef4be8a2fb406315a676e49f60d9195ec78109c072
+Clippy log SHA-256
+809a1fe6291fc729c7be8fcc7c57bd13198d14a88d28d7e6ca49670261738a4c
+This is not the integrated workspace or release artifact gate. Actual native
+screen pixels, GPU performance, complete bidi/grapheme shaping, bare CR native
+visual line splits, faux indentation and injected content are outside scope.
+
+Initial public source import: the same two modified text layout files also
+carry explicit comment-only modification headers. The recorded functional
+diff/hash above refers to the prior implementation checkpoint before those
+notice-only headers; upstream license files remain unchanged.

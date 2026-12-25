@@ -1,0 +1,20 @@
+[package]
+name = "fe-workspace"
+version = "0.1.0"
+edition = "2021"
+publish = false
+
+[target.'cfg(unix)'.dependencies]
+rustix = { version = "1.1", features = ["fs"] }
+
+[dependencies]
+fe-buffer = { path = "../fe-buffer" }
+fe-quickopen = { path = "../fe-quickopen" }
+fe-find = { path = "../fe-find" }
+globset = "0.4"
+ignore = "0.4"
+regex = "1.13"
+memchr = "=2.8.4"
+
+[dev-dependencies]
+tempfile = "3"

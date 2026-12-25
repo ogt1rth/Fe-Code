@@ -1,0 +1,7 @@
+/target/
+/dist/
+.DS_Store
+
+# Python verifier and benchmark bytecode
+__pycache__/
+*.py[cod]

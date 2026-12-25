@@ -1,0 +1,59 @@
+v24.24.0
+rustc 1.94.0 (4a4ef493e 2026-03-02)
+binary: rustc
+commit-hash: 4a4ef493e3a1488c6e321570238084b38948f6db
+commit-date: 2026-03-02
+host: x86_64-unknown-linux-gnu
+release: 1.94.0
+LLVM version: 21.1.8
+{"upstream":"37fc5ba5256bac94e4b5be1c9a0d8c2d7d1e9d6d","upstreamTests":22,"upstreamCommandInvocations":26,"extraCases":14,"total":40}
+Verifier self-test passed: 1 schema control + 7 rejected controls, not Fe Code evidence
+rustc 1.94.0 (4a4ef493e 2026-03-02)
+
+running 41 tests
+test case_01 ... ok
+test case_02 ... ok
+test case_03 ... ok
+test case_04 ... ok
+test case_05 ... ok
+test case_06 ... ok
+test case_07 ... ok
+test case_08 ... ok
+test case_09 ... ok
+test case_10 ... ok
+test case_11 ... ok
+test case_12 ... ok
+test case_13 ... ok
+test case_14 ... ok
+test case_15 ... ok
+test case_16 ... ok
+test case_17 ... ok
+test case_18 ... ok
+test case_19 ... ok
+test case_20 ... ok
+test case_21 ... ok
+test case_22 ... ok
+test case_23 ... ok
+test case_24 ... ok
+test case_25 ... ok
+test case_26 ... ok
+test case_27 ... ok
+test case_28 ... ok
+test case_29 ... ok
+test case_30 ... ok
+test case_31 ... ok
+test case_32 ... ok
+test case_33 ... ok
+test case_34 ... ok
+test case_35 ... ok
+test case_36 ... ok
+test case_37 ... ok
+test case_38 ... ok
+test case_39 ... ok
+test case_40 ... ok
+test refuses_invalid_inputs_and_budget ... ok
+
+test result: ok. 41 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+
+rustfmt --check PASS

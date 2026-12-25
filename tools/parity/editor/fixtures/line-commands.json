@@ -1,0 +1,1135 @@
+{
+  "schema": 1,
+  "upstream": "37fc5ba5256bac94e4b5be1c9a0d8c2d7d1e9d6d",
+  "positionEncoding": "one-based [anchorLine,anchorUTF16Column,activeLine,activeUTF16Column]",
+  "model": "pinned upstream action bodies plus bounded fixture-model adapter; null selection means editor-delegated",
+  "upstreamTests": 22,
+  "upstreamCommandInvocations": 26,
+  "additionalCommandInvocations": 14,
+  "cases": [
+    {
+      "id": "case-1",
+      "name": "reverses lines",
+      "command": "editor.action.reverseLines",
+      "text": "alice\nbob\ncharlie",
+      "selections": [
+        [
+          1,
+          1,
+          1,
+          1
+        ]
+      ],
+      "eol": "\n",
+      "expectedText": "charlie\nbob\nalice",
+      "expectedSelections": [
+        [
+          3,
+          1,
+          3,
+          1
+        ]
+      ],
+      "explicitUndoStops": 2
+    },
+    {
+      "id": "case-2",
+      "name": "excludes empty last line",
+      "command": "editor.action.reverseLines",
+      "text": "alice\nbob\ncharlie\n",
+      "selections": [
+        [
+          1,
+          1,
+          1,
+          1
+        ]
+      ],
+      "eol": "\n",
+      "expectedText": "charlie\nbob\nalice\n",
+      "expectedSelections": [
+        [
+          3,
+          1,
+          3,
+          1
+        ]
+      ],
+      "explicitUndoStops": 2
+    },
+    {
+      "id": "case-3",
+      "name": "updates cursor",
+      "command": "editor.action.reverseLines",
+      "text": "alice\nbob\ncharlie",
+      "selections": [
+        [
+          3,
+          3,
+          3,
+          3
+        ]
+      ],
+      "eol": "\n",
+      "expectedText": "charlie\nbob\nalice",
+      "expectedSelections": [
+        [
+          1,
+          3,
+          1,
+          3
+        ]
+      ],
+      "explicitUndoStops": 2
+    },
+    {
+      "id": "case-4",
+      "name": "preserves cursor on empty last line",
+      "command": "editor.action.reverseLines",
+      "text": "alice\nbob\ncharlie\n",
+      "selections": [
+        [
+          4,
+          1,
+          4,
+          1
+        ]
+      ],
+      "eol": "\n",
+      "expectedText": "charlie\nbob\nalice\n",
+      "expectedSelections": [
+        [
+          4,
+          1,
+          4,
+          1
+        ]
+      ],
+      "explicitUndoStops": 2
+    },
+    {
+      "id": "case-5",
+      "name": "does not duplicate a line when another cursor is on the empty last line",
+      "command": "editor.action.reverseLines",
+      "text": "alice\nbob\ncharlie\n",
+      "selections": [
+        [
+          1,
+          1,
+          2,
+          4
+        ],
+        [
+          4,
+          1,
+          4,
+          1
+        ]
+      ],
+      "eol": "\n",
+      "expectedText": "bob\nalice\ncharlie\n",
+      "expectedSelections": [
+        [
+          2,
+          1,
+          1,
+          4
+        ],
+        [
+          4,
+          1,
+          4,
+          1
+        ]
+      ],
+      "explicitUndoStops": 2
+    },
+    {
+      "id": "case-6",
+      "name": "is a no-op on an empty document",
+      "command": "editor.action.reverseLines",
+      "text": "",
+      "selections": [
+        [
+          1,
+          1,
+          1,
+          1
+        ]
+      ],
+      "eol": "\n",
+      "expectedText": "",
+      "expectedSelections": [
+        [
+          1,
+          1,
+          1,
+          1
+        ]
+      ],
+      "explicitUndoStops": 2
+    },
+    {
+      "id": "case-7",
+      "name": "preserves selected text when selections do not span lines",
+      "command": "editor.action.reverseLines",
+      "text": "alice\nbob\ncharlie\n",
+      "selections": [
+        [
+          1,
+          1,
+          1,
+          3
+        ],
+        [
+          2,
+          1,
+          2,
+          4
+        ],
+        [
+          3,
+          1,
+          3,
+          5
+        ]
+      ],
+      "eol": "\n",
+      "expectedText": "alice\nbob\ncharlie\n",
+      "expectedSelections": [
+        [
+          1,
+          1,
+          1,
+          3
+        ],
+        [
+          2,
+          1,
+          2,
+          4
+        ],
+        [
+          3,
+          1,
+          3,
+          5
+        ]
+      ],
+      "explicitUndoStops": 2
+    },
+    {
+      "id": "case-8",
+      "name": "reverses lines within selection",
+      "command": "editor.action.reverseLines",
+      "text": "line1\nline2\nline3\nline4\nline5",
+      "selections": [
+        [
+          2,
+          1,
+          4,
+          6
+        ]
+      ],
+      "eol": "\n",
+      "expectedText": "line1\nline4\nline3\nline2\nline5",
+      "expectedSelections": [
+        [
+          4,
+          1,
+          2,
+          6
+        ]
+      ],
+      "explicitUndoStops": 2
+    },
+    {
+      "id": "case-9",
+      "name": "reverses lines within partial selection",
+      "command": "editor.action.reverseLines",
+      "text": "line1\nline2\nline3\nline4\nline5",
+      "selections": [
+        [
+          2,
+          3,
+          4,
+          3
+        ]
+      ],
+      "eol": "\n",
+      "expectedText": "line1\nline4\nline3\nline2\nline5",
+      "expectedSelections": [
+        [
+          4,
+          3,
+          2,
+          3
+        ]
+      ],
+      "explicitUndoStops": 2
+    },
+    {
+      "id": "case-10",
+      "name": "reverses lines with multiple selections",
+      "command": "editor.action.reverseLines",
+      "text": "line1\nline2\nline3\nline4\nline5\nline6",
+      "selections": [
+        [
+          1,
+          1,
+          2,
+          6
+        ],
+        [
+          4,
+          1,
+          5,
+          6
+        ]
+      ],
+      "eol": "\n",
+      "expectedText": "line2\nline1\nline3\nline5\nline4\nline6",
+      "expectedSelections": [
+        [
+          2,
+          1,
+          1,
+          6
+        ],
+        [
+          5,
+          1,
+          4,
+          6
+        ]
+      ],
+      "explicitUndoStops": 2
+    },
+    {
+      "id": "case-11",
+      "name": "updates selection positions after reversal",
+      "command": "editor.action.reverseLines",
+      "text": "line1\nline2\nline3\nline4",
+      "selections": [
+        [
+          1,
+          2,
+          3,
+          3
+        ]
+      ],
+      "eol": "\n",
+      "expectedText": "line3\nline2\nline1\nline4",
+      "expectedSelections": [
+        [
+          3,
+          2,
+          1,
+          3
+        ]
+      ],
+      "explicitUndoStops": 2
+    },
+    {
+      "id": "case-12",
+      "name": "applies to whole document when selection is single line",
+      "command": "editor.action.reverseLines",
+      "text": "line1\nline2\nline3",
+      "selections": [
+        [
+          2,
+          1,
+          2,
+          6
+        ]
+      ],
+      "eol": "\n",
+      "expectedText": "line3\nline2\nline1",
+      "expectedSelections": [
+        [
+          2,
+          1,
+          2,
+          6
+        ]
+      ],
+      "explicitUndoStops": 2
+    },
+    {
+      "id": "case-13",
+      "name": "excludes end line when selection ends at column 1",
+      "command": "editor.action.reverseLines",
+      "text": "line1\nline2\nline3\nline4\nline5",
+      "selections": [
+        [
+          2,
+          1,
+          4,
+          1
+        ]
+      ],
+      "eol": "\n",
+      "expectedText": "line1\nline3\nline2\nline4\nline5",
+      "expectedSelections": [
+        [
+          3,
+          1,
+          4,
+          1
+        ]
+      ],
+      "explicitUndoStops": 2
+    },
+    {
+      "id": "case-14",
+      "name": "applies to whole document when selection is single line",
+      "command": "editor.action.reverseLines",
+      "text": "omicron\nbeta\nalpha",
+      "selections": [
+        [
+          2,
+          1,
+          2,
+          4
+        ]
+      ],
+      "eol": "\n",
+      "expectedText": "alpha\nbeta\nomicron",
+      "expectedSelections": [
+        [
+          2,
+          1,
+          2,
+          4
+        ]
+      ],
+      "explicitUndoStops": 2
+    },
+    {
+      "id": "case-15",
+      "name": "should remove duplicate lines within selection",
+      "command": "editor.action.removeDuplicateLines",
+      "text": "alpha\nbeta\nbeta\nbeta\nalpha\nomicron",
+      "selections": [
+        [
+          1,
+          3,
+          6,
+          4
+        ]
+      ],
+      "eol": "\n",
+      "expectedText": "alpha\nbeta\nomicron",
+      "expectedSelections": [
+        [
+          1,
+          1,
+          3,
+          8
+        ]
+      ],
+      "explicitUndoStops": 2
+    },
+    {
+      "id": "case-16",
+      "name": "should remove duplicate lines",
+      "command": "editor.action.removeDuplicateLines",
+      "text": "alpha\nbeta\nbeta\nbeta\nalpha\nomicron",
+      "selections": [
+        [
+          1,
+          1,
+          1,
+          1
+        ]
+      ],
+      "eol": "\n",
+      "expectedText": "alpha\nbeta\nomicron",
+      "expectedSelections": null,
+      "explicitUndoStops": 2
+    },
+    {
+      "id": "case-17",
+      "name": "should remove duplicate lines in multiple selections",
+      "command": "editor.action.removeDuplicateLines",
+      "text": "alpha\nbeta\nbeta\nomicron\n\nalpha\nalpha\nbeta",
+      "selections": [
+        [
+          1,
+          2,
+          4,
+          3
+        ],
+        [
+          6,
+          2,
+          8,
+          3
+        ]
+      ],
+      "eol": "\n",
+      "expectedText": "alpha\nbeta\nomicron\n\nalpha\nbeta",
+      "expectedSelections": [
+        [
+          1,
+          1,
+          3,
+          8
+        ],
+        [
+          5,
+          1,
+          6,
+          5
+        ]
+      ],
+      "explicitUndoStops": 2
+    },
+    {
+      "id": "case-18",
+      "name": "applies to whole document when selection is single line",
+      "command": "editor.action.removeDuplicateLines",
+      "text": "alpha\nbeta\nalpha\nomicron",
+      "selections": [
+        [
+          2,
+          1,
+          2,
+          2
+        ]
+      ],
+      "eol": "\n",
+      "expectedText": "alpha\nbeta\nomicron",
+      "expectedSelections": null,
+      "explicitUndoStops": 2
+    },
+    {
+      "id": "case-19",
+      "name": "should join lines and insert space if necessary",
+      "command": "editor.action.joinLines",
+      "text": "hello\nworld\nhello \nworld\nhello\t\t\n\tworld\nhello   \n\tworld\n\n\nhello world",
+      "selections": [
+        [
+          1,
+          2,
+          1,
+          2
+        ]
+      ],
+      "eol": "\n",
+      "expectedText": "hello world\nhello \nworld\nhello\t\t\n\tworld\nhello   \n\tworld\n\n\nhello world",
+      "expectedSelections": [
+        [
+          1,
+          6,
+          1,
+          6
+        ]
+      ],
+      "explicitUndoStops": 2
+    },
+    {
+      "id": "case-20",
+      "name": "should join lines and insert space if necessary",
+      "command": "editor.action.joinLines",
+      "text": "hello world\nhello \nworld\nhello\t\t\n\tworld\nhello   \n\tworld\n\n\nhello world",
+      "selections": [
+        [
+          2,
+          2,
+          2,
+          2
+        ]
+      ],
+      "eol": "\n",
+      "expectedText": "hello world\nhello world\nhello\t\t\n\tworld\nhello   \n\tworld\n\n\nhello world",
+      "expectedSelections": [
+        [
+          2,
+          7,
+          2,
+          7
+        ]
+      ],
+      "explicitUndoStops": 2
+    },
+    {
+      "id": "case-21",
+      "name": "should join lines and insert space if necessary",
+      "command": "editor.action.joinLines",
+      "text": "hello world\nhello world\nhello\t\t\n\tworld\nhello   \n\tworld\n\n\nhello world",
+      "selections": [
+        [
+          3,
+          2,
+          3,
+          2
+        ]
+      ],
+      "eol": "\n",
+      "expectedText": "hello world\nhello world\nhello world\nhello   \n\tworld\n\n\nhello world",
+      "expectedSelections": [
+        [
+          3,
+          7,
+          3,
+          7
+        ]
+      ],
+      "explicitUndoStops": 2
+    },
+    {
+      "id": "case-22",
+      "name": "should join lines and insert space if necessary",
+      "command": "editor.action.joinLines",
+      "text": "hello world\nhello world\nhello world\nhello   \n\tworld\n\n\nhello world",
+      "selections": [
+        [
+          4,
+          2,
+          5,
+          3
+        ]
+      ],
+      "eol": "\n",
+      "expectedText": "hello world\nhello world\nhello world\nhello world\n\n\nhello world",
+      "expectedSelections": [
+        [
+          4,
+          2,
+          4,
+          8
+        ]
+      ],
+      "explicitUndoStops": 2
+    },
+    {
+      "id": "case-23",
+      "name": "should join lines and insert space if necessary",
+      "command": "editor.action.joinLines",
+      "text": "hello world\nhello world\nhello world\nhello world\n\n\nhello world",
+      "selections": [
+        [
+          5,
+          1,
+          7,
+          3
+        ]
+      ],
+      "eol": "\n",
+      "expectedText": "hello world\nhello world\nhello world\nhello world\nhello world",
+      "expectedSelections": [
+        [
+          5,
+          1,
+          5,
+          3
+        ]
+      ],
+      "explicitUndoStops": 2
+    },
+    {
+      "id": "case-24",
+      "name": "#50471 Join lines at the end of document",
+      "command": "editor.action.joinLines",
+      "text": "hello\nworld",
+      "selections": [
+        [
+          2,
+          1,
+          2,
+          1
+        ]
+      ],
+      "eol": "\n",
+      "expectedText": "hello\nworld",
+      "expectedSelections": [
+        [
+          2,
+          6,
+          2,
+          6
+        ]
+      ],
+      "explicitUndoStops": 2
+    },
+    {
+      "id": "case-25",
+      "name": "should work in multi cursor mode",
+      "command": "editor.action.joinLines",
+      "text": "hello\nworld\nhello \nworld\nhello\t\t\n\tworld\nhello   \n\tworld\n\n\nhello world",
+      "selections": [
+        [
+          5,
+          2,
+          5,
+          2
+        ],
+        [
+          1,
+          2,
+          1,
+          2
+        ],
+        [
+          3,
+          2,
+          4,
+          2
+        ],
+        [
+          5,
+          4,
+          6,
+          3
+        ],
+        [
+          7,
+          5,
+          8,
+          4
+        ],
+        [
+          10,
+          1,
+          10,
+          1
+        ]
+      ],
+      "eol": "\n",
+      "expectedText": "hello world\nhello world\nhello world\nhello world\n\nhello world",
+      "expectedSelections": [
+        [
+          3,
+          4,
+          3,
+          8
+        ],
+        [
+          1,
+          6,
+          1,
+          6
+        ],
+        [
+          2,
+          2,
+          2,
+          8
+        ],
+        [
+          4,
+          5,
+          4,
+          9
+        ],
+        [
+          6,
+          1,
+          6,
+          1
+        ]
+      ],
+      "explicitUndoStops": 2
+    },
+    {
+      "id": "case-26",
+      "name": "should push undo stop",
+      "command": "editor.action.joinLines",
+      "text": "hello my dear\nworld",
+      "selections": [
+        [
+          1,
+          14,
+          1,
+          14
+        ]
+      ],
+      "eol": "\n",
+      "expectedText": "hello my dear world",
+      "expectedSelections": [
+        [
+          1,
+          14,
+          1,
+          14
+        ]
+      ],
+      "explicitUndoStops": 2
+    },
+    {
+      "id": "case-27",
+      "name": "unicode caret with trailing EOL",
+      "command": "editor.action.reverseLines",
+      "text": "甲🦀\nét\n",
+      "selections": [
+        [
+          1,
+          4,
+          1,
+          4
+        ]
+      ],
+      "eol": "\n",
+      "expectedText": "ét\n甲🦀\n",
+      "expectedSelections": [
+        [
+          2,
+          4,
+          2,
+          4
+        ]
+      ],
+      "explicitUndoStops": 2
+    },
+    {
+      "id": "case-28",
+      "name": "backward range ending at column one",
+      "command": "editor.action.reverseLines",
+      "text": "a\n螢🐈\nxyz\n",
+      "selections": [
+        [
+          3,
+          1,
+          1,
+          1
+        ]
+      ],
+      "eol": "\n",
+      "expectedText": "螢🐈\na\nxyz\n",
+      "expectedSelections": [
+        [
+          3,
+          1,
+          2,
+          1
+        ]
+      ],
+      "explicitUndoStops": 2
+    },
+    {
+      "id": "case-29",
+      "name": "nonadjacent bites with retained middle",
+      "command": "editor.action.reverseLines",
+      "text": "a\na💡\nx\n\tb\nyz",
+      "selections": [
+        [
+          5,
+          3,
+          4,
+          1
+        ],
+        [
+          2,
+          4,
+          1,
+          1
+        ]
+      ],
+      "eol": "\n",
+      "expectedText": "a💡\na\nx\nyz\n\tb",
+      "expectedSelections": [
+        [
+          4,
+          3,
+          5,
+          1
+        ],
+        [
+          1,
+          4,
+          2,
+          1
+        ]
+      ],
+      "explicitUndoStops": 2
+    },
+    {
+      "id": "case-30",
+      "name": "space and tab not equal",
+      "command": "editor.action.removeDuplicateLines",
+      "text": "a\na\n a\n\ta\n\n",
+      "selections": [
+        [
+          1,
+          1,
+          6,
+          1
+        ]
+      ],
+      "eol": "\n",
+      "expectedText": "a\n a\n\ta\n",
+      "expectedSelections": [
+        [
+          1,
+          1,
+          4,
+          1
+        ]
+      ],
+      "explicitUndoStops": 2
+    },
+    {
+      "id": "case-31",
+      "name": "combining sequence not normalized",
+      "command": "editor.action.removeDuplicateLines",
+      "text": "é\né\né",
+      "selections": [
+        [
+          1,
+          1,
+          3,
+          2
+        ]
+      ],
+      "eol": "\n",
+      "expectedText": "é\né",
+      "expectedSelections": [
+        [
+          1,
+          1,
+          2,
+          3
+        ]
+      ],
+      "explicitUndoStops": 2
+    },
+    {
+      "id": "case-32",
+      "name": "astral and visual indentation",
+      "command": "editor.action.joinLines",
+      "text": "🐈é\n\t\t 世界\n",
+      "selections": [
+        [
+          1,
+          3,
+          1,
+          3
+        ]
+      ],
+      "eol": "\n",
+      "expectedText": "🐈é 世界\n",
+      "expectedSelections": [
+        [
+          1,
+          5,
+          1,
+          5
+        ]
+      ],
+      "explicitUndoStops": 2
+    },
+    {
+      "id": "case-33",
+      "name": "white-space-only interior lines",
+      "command": "editor.action.joinLines",
+      "text": "a  \n \t\n𐐨\nz",
+      "selections": [
+        [
+          1,
+          1,
+          3,
+          3
+        ]
+      ],
+      "eol": "\n",
+      "expectedText": "a 𐐨\nz",
+      "expectedSelections": [
+        [
+          1,
+          1,
+          1,
+          5
+        ]
+      ],
+      "explicitUndoStops": 2
+    },
+    {
+      "id": "case-34",
+      "name": "unicode caret with trailing EOL",
+      "command": "editor.action.reverseLines",
+      "text": "甲🦀\r\nét\r\n",
+      "selections": [
+        [
+          1,
+          4,
+          1,
+          4
+        ]
+      ],
+      "eol": "\r\n",
+      "expectedText": "ét\r\n甲🦀\r\n",
+      "expectedSelections": [
+        [
+          2,
+          4,
+          2,
+          4
+        ]
+      ],
+      "explicitUndoStops": 2
+    },
+    {
+      "id": "case-35",
+      "name": "backward range ending at column one",
+      "command": "editor.action.reverseLines",
+      "text": "a\r\n螢🐈\r\nxyz\r\n",
+      "selections": [
+        [
+          3,
+          1,
+          1,
+          1
+        ]
+      ],
+      "eol": "\r\n",
+      "expectedText": "螢🐈\r\na\r\nxyz\r\n",
+      "expectedSelections": [
+        [
+          3,
+          1,
+          2,
+          1
+        ]
+      ],
+      "explicitUndoStops": 2
+    },
+    {
+      "id": "case-36",
+      "name": "nonadjacent bites with retained middle",
+      "command": "editor.action.reverseLines",
+      "text": "a\r\na💡\r\nx\r\n\tb\r\nyz",
+      "selections": [
+        [
+          5,
+          3,
+          4,
+          1
+        ],
+        [
+          2,
+          4,
+          1,
+          1
+        ]
+      ],
+      "eol": "\r\n",
+      "expectedText": "a💡\r\na\r\nx\r\nyz\r\n\tb",
+      "expectedSelections": [
+        [
+          4,
+          3,
+          5,
+          1
+        ],
+        [
+          1,
+          4,
+          2,
+          1
+        ]
+      ],
+      "explicitUndoStops": 2
+    },
+    {
+      "id": "case-37",
+      "name": "space and tab not equal",
+      "command": "editor.action.removeDuplicateLines",
+      "text": "a\r\na\r\n a\r\n\ta\r\n\r\n",
+      "selections": [
+        [
+          1,
+          1,
+          6,
+          1
+        ]
+      ],
+      "eol": "\r\n",
+      "expectedText": "a\r\n a\r\n\ta\r\n",
+      "expectedSelections": [
+        [
+          1,
+          1,
+          4,
+          1
+        ]
+      ],
+      "explicitUndoStops": 2
+    },
+    {
+      "id": "case-38",
+      "name": "combining sequence not normalized",
+      "command": "editor.action.removeDuplicateLines",
+      "text": "é\r\né\r\né",
+      "selections": [
+        [
+          1,
+          1,
+          3,
+          2
+        ]
+      ],
+      "eol": "\r\n",
+      "expectedText": "é\r\né",
+      "expectedSelections": [
+        [
+          1,
+          1,
+          2,
+          3
+        ]
+      ],
+      "explicitUndoStops": 2
+    },
+    {
+      "id": "case-39",
+      "name": "astral and visual indentation",
+      "command": "editor.action.joinLines",
+      "text": "🐈é\r\n\t\t 世界\r\n",
+      "selections": [
+        [
+          1,
+          3,
+          1,
+          3
+        ]
+      ],
+      "eol": "\r\n",
+      "expectedText": "🐈é 世界\r\n",
+      "expectedSelections": [
+        [
+          1,
+          5,
+          1,
+          5
+        ]
+      ],
+      "explicitUndoStops": 2
+    },
+    {
+      "id": "case-40",
+      "name": "white-space-only interior lines",
+      "command": "editor.action.joinLines",
+      "text": "a  \r\n \t\r\n𐐨\r\nz",
+      "selections": [
+        [
+          1,
+          1,
+          3,
+          3
+        ]
+      ],
+      "eol": "\r\n",
+      "expectedText": "a 𐐨\r\nz",
+      "expectedSelections": [
+        [
+          1,
+          1,
+          1,
+          5
+        ]
+      ],
+      "explicitUndoStops": 2
+    }
+  ]
+}

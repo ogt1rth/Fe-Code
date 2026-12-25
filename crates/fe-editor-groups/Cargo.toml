@@ -1,0 +1,6 @@
+[package]
+name = "fe-editor-groups"
+version = "0.1.0"
+edition = "2021"
+publish = false
+description = "Native editor group, split layout and shared working-copy identities"

@@ -1,0 +1,54 @@
+# Native workbench source ports
+
+Target: the owner's pinned Code-OSS commit `37fc5ba5256bac94e4b5be1c9a0d8c2d7d1e9d6d`, default macOS **Dark 2026**, Modern UI enabled, connected tabs. This work targets the functional editor rather than a screenshot/mockup. Color/geometry/interaction ports in `crates/fe-app/src/chrome.rs`, `syntax_view.rs` and `main.rs` derive from the following Microsoft MIT sources. See [upstream license](CODE-OSS-LICENSE.txt). Original Codicons are independently attributed in [assets](../../assets/codicons/).
+
+| Native path | Pinned upstream reference and scope |
+|---|---|
+| Dark 2026 colors, syntax categories | `extensions/theme-defaults/themes/2026-dark.json`. Rust syntax categories use real Tree-sitter language grammars rather than TextMate; not identical grammar output. |
+| Command center | `src/vs/workbench/browser/parts/titlebar/{titlebarPart.ts,media/titlebarpart.css}`, `src/vs/platform/window/common/window.ts`. Integrated native macOS titlebar, 35px bar, centered 22px-high search occupying 38% up to 600px; click opens Quick Open. |
+| Activity/primary side bar | `src/vs/workbench/browser/parts/activitybar/activitybarPart.ts`, `src/vs/workbench/browser/media/floatingPanels.css`. Fixed 36px buttons, 24px icon, 8px gap, anchored manage action, connected surfaces. Explorer, search, Git, sidebar toggle, directory disclosure, real file opening. Debug and extensions explicitly disabled, not fake commands. |
+| Editor group header | `src/vs/workbench/browser/parts/editor/editorTabsControl.ts`. Connected variant 29px, selected cap, dirty marks, close affordances, real tabs, 22px path breadcrumbs. |
+| Editor area | `src/vs/editor/common/config/editorOptions.ts`, `src/vs/editor/browser/viewParts/lineNumbers`. Reads macOS system UI/Menlo font locally at runtime without redistributing them. 12px mono, 18px line-height, real logical line numbers and 5-digit gutter for the small-document path. Larger files use a separate editable bounded-line viewport. |
+| Status / quick input | `src/vs/workbench/browser/parts/statusbar/statusbarPart.ts`, `src/vs/platform/quickinput/browser`. Status area 22px + 6px bottom reserve, current position/language, native command chooser. |
+| Git | `crates/fe-scm` performs explicit local status/diff requests off the UI thread. No contact with providers or activation of project tasks. |
+
+Known gaps: registered command set, exact keyboard navigation/selection, integrated Git actions, tab scrolling/reordering/splitting, file icons, horizontal scrolling edge cases, minimap rendering details, Outline/Timeline, extension host, debugging, PTY, OS menu, and workbench accessibility. No pixel-identical or full API parity claim. An app-frame capture compares against pinned source-derived gates; do not mislabel a fixture as a VS Code screenshot.
+
+## Workbench navigation verified without desktop input
+
+The minimap derives its image from document glyph positions and syntax colors or bounded rope slices. It keeps one cached texture, samples at most 800 rows × 100 columns per document revision, and exposes a genuine scroll target independent of the caret. The Open Editors section is now hidden by default as in the upstream explorer view. The active connected tab has a 7px concave shoulder on each side. New files open at line 1, column 1. The large-document viewport uses fractional vertical scroll and a draggable thumb; headings and page selection remain editable. Headless frames exercise the command center, rail views, save, and minimap navigation without touching the machine’s pointer. Visual equivalence outside the sampled color/geometry gates remains unverified.
+
+## Settings, command routing, and Explorer operations
+
+Workspace `.vscode/settings.json` is read as data (JSONC), with per-language settings applied on file change or Explorer refresh. The editor currently responds to font size, minimap enabled, line numbers (including relative/interval), tab size and insert-spaces for the Tab key. Selected block Tab / Shift+Tab adjusts indentation as **one undo unit**, preserving line endings. No settings-based tasks/commands run on file open. Workspace settings are not an implicit grant to use user/global VS Code profiles. The configured primary sidebar location moves the activity rail and Explorer together, including hit targets and card edges. Word wrap, indentation detection and render-whitespace modes are parsed but not wired in this checkpoint.
+
+The app-local keybinding dispatcher uses Code-OSS command identifiers and checks editor/quick-open contexts. Keyboard Shortcuts and Zen (⌘K ⌘S / ⌘K Z on macOS) are examples of registered chords, not OS global shortcuts. Unsupported commands aren't dispatched. Native Quick Open command search uses label/ID filtering and in-session recency; no claim of upstream provider parity or user-keybindings.json integration yet.
+
+Explorer adds real workspace-relative file/folder creation and explicit rename/move. Context-menu rename of an open file/folder retargets dirty editor tabs without saving or discarding text. The backend refuses collisions and symbolic links. There is no automatic mutation on open and no destructive delete option.
+
+### Native services and navigation
+
+- `workbench.action.gotoLine` (Ctrl+G, clickable status position, or a colon in Quick Open) ports `src/vs/editor/contrib/quickAccess/browser/gotoLineQuickAccess.ts`: clamped positive/negative line, EOL-relative column, nearest tab-aware visible column, and UTF-16 offsets using `::`. Both buffers receive an explicit caret selection; choosing a location does not change contents. Per-frame incremental decoration previews and preserving the offset preference across launches are not implemented. Column-specific requests for a line over 65,536 scalar values offer the line-only or indexed document-offset route.
+- `workbench.action.terminal.new` opens the Terminal panel with the selected folder/profile for review. Only separate confirmation starts a local shell. Native bounded VT100/ANSI PTYs support tab groups, independent splits, focus, resizing, selection/copy/paste, DEC mouse reporting and cursor modes. Fish shell integration supplies bounded, untrusted current-directory and exit-status hints, and DA/DSR replies use typed protocol responses. Real disposable Fish and Bash fixtures passed; shell integration outside the supported Fish path, native Windows PTY and full task/debug parity remain unverified. [Contract and test coverage](../../crates/fe-terminal/README.md).
+- A separately approved local LSP process and one explicitly shared revision of an editor feed the Language Services panel. It does not imply general IntelliSense or extension runtime compatibility. [Process and scope](../../crates/fe-lsp/README.md).
+- Workspace Save/Restore explicitly persists layout and clean saved path/selection metadata, not text contents or unsaved edits. Restore validates actual files again and refuses dirty editors. [Limits](../../crates/fe-session/README.md).
+
+### Working file notifications
+
+A bounded metadata watcher covers the selected root, expanded directories and selected-workspace open documents, not the whole disk. A background worker compares changed open files with saved bytes before displaying an external-change notice. This protects unsaved edits from automatic replacement and suppresses notifications caused by saving the same content. A clean editor can explicitly reload; dirty or missing files keep their in-memory text. Search/index reruns, globally recursive watching and automatic conflict merge are not implemented. Upstream reference: `src/vs/workbench/services/textfile/common/textFileEditorModel.ts`; see [metadata watcher scope](../../crates/fe-watch/README.md).
+
+## Quick Access, Explorer focus, and line height
+
+In the native picker, Ctrl/Cmd+P opens file search, F1 or Ctrl/Cmd+Shift+P selects commands (`>`), and a leading `:` selects Go to Line. Editing the prefix changes the provider in the same focused text field. The previous file search is cancelled; a stale response cannot become a command. Other VS Code Quick Access providers aren't implied.
+
+The ordinary folder Explorer has its own keyboard focus, separate from the active editor. Up/Down and Home/End navigate visible rows. Left collapses or moves to the parent; Right expands or moves to the first visible child. Enter opens the selected file through the normal workspace reader without forwarding that input to the editor. This describes the single-root tree, not keyboard parity for all sidebars or multi-root trees.
+
+`editor.lineHeight` follows the pinned editor font calculation: 0 uses the platform default factor; positive values below 8 scale the font size; values from 8 through 150 are logical point/pixel heights. The result is rounded, with a minimum of 8, then snapped to the native backing-pixel grid. Small and virtual editor tests exercise text, gutter and caret geometry; native font choice and OS input still have separate platform verification requirements.
+
+### Ordinary Explorer loading and external changes
+
+Opening a folder or expanding a directory queues only that directory on a serialized worker. The native UI does not enumerate children. Collapsing a branch, changing the workspace or explicitly refreshing invalidates older requests. The tree keeps at most 65 expanded directories including the root, 8,192 entries per directory and 32,768 cached entries in total; an oversized listing is refused, not silently presented as complete. Sorting normally runs on the background listing; changing the sort setting can reorder already cached rows without new disk reads.
+
+The ordinary file watcher is bound to the selected folder's device and inode before it starts. Directory changes request the same tree loader, not a second recursive walk. Open-document checks compare saved bytes and actual file identity in bounded background batches. Replacing a file with a new inode is reported even if the bytes happen to match; a dirty buffer isn't overwritten. If the selected folder is renamed or replaced, Explorer clears its old rows. The user can select a folder again or keep editing/salvage the open text with Save As. These are local-filesystem identity checks, not an atomic lock against every possible concurrent external writer.
+
+Go to Symbol in Editor (`workbench.action.gotoSymbol`, Ctrl/Cmd+Shift+O or the `@` prefix) uses the same bounded, current-document Outline parser as the sidebar. It orders an empty query by source position and filters names/containers for typed text. Accepting a result places the caret at the identifier's start in the same editor view. There is no workspace-wide symbol search, external file opening, or claim that every registered syntax grammar also provides document symbols. Category mode (`@:`) remains unsupported.

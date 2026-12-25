@@ -1,0 +1,361 @@
+{
+  "baseline": "37fc5ba5256bac94e4b5be1c9a0d8c2d7d1e9d6d",
+  "candidate": "e58732c8f354ff7ef86fef7c78e6ac1106dd54c1",
+  "domains": [
+    {
+      "blockers": [
+        "no reviewed inventory; includes dynamic and extension-contributed entry points"
+      ],
+      "compared": 0,
+      "domain": "window-shell",
+      "status": "blocked"
+    },
+    {
+      "blockers": [
+        "no reviewed inventory; includes dynamic and extension-contributed entry points"
+      ],
+      "compared": 0,
+      "domain": "editor-core",
+      "status": "blocked"
+    },
+    {
+      "blockers": [
+        "no reviewed inventory; includes dynamic and extension-contributed entry points"
+      ],
+      "compared": 0,
+      "domain": "editor-view",
+      "status": "blocked"
+    },
+    {
+      "blockers": [
+        "no reviewed inventory; includes dynamic and extension-contributed entry points"
+      ],
+      "compared": 0,
+      "domain": "editor-navigation",
+      "status": "blocked"
+    },
+    {
+      "blockers": [
+        "no reviewed inventory; includes dynamic and extension-contributed entry points"
+      ],
+      "compared": 0,
+      "domain": "multicursor-column",
+      "status": "blocked"
+    },
+    {
+      "blockers": [
+        "no reviewed inventory; includes dynamic and extension-contributed entry points"
+      ],
+      "compared": 0,
+      "domain": "find-replace",
+      "status": "blocked"
+    },
+    {
+      "blockers": [
+        "no reviewed inventory; includes dynamic and extension-contributed entry points"
+      ],
+      "compared": 0,
+      "domain": "editor-actions",
+      "status": "blocked"
+    },
+    {
+      "blockers": [
+        "no reviewed inventory; includes dynamic and extension-contributed entry points"
+      ],
+      "compared": 0,
+      "domain": "groups-layout",
+      "status": "blocked"
+    },
+    {
+      "blockers": [
+        "no reviewed inventory; includes dynamic and extension-contributed entry points"
+      ],
+      "compared": 0,
+      "domain": "diff-merge",
+      "status": "blocked"
+    },
+    {
+      "blockers": [
+        "no reviewed inventory; includes dynamic and extension-contributed entry points"
+      ],
+      "compared": 0,
+      "domain": "explorer-workspaces",
+      "status": "blocked"
+    },
+    {
+      "blockers": [
+        "no reviewed inventory; includes dynamic and extension-contributed entry points"
+      ],
+      "compared": 0,
+      "domain": "search",
+      "status": "blocked"
+    },
+    {
+      "blockers": [
+        "no reviewed inventory; includes dynamic and extension-contributed entry points"
+      ],
+      "compared": 0,
+      "domain": "navigation",
+      "status": "blocked"
+    },
+    {
+      "blockers": [
+        "no reviewed inventory; includes dynamic and extension-contributed entry points"
+      ],
+      "compared": 0,
+      "domain": "commands-keybindings",
+      "status": "blocked"
+    },
+    {
+      "blockers": [
+        "no reviewed inventory; includes dynamic and extension-contributed entry points"
+      ],
+      "compared": 0,
+      "domain": "settings",
+      "status": "blocked"
+    },
+    {
+      "blockers": [
+        "no reviewed inventory; includes dynamic and extension-contributed entry points"
+      ],
+      "compared": 0,
+      "domain": "languages-lexical",
+      "status": "blocked"
+    },
+    {
+      "blockers": [
+        "no reviewed inventory; includes dynamic and extension-contributed entry points"
+      ],
+      "compared": 0,
+      "domain": "languages-semantic",
+      "status": "blocked"
+    },
+    {
+      "blockers": [
+        "no reviewed inventory; includes dynamic and extension-contributed entry points"
+      ],
+      "compared": 0,
+      "domain": "snippets-emmet",
+      "status": "blocked"
+    },
+    {
+      "blockers": [
+        "no reviewed inventory; includes dynamic and extension-contributed entry points"
+      ],
+      "compared": 0,
+      "domain": "extension-host",
+      "status": "blocked"
+    },
+    {
+      "blockers": [
+        "no reviewed inventory; includes dynamic and extension-contributed entry points"
+      ],
+      "compared": 0,
+      "domain": "extensions-management",
+      "status": "blocked"
+    },
+    {
+      "blockers": [
+        "no reviewed inventory; includes dynamic and extension-contributed entry points"
+      ],
+      "compared": 0,
+      "domain": "terminal",
+      "status": "blocked"
+    },
+    {
+      "blockers": [
+        "no reviewed inventory; includes dynamic and extension-contributed entry points"
+      ],
+      "compared": 0,
+      "domain": "tasks",
+      "status": "blocked"
+    },
+    {
+      "blockers": [
+        "no reviewed inventory; includes dynamic and extension-contributed entry points"
+      ],
+      "compared": 0,
+      "domain": "debugger",
+      "status": "blocked"
+    },
+    {
+      "blockers": [
+        "no reviewed inventory; includes dynamic and extension-contributed entry points"
+      ],
+      "compared": 0,
+      "domain": "testing",
+      "status": "blocked"
+    },
+    {
+      "blockers": [
+        "no reviewed inventory; includes dynamic and extension-contributed entry points"
+      ],
+      "compared": 0,
+      "domain": "scm",
+      "status": "blocked"
+    },
+    {
+      "blockers": [
+        "no reviewed inventory; includes dynamic and extension-contributed entry points"
+      ],
+      "compared": 0,
+      "domain": "notebooks",
+      "status": "blocked"
+    },
+    {
+      "blockers": [
+        "no reviewed inventory; includes dynamic and extension-contributed entry points"
+      ],
+      "compared": 0,
+      "domain": "custom-editors-webviews",
+      "status": "blocked"
+    },
+    {
+      "blockers": [
+        "no reviewed inventory; includes dynamic and extension-contributed entry points"
+      ],
+      "compared": 0,
+      "domain": "settings-sync-accounts",
+      "status": "blocked"
+    },
+    {
+      "blockers": [
+        "no reviewed inventory; includes dynamic and extension-contributed entry points"
+      ],
+      "compared": 0,
+      "domain": "remote-workspaces",
+      "status": "blocked"
+    },
+    {
+      "blockers": [
+        "no reviewed inventory; includes dynamic and extension-contributed entry points"
+      ],
+      "compared": 0,
+      "domain": "workspace-trust",
+      "status": "blocked"
+    },
+    {
+      "blockers": [
+        "no reviewed inventory; includes dynamic and extension-contributed entry points"
+      ],
+      "compared": 0,
+      "domain": "profiles-storage-recovery",
+      "status": "blocked"
+    },
+    {
+      "blockers": [
+        "no reviewed inventory; includes dynamic and extension-contributed entry points"
+      ],
+      "compared": 0,
+      "domain": "accessibility",
+      "status": "blocked"
+    },
+    {
+      "blockers": [
+        "no reviewed inventory; includes dynamic and extension-contributed entry points"
+      ],
+      "compared": 0,
+      "domain": "theming-icons",
+      "status": "blocked"
+    },
+    {
+      "blockers": [
+        "no reviewed inventory; includes dynamic and extension-contributed entry points"
+      ],
+      "compared": 0,
+      "domain": "i18n-input",
+      "status": "blocked"
+    },
+    {
+      "blockers": [
+        "no reviewed inventory; includes dynamic and extension-contributed entry points"
+      ],
+      "compared": 0,
+      "domain": "cli-platform",
+      "status": "blocked"
+    },
+    {
+      "blockers": [
+        "no reviewed inventory; includes dynamic and extension-contributed entry points"
+      ],
+      "compared": 0,
+      "domain": "data-file-providers",
+      "status": "blocked"
+    },
+    {
+      "blockers": [
+        "no reviewed inventory; includes dynamic and extension-contributed entry points"
+      ],
+      "compared": 0,
+      "domain": "output-problems",
+      "status": "blocked"
+    },
+    {
+      "blockers": [
+        "no reviewed inventory; includes dynamic and extension-contributed entry points"
+      ],
+      "compared": 0,
+      "domain": "views-contributions",
+      "status": "blocked"
+    },
+    {
+      "blockers": [
+        "no reviewed inventory; includes dynamic and extension-contributed entry points"
+      ],
+      "compared": 0,
+      "domain": "search-replace-editor",
+      "status": "blocked"
+    },
+    {
+      "blockers": [
+        "no reviewed inventory; includes dynamic and extension-contributed entry points"
+      ],
+      "compared": 0,
+      "domain": "terminal-accessibility",
+      "status": "blocked"
+    },
+    {
+      "blockers": [
+        "no reviewed inventory; includes dynamic and extension-contributed entry points"
+      ],
+      "compared": 0,
+      "domain": "chat-ai-integration",
+      "status": "blocked"
+    },
+    {
+      "blockers": [
+        "no reviewed inventory; includes dynamic and extension-contributed entry points"
+      ],
+      "compared": 0,
+      "domain": "network-updates-telemetry",
+      "status": "blocked"
+    },
+    {
+      "blockers": [
+        "no reviewed inventory; includes dynamic and extension-contributed entry points"
+      ],
+      "compared": 0,
+      "domain": "performance",
+      "status": "blocked"
+    },
+    {
+      "blockers": [
+        "no reviewed inventory; includes dynamic and extension-contributed entry points"
+      ],
+      "compared": 0,
+      "domain": "installation-distribution",
+      "status": "blocked"
+    },
+    {
+      "blockers": [
+        "no reviewed inventory; includes dynamic and extension-contributed entry points"
+      ],
+      "compared": 0,
+      "domain": "other-dynamic-contributions",
+      "status": "blocked"
+    }
+  ],
+  "platform": "linux-x86_64",
+  "schema": 1,
+  "status": "blocked"
+}

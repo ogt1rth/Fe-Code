@@ -1,0 +1,90 @@
+{
+  "commit": "37fc5ba5256bac94e4b5be1c9a0d8c2d7d1e9d6d",
+  "desktop": {
+    "blob": "e4b8a934d274ab150ec214c5d148980ca4816bcf",
+    "lines": [
+      577,
+      582
+    ],
+    "source": "build/gulpfile.vscode.ts",
+    "upstream_build_matrix": [
+      {
+        "arch": "x64",
+        "platform": "win32"
+      },
+      {
+        "arch": "arm64",
+        "platform": "win32"
+      },
+      {
+        "arch": "x64",
+        "platform": "darwin"
+      },
+      {
+        "arch": "arm64",
+        "platform": "darwin"
+      },
+      {
+        "arch": "x64",
+        "platform": "linux"
+      },
+      {
+        "arch": "arm64",
+        "platform": "linux"
+      }
+    ]
+  },
+  "note": "Upstream build declarations, not Fe compatibility evidence, distribution entitlement, or a guarantee of functioning upstream artifacts.",
+  "remote_host": {
+    "blob": "c86888f8bc9bb6b73e145c3ddb1450ae5e719d74",
+    "lines": [
+      49,
+      58
+    ],
+    "source": "build/gulpfile.reh.ts",
+    "upstream_build_matrix": [
+      {
+        "arch": "x64",
+        "platform": "win32"
+      },
+      {
+        "arch": "arm64",
+        "platform": "win32"
+      },
+      {
+        "arch": "x64",
+        "platform": "darwin"
+      },
+      {
+        "arch": "arm64",
+        "platform": "darwin"
+      },
+      {
+        "arch": "x64",
+        "platform": "linux"
+      },
+      {
+        "arch": "arm64",
+        "platform": "linux"
+      },
+      {
+        "arch": "arm64",
+        "platform": "alpine"
+      },
+      {
+        "arch": "alpine",
+        "platform": "linux"
+      }
+    ]
+  },
+  "schema": 1,
+  "web": {
+    "blob": "3666dbeb2d7b5e7c517533ad8f33745d0c656b27",
+    "lines": [
+      100,
+      109
+    ],
+    "source": "build/gulpfile.vscode.web.ts",
+    "task": "vscode-web"
+  }
+}

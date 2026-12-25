@@ -1,0 +1,22 @@
+[package]
+name = "fe-dap"
+version = "0.1.0"
+edition = "2021"
+publish = false
+description = "Bounded opt-in native Debug Adapter Protocol client model"
+
+[dependencies]
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+
+[target.'cfg(any(target_os = "macos", target_os = "linux"))'.dependencies]
+tempfile = "3"
+rustix = { version = "1.1", features = ["fs"] }
+
+[features]
+fixture-adapter = []
+
+[[bin]]
+name = "fe-dap-fixture"
+path = "src/bin/fixture.rs"
+required-features = ["fixture-adapter"]
