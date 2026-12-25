@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="320" viewBox="0 0 720 320" role="img" aria-labelledby="title description">
+  <title id="title">Fe Code star count snapshot</title>
+  <desc id="description">0 GitHub stars were observed on 2026-12-25 22:16:52 UTC. A single public repository count is shown. No current stargazers were returned by the authenticated GitHub API; no earlier counts are inferred.</desc>
+  <rect x="1" y="1" width="718" height="318" rx="14" fill="#111827" stroke="#334155" stroke-width="2"/>
+  <g font-family="system-ui, -apple-system, Segoe UI, sans-serif">
+    <text x="32" y="38" fill="#F8FAFC" font-size="20" font-weight="600">Fe Code · GitHub stars</text>
+    <text x="32" y="62" fill="#A5B4C7" font-size="13">Observed public repository count · 2026-12-25 22:16:52 UTC</text>
+    <text x="688" y="44" fill="#67E8F9" font-size="32" font-weight="700" text-anchor="end">0</text>
+    <path d="M70 104H688 M70 224H688" stroke="#334155" fill="none"/>
+    <path d="M70 104V224H688" stroke="#64748B" fill="none"/>
+    <g font-size="13" fill="#CBD5E1">
+      <text x="58" y="109" text-anchor="end">1</text>
+      <text x="58" y="228" text-anchor="end">0</text>
+      <text x="380" y="249" text-anchor="middle">25 Dec 2026 · observed</text>
+    </g>
+    <path d="M380 104V224" stroke="#475569" stroke-dasharray="4 5"/>
+    <circle cx="380" cy="224.0" r="5" fill="#67E8F9" stroke="#111827" stroke-width="2"/>
+    <text x="32" y="284" fill="#CBD5E1" font-size="13">One recorded observation; no current stargazers at that time.</text>
+    <text x="32" y="303" fill="#94A3B8" font-size="11">Source: GitHub public repository API · No inferred history</text>
+  </g>
+</svg>

@@ -3,7 +3,7 @@
 </p>
 
 <h1 align="center">Fe Code</h1>
-<p align="center"><strong>Ferrous Code — a native Rust code editor.</strong></p>
+<p align="center"><strong>A native Rust-based alternative to Visual Studio Code</strong></p>
 <p align="center">Familiar workflows. A native workbench. Performance measured, not promised.</p>
 
 <p align="center">
@@ -213,8 +213,21 @@ crate READMEs and are not silently run as part of default tests.
 We welcome reproducible bug reports, focused Rust changes, source-derived
 behavior tests and performance measurements with correctness oracles.
 See [CONTRIBUTING.md](CONTRIBUTING.md) and the [roadmap](TODO.md).
-A ⭐ helps others find the project. Follow the live [stargazers](https://github.com/ogt1rth/Fe-Code/stargazers) or [star history](https://star-history.com/#ogt1rth/Fe-Code&Date)
-(external tracker) as the repository grows; no adoption or count is presumed.
+A ⭐ helps others discover and support Fe Code.
+
+## Star history
+
+<p align="center">
+  <a href="https://github.com/ogt1rth/Fe-Code/stargazers"><img src="assets/community/star-history.svg" width="720" alt="An observed GitHub star count snapshot, dated in the chart. No unobserved history is inferred."></a>
+</p>
+
+The chart records the first verified public GitHub repository count. No current
+stargazer timestamps were returned at that observation, and no past counts are
+inferred. The stars badge at the top of this README is live. See
+[GitHub stargazers](https://github.com/ogt1rth/Fe-Code/stargazers) for the current
+count, or try [Star History](https://www.star-history.com/#ogt1rth/Fe-Code&Date)
+when its historical data is available. The external chart service currently
+cannot access this repository's star-event history.
 
 ## Attribution and licensing
 
