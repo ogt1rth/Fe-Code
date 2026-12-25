@@ -243,7 +243,14 @@ fn action_fixture(
     let mut doc = Document::from(source.as_str());
     let selections = input.iter().map(|s| sel(&doc, *s)).collect::<Vec<_>>();
     let result = action(&mut doc, &selections, direction).unwrap();
-    let expected = expected.join("\n");
+    // Fixtures with multiple input rows explicitly contain LF separators.
+    // A single input row has no separator, so the platform default applies.
+    let expected_eol = if lines.len() == 1 && cfg!(windows) {
+        "\r\n"
+    } else {
+        "\n"
+    };
+    let expected = expected.join(expected_eol);
     assert_eq!(doc.to_string(), expected);
     assert_eq!(
         result.selections,
@@ -416,6 +423,27 @@ fn copy_disjoint_and_same_line_cursors_keep_primary_and_copy_once() {
         &["A", "B", "C", "A", "B", "C", "D"],
         &[[4, 1, 6, 1], [5, 1, 6, 2]],
     );
+}
+#[test]
+fn copy_single_row_uses_platform_default_but_existing_lf_is_preserved() {
+    for (direction, row) in [(Up, 1), (Down, 2)] {
+        action_fixture(
+            copy_lines,
+            direction,
+            &["🦀x"],
+            &[[1, 3, 1, 1]],
+            &["🦀x", "🦀x"],
+            &[[row, 3, row, 1]],
+        );
+        action_fixture(
+            copy_lines,
+            direction,
+            &["🦀x", "tail"],
+            &[[1, 3, 1, 1]],
+            &["🦀x", "🦀x", "tail"],
+            &[[row, 3, row, 1]],
+        );
+    }
 }
 #[test]
 fn copy_empty_row_and_mixed_eol_safely() {
