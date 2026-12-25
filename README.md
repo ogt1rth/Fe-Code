@@ -215,19 +215,19 @@ behavior tests and performance measurements with correctness oracles.
 See [CONTRIBUTING.md](CONTRIBUTING.md) and the [roadmap](TODO.md).
 A ⭐ helps others discover and support Fe Code.
 
-## Star history
+## Star History
 
-<p align="center">
-  <a href="https://github.com/ogt1rth/Fe-Code/stargazers"><img src="assets/community/star-history.svg" width="720" alt="An observed GitHub star count snapshot, dated in the chart. No unobserved history is inferred."></a>
-</p>
+<a href="https://www.star-history.com/?type=date&amp;repos=ogt1rth%2FFe-Code">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=ogt1rth/Fe-Code&amp;type=date&amp;theme=dark&amp;legend=top-left" />
+    <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=ogt1rth/Fe-Code&amp;type=date&amp;legend=top-left" />
+    <img alt="Star History chart for Fe Code" src="https://api.star-history.com/chart?repos=ogt1rth/Fe-Code&amp;type=date&amp;legend=top-left" />
+  </picture>
+</a>
 
-The chart records the first verified public GitHub repository count. No current
-stargazer timestamps were returned at that observation, and no past counts are
-inferred. The stars badge at the top of this README is live. See
-[GitHub stargazers](https://github.com/ogt1rth/Fe-Code/stargazers) for the current
-count, or try [Star History](https://www.star-history.com/#ogt1rth/Fe-Code&Date)
-when its historical data is available. The external chart service currently
-cannot access this repository's star-event history.
+Live GitHub star history, rendered by [Star History](https://www.star-history.com/).
+The graph may initially be empty until the repository receives stars. If the
+live image is unavailable, see the [dated initial snapshot](assets/community/star-history.svg).
 
 ## Attribution and licensing
 
